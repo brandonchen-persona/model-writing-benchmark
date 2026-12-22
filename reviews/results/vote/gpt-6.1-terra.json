@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "medium",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 754,
+  "output_tokens": 798,
+  "reasoning_tokens": 245,
+  "cost_usd": 0.004744,
+  "finish_reason": "stop",
+  "seconds": 64.6,
+  "prompt_sha": "b95cf56d6cae2683",
+  "text": "{\n  \"criteria\": [\n    {\n      \"id\": \"C1\",\n      \"vote\": \"keep\",\n      \"reason\": \"First-reading clarity is important across audiences and purposes.\",\n      \"new_wording\": \"\",\n      \"weight\": 17\n    },\n    {\n      \"id\": \"C2\",\n      \"vote\": \"keep\",\n      \"reason\": \"Delivering the requested subject, purpose and content is essential, apart from separately scored rules.\",\n      \"new_wording\": \"\",\n      \"weight\": 22\n    },\n    {\n      \"id\": \"C3\",\n      \"vote\": \"keep\",\n      \"reason\": \"A piece should match its readers' knowledge and circumstances.\",\n      \"new_wording\": \"\",\n      \"weight\": 12\n    },\n    {\n      \"id\": \"C4\",\n      \"vote\": \"change\",\n      \"reason\": \"Reader value can include enjoyment as well as practical help or insight.\",\n      \"new_wording\": \"Reader value: The piece rewards the likely reader through useful guidance, insight or enjoyment, as appropriate to its purpose. 1: offers little value. 3: offers some value but is partly generic. 5: offers substantial value suited to the piece.\",\n      \"weight\": 12\n    },\n    {\n      \"id\": \"C5\",\n      \"vote\": \"change\",\n      \"reason\": \"Naturalness and appropriateness should be judged without rescoring prescribed style rules.\",\n      \"new_wording\": \"Voice: Apart from separately scored style rules, the voice feels natural and suits the subject and reader. 1: distracting or inappropriate. 3: uneven or forced in places. 5: natural and well suited throughout.\",\n      \"weight\": 8\n    },\n    {\n      \"id\": \"C6\",\n      \"vote\": \"keep\",\n      \"reason\": \"Accurate, appropriately qualified claims are important even in entertaining pieces.\",\n      \"new_wording\": \"\",\n      \"weight\": 18\n    },\n    {\n      \"id\": \"C7\",\n      \"vote\": \"keep\",\n      \"reason\": \"Order and economy contribute to readability at any requested length.\",\n      \"new_wording\": \"\",\n      \"weight\": 11\n    }\n  ],\n  \"quality_share\": 75,\n  \"share_reason\": \"Quality deserves the larger share, while rule-following remains consequential enough to reward reliable compliance.\",\n  \"quality_margin\": 0.2,\n  \"rules_margin\": 5,\n  \"margin_reason\": \"A 0.2-point quality margin matches the test's resolution, while a five-percentage-point rules margin allows a small compliance difference.\"\n}"
+}

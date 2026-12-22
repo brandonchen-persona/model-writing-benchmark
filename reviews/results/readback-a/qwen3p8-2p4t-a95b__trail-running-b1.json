@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 148,
+  "output_tokens": 251,
+  "reasoning_tokens": 209,
+  "cost_usd": 0.001802,
+  "finish_reason": "stop",
+  "seconds": 2.3,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"Write about windshell jackets for trail running\"\n  ],\n  \"avoid\": []\n}"
+}

@@ -12,3 +12,6 @@ The person running the test requires that the criteria cover:
 Source notes on writing and evaluation practice follow these instructions.
 
 Propose 5 to 10 criteria. For each, give a name, a one-sentence definition, what a score of 1, 3 and 5 looks like, and its weight. Weights add up to 100.
+
+Reply with JSON only, in this shape:
+{"criteria": [{"name": "", "definition": "", "score_1": "", "score_3": "", "score_5": "", "weight": 20}]}

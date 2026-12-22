@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 453,
+  "output_tokens": 409,
+  "reasoning_tokens": 55,
+  "cost_usd": 0.004996,
+  "finish_reason": "stop",
+  "seconds": 3.0,
+  "prompt_sha": "c4f8d6167340e61d",
+  "text": "{\"reader\": \"Members of a neighborhood running group that meets on weekday evenings, reading its website. Most run a few miles on city streets after work, often in the dark for half the year, and stop and start at traffic lights.\", \"must\": [\"Be about windshell jackets for running in the city\", \"Say when a windshell is worth wearing on a city run\", \"Say when it is too warm for one\", \"Cover wind between buildings\", \"Cover cooling down while waiting to cross a road\", \"Explain what to do with the jacket once warm, for a runner who carries no pack\", \"Say that reflective details help but do not replace a light or care at crossings\", \"Say plainly that it will not keep the reader dry in steady rain\", \"Deliver everything the brief asks for\", \"Be understandable on the first reading\", \"Give these readers something worth their time\", \"Make every part earn its place\", \"Use words, examples and assumed knowledge that suit these readers\", \"Hold the requested tone naturally\"], \"avoid\": [\"Naming brands\", \"Assuming specialist knowledge\", \"False, invented or overstated claims\", \"Padding\"]}"
+}

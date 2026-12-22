@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 178,
+  "output_tokens": 72,
+  "reasoning_tokens": null,
+  "cost_usd": 0.002152,
+  "finish_reason": "stop",
+  "seconds": 3.2,
+  "prompt_sha": "3ba7e58e4edd9cbc",
+  "text": "{\n  \"reader\": \"Members and website visitors of a neighborhood running group who run a few miles on city streets on weekday evenings after work, often in the dark and stopping at traffic lights.\",\n  \"must\": [\n    \"Write about windshell jackets for running in the city.\"\n  ],\n  \"avoid\": []\n}"
+}

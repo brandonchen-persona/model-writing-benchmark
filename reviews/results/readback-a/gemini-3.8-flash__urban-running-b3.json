@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 324,
+  "output_tokens": 182,
+  "reasoning_tokens": null,
+  "cost_usd": 0.000925,
+  "finish_reason": "stop",
+  "seconds": 2.5,
+  "prompt_sha": "c4f8d6167340e61d",
+  "text": "```json\n{\n  \"reader\": \"Members of a neighborhood running group who meet on weekday evenings to run a few miles on city streets after work\",\n  \"must\": [\n    \"Say when a windshell is worth wearing on a city run and when it is too warm for one\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road\",\n    \"Explain what to do with the windshell once warm, for a runner who carries no pack\",\n    \"State that reflective details help but do not replace a light or care at crossings\",\n    \"State plainly that it will not keep the reader dry in steady rain\"\n  ],\n  \"avoid\": [\n    \"Naming brands\",\n    \"Assuming specialist knowledge\",\n    \"False, invented, or overstated information\",\n    \"Padding\"\n  ]\n}\n```"
+}

@@ -1,0 +1,27 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 663,
+  "output_tokens": 807,
+  "reasoning_tokens": 667,
+  "cost_usd": 0.014094,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "63310b9bda0cac83",
+  "items": [
+    "S03",
+    "S08",
+    "S10",
+    "S07",
+    "S04",
+    "S12",
+    "S05",
+    "S06",
+    "S01",
+    "S11",
+    "S02",
+    "S09"
+  ],
+  "text": "{\"answers\": [{\"n\": 1, \"rules\": [2]}, {\"n\": 2, \"rules\": []}, {\"n\": 3, \"rules\": []}, {\"n\": 4, \"rules\": [4]}, {\"n\": 5, \"rules\": []}, {\"n\": 6, \"rules\": []}, {\"n\": 7, \"rules\": [3]}, {\"n\": 8, \"rules\": []}, {\"n\": 9, \"rules\": [1]}, {\"n\": 10, \"rules\": [6]}, {\"n\": 11, \"rules\": []}, {\"n\": 12, \"rules\": [5]}]}"
+}

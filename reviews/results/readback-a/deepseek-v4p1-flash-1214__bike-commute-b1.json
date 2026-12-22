@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 125,
+  "output_tokens": 122,
+  "reasoning_tokens": 93,
+  "cost_usd": 9.2e-05,
+  "finish_reason": "stop",
+  "seconds": 1.1,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"write about layering with a windshell jacket for bike commuting\"],\"avoid\":[]}"
+}

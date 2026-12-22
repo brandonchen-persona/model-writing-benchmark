@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 96,
+  "output_tokens": 64,
+  "reasoning_tokens": 37,
+  "cost_usd": 4.2e-05,
+  "finish_reason": "stop",
+  "seconds": 3.6,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"Write about windshell jackets for trail running.\"],\"avoid\":[]}"
+}

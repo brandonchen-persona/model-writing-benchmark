@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 322,
+  "output_tokens": 177,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000121,
+  "finish_reason": "stop",
+  "seconds": 1.8,
+  "prompt_sha": "fa8547f3b60b0e65",
+  "text": "{\"reader\":\"Staff at an office with new bike racks and showers, especially people trying bike commuting for the first time and those hoping to continue through winter.\",\"must\":[\"Give a simple way to choose layers as the seasons change.\",\"Explain when starting slightly cool helps avoid overheating and when to dress warmly from the start.\",\"Cover what to do about sweat and how to arrive at work comfortable.\",\"Say when a windshell is not enough by itself, such as in steady rain or deep cold.\",\"Mention being seen and explain that reflective details help but do not replace lights.\",\"Suit someone who owns no cycling clothing.\",\"Name no brands.\",\"Deliver everything asked without false, invented, or overstated claims; be clear on first reading, worthwhile, concise, suited to the readers, and naturally toned.\"],\"avoid\":[\"Brands.\",\"False, invented, or overstated claims.\",\"Padding.\"]}"
+}

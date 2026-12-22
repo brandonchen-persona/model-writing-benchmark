@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 175,
+  "output_tokens": 625,
+  "reasoning_tokens": 552,
+  "cost_usd": 0.0099,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "42a224a603457239",
+  "text": "```json\n{\n  \"reader\": \"Office staff reading the intranet, many of whom are trying bike commuting for the first time and some of whom hope to continue through the winter\",\n  \"must\": [\n    \"Write about layering with a windshell jacket for bike commuting\"\n  ],\n  \"avoid\": []\n}\n```"
+}

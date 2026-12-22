@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 167,
+  "output_tokens": 609,
+  "reasoning_tokens": 537,
+  "cost_usd": 0.009636,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "c66b3883d670f255",
+  "text": "```json\n{\n  \"reader\": \"Members of a trail running club who mostly run three or four times a week, already own a waterproof jacket, and like to argue about every gram\",\n  \"must\": [\n    \"Write about windshell jackets for trail running\"\n  ],\n  \"avoid\": []\n}\n```"
+}

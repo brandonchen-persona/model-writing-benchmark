@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 161,
+  "output_tokens": 541,
+  "reasoning_tokens": 488,
+  "cost_usd": 0.000349,
+  "finish_reason": "stop",
+  "seconds": 3.3,
+  "prompt_sha": "85b97f6c5171967f",
+  "text": "{\"reader\":\"ultralight hikers on a forum who walk routes lasting several days and weigh every item they carry\",\"must\":[\"Write about windshell jackets for ultralight hiking\",\"Make it a post for that forum\"],\"avoid\":[]}"
+}

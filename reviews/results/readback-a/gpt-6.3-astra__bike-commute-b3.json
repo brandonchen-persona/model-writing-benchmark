@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 322,
+  "output_tokens": 256,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.012816,
+  "finish_reason": "stop",
+  "seconds": 4.4,
+  "prompt_sha": "fa8547f3b60b0e65",
+  "text": "{\n  \"reader\": \"Office staff whose workplace has just added bike racks and showers, including many first-time bike commuters, some who hope to ride through winter, and people who own no cycling clothing.\",\n  \"must\": [\n    \"Explain how to layer clothing with a windshell jacket for bike commuting.\",\n    \"Give a simple way to choose layers as the seasons change.\",\n    \"Explain when starting slightly cool helps prevent overheating and when to dress warmly from the start.\",\n    \"Explain how to manage sweat and arrive at work comfortable.\",\n    \"Explain when a windshell alone is insufficient, including in steady rain or deep cold.\",\n    \"Discuss visibility and make clear that reflective details help but do not replace lights.\",\n    \"Make the advice accessible to someone who owns no cycling clothing.\",\n    \"Be accurate, clear on the first reading, and useful to these readers.\",\n    \"Use words, examples, and assumptions about prior knowledge that suit these readers.\",\n    \"Maintain a natural tone suited to the staff intranet.\"\n  ],\n  \"avoid\": [\n    \"Brand names.\",\n    \"False, invented, or overstated claims.\",\n    \"Padding or unnecessary content.\",\n    \"Assuming readers own cycling clothing or have specialist cycling knowledge.\"\n  ]\n}"
+}

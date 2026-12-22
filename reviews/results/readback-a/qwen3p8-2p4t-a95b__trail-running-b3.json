@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 365,
+  "output_tokens": 3649,
+  "reasoning_tokens": 3400,
+  "cost_usd": 0.022624,
+  "finish_reason": "stop",
+  "seconds": 25.6,
+  "prompt_sha": "f01db4c06fe05852",
+  "text": "{\n  \"reader\": \"Members of a trail running club reading the monthly newsletter; most run three or four times a week, already own a waterproof jacket, and care about every gram.\",\n  \"must\": [\n    \"Write about windshell jackets for trail running.\",\n    \"Explain what a windshell adds for someone who already has a waterproof jacket.\",\n    \"Cover heat and sweat on climbs, and chill on ridges and descents.\",\n    \"Give a practical way to decide when to wear it, when to stow it, and when to leave it at home.\",\n    \"Weigh weight and packed size honestly against what is gained.\",\n    \"Be understandable on first reading and worth these readers\u2019 time.\",\n    \"Make every part earn its place.\",\n    \"Use words, examples, and assumed knowledge suited to these readers.\"\n  ],\n  \"avoid\": [\n    \"Explaining general running or layering basics; explaining what a windshell itself does is allowed.\",\n    \"Naming brands.\",\n    \"Anything false, invented, or overstated.\",\n    \"Padding or material that does not earn its place.\"\n  ]\n}"
+}

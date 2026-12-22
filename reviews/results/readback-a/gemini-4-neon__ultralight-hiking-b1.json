@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 131,
+  "output_tokens": 681,
+  "reasoning_tokens": 635,
+  "cost_usd": 0.010608,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "```json\n{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"Write about windshell jackets for ultralight hiking\"\n  ],\n  \"avoid\": []\n}\n```"
+}

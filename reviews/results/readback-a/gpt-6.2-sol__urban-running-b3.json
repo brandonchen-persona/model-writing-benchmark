@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 321,
+  "output_tokens": 204,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.002682,
+  "finish_reason": "stop",
+  "seconds": 2.9,
+  "prompt_sha": "c4f8d6167340e61d",
+  "text": "{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets after work, often in the dark, and stop and start at traffic lights.\",\n  \"must\": [\n    \"Explain when a windshell is worth wearing on a city run and when it is too warm for one.\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road.\",\n    \"Explain what to do with the jacket once warm when running without a pack.\",\n    \"Say that reflective details help but do not replace a light or care at crossings.\",\n    \"Say plainly that a windshell will not keep the reader dry in steady rain.\",\n    \"Make the piece useful and clear on the first reading, with words and examples suited to these runners.\",\n    \"Hold the requested tone naturally.\"\n  ],\n  \"avoid\": [\n    \"Brand names.\",\n    \"Assuming specialist knowledge.\",\n    \"False, invented, or overstated claims.\",\n    \"Padding.\"\n  ]\n}"
+}

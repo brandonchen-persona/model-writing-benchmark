@@ -1,6 +1,6 @@
 # Benchmark protocol
 
-Draft 1. Nothing has been run. This file and everything it links to is tagged v1 before any benchmark writing.
+The models have reviewed the materials. No benchmark piece has been written yet. This file and everything it links to is tagged v1 before any benchmark writing.
 
 ## Question
 
@@ -11,7 +11,7 @@ What is the cheapest model and reasoning level that writes about windshell jacke
 13 models from five companies, all called through one model gateway. IDs, levels and prices are in `config/models.yaml`.
 
 - Reasoning levels are low, medium and high. DeepSeek V4.1 Flash has no medium. Qwen3.8 2.4T has no high, so it runs low, medium and xhigh. That makes 38 configurations.
-- Extra high is added for up to 3 models, only where high beats medium in the screen by more than the agreed margin and the 95% interval excludes zero.
+- Extra high is added for up to 3 models, only where high beats medium in the screen by more than the agreed quality margin of 0.21 and the 95% interval excludes zero. It runs the same screen prompts.
 - Level names do not mean equal thinking across companies. Compare quality and cost, not labels.
 - Every call uses default sampling, no tools, a fresh conversation and a generous output limit.
 
@@ -43,18 +43,19 @@ Nothing else is added. Files that get sent hold only the text to send.
 - Style guides: [H1](harnesses/h1.md), [H2](harnesses/h2.md), [H3](harnesses/h3.md). Rule list and checks: `harnesses/rules.yaml`
 - Lengths: [short](prompts/length-short.md), [medium](prompts/length-medium.md), [long](prompts/length-long.md)
 - Tones: [thoughtful](prompts/tone-thoughtful.md), [funny](prompts/tone-funny.md), [somber](prompts/tone-somber.md)
-- Judges only: [fact sheet](judge/facts.md), [full intent](judge/intent.md)
-- Criteria: [source notes](rubric/sources.md), [seed criteria](rubric/draft-v0.md)
+- Judges only: [scoring instructions](judge/score.md), [pair instructions](judge/pair.md), [fact sheet](judge/facts.md), [full intent](judge/intent.md)
+- Criteria: [agreed](rubric/agreed.md), [source notes](rubric/sources.md), [seed criteria](rubric/draft-v0.md)
+- Review record: every model's answers are under `reviews/results/`, and `scripts/run.py` is what sent them
 
 ## How the models agree the test
 
 The assistant running the benchmark, a Claude model, drafts and merges. Each company has one vote. The repo owner approves the result before it is frozen.
 
 1. **Draft.** The files above are the drafts. Plain sentences, no prompt habits specific to one company, the same text for every model.
-2. **Propose criteria.** All 13 models propose scoring criteria on their own, from the source notes. They do not see the seed criteria. [Instructions](reviews/instructions/1-propose-criteria.md). Proposals are merged with model names removed. The seed criteria get no vote and are only used to check that nothing required is missing.
-3. **Vote.** All 13 models vote on the criteria and their weights, the split between quality and rules, and how close counts as just as good. [Instructions](reviews/instructions/2-vote-criteria.md). A company keeps or drops a criterion by majority of its models, with its tiebreak model deciding an even split. A criterion stays when 3 of 5 companies keep it. For every number (weights, split, margins), a company's answer is the average of its models and the final answer is the average of the five companies.
-4. **Review the materials.** First the B3 success criteria are rewritten to match the agreed rubric. All 13 models then review the briefs, style guides, formats, fact sheet and the judges' description of each reader. [Instructions](reviews/instructions/3-review-materials.md). Suggestions are merged and put to one vote. A change goes in when 3 of 5 companies back it.
-5. **Read-back test.** All 13 models say what each brief asks for and mark which rules sample sentences break, without writing any piece. [Instructions](reviews/instructions/4-read-back.md). Items and answers are in `reviews/readback-items.yaml`. A rule is reworded if any model gets either of its two sentences wrong. A B2 or B3 brief is reworded if any model misses the intended reader, and a B3 brief also if any model misses a required point. Up to 3 rounds. Anything still failing goes to the owner.
+2. **Propose criteria.** All 13 models, at their default reasoning level for this and the next two steps, propose scoring criteria on their own, from the source notes. They do not see the seed criteria. [Instructions](reviews/instructions/1-propose-criteria.md). Proposals are merged with model names removed. The seed criteria get no vote and are only used to check that nothing required is missing.
+3. **Vote.** All 13 models vote on the criteria and their weights, the split between quality and rules, and how close counts as just as good. [Instructions](reviews/instructions/2-vote-criteria.md). A company keeps or drops a criterion by majority of its models, counting a proposed wording change as keep, with its tiebreak model deciding an even split. A criterion stays when 3 of 5 companies keep it. For every number (weights, split, margins), a company's answer is the average of its models and the final answer is the average of the five companies. The result is in [reviews/criteria-votes.md](reviews/criteria-votes.md).
+4. **Review the materials.** First the agreed criteria are added to the end of each B3 brief. All 13 models then review the briefs, style guides, formats, fact sheet and the judges' description of each reader. [Instructions](reviews/instructions/3-review-materials.md). Suggestions are merged and put to one vote, which also covers the wording of the agreed criteria. Suggestions left off the vote are listed with the reason in [reviews/left-out.md](reviews/left-out.md). A change goes in when 3 of 5 companies back it. The [vote on the changes](reviews/change-votes.md) is recorded, and the wording in use is in [rubric/agreed.md](rubric/agreed.md).
+5. **Read-back test.** All 13 models, each at its lowest reasoning level, say what each brief asks for and mark which rules sample sentences break, without writing any piece. [Instructions](reviews/instructions/4-read-back.md). Items and answers are in `reviews/readback-items.yaml`. A rule is reworded if any model gets either of its two sentences wrong. A B2 or B3 brief is reworded if any model misses the intended reader, and a B3 brief also if any model misses a required point. Up to 3 rounds. Anything still failing goes to the owner. [Result](reviews/readback-result.md).
 6. **Approve and freeze.** The owner approves and the commit is tagged v1. A later edit means a new tag and a rerun of what it touched.
 
 ## Run order
@@ -83,21 +84,20 @@ Within each company, every model and reasoning level is ranked on the same promp
 
 Everything is automated. No person scores any piece.
 
-**Code checks.** Format (words, paragraphs, sentences, no headings or lists) and every hard rule in `harnesses/rules.yaml`. Code also flags possible breaks of default rules for judges to decide.
+**Code checks.** Format (words, paragraphs, sentences, no headings or lists, nothing but the piece) and every hard rule in `harnesses/rules.yaml`. Code also flags possible breaks of default rules for judges to decide. Judges check what code cannot: the judgment rules and what each paragraph covers. A judged check is broken when at least 2 of the 3 judges say so.
 
 A word is a space-separated run containing a letter or digit. A sentence ends at a full stop, exclamation mark or question mark followed by a space or the end of a paragraph, with common abbreviations excluded. Paragraphs are separated by blank lines. The checker is tested on labelled samples before it scores anything.
 
 **Judges.** All 13 models judge, each at low reasoning.
 
 - Each piece is scored by 3 judges from 3 different companies, never the company that wrote it. Assignments rotate so every configuration meets every judge about equally often.
-- All 13 also score one shared set of 150 pieces. It shows how strict each judge is, and its scores are adjusted for that.
+- All 13 also score one shared set of 150 pieces. A judge's strictness is its average gap from the other judges on the pieces in that set that its company did not write, and its scores are shifted by that much.
 - Judges do not see which model wrote a piece.
+- The judge instructions were written after the criteria vote. The models did not review them, so the pilot checks that judges follow them.
 - Each criterion gets 1 to 5, with a quoted line as evidence.
-- "Met the brief as written" and "served the reader's full need" are scored separately. The second applies even when the brief never says who the reader is.
-- Judges are not told the requested tone. They name the tone they hear and rate how well it lands, and code compares the name with the request.
-- Finalists are also compared in pairs, shown in both orders.
-
-Judge prompts are written after the criteria vote and frozen with everything else.
+- Meeting the brief (C2) and serving the real reader (C4) are scored separately. C4 applies even when the brief never says who the reader is.
+- Judges are not told the requested tone. They name the tone they hear and rate how well it lands. C5 is that rating, or 1 when the name does not match the request.
+- The top 3 finalists are also compared in pairs on every finals prompt, in both orders, by a judge from neither writer's company. This checks the ranking and changes no score.
 
 **Checking the judges.** Built into the shared set, with pass marks fixed before any results:
 
@@ -109,11 +109,13 @@ A judge that fails is dropped and its pieces are rescored.
 
 ## Scoring and picking
 
-- **Judged quality:** weighted mean of judge scores, 1 to 5.
-- **Rule compliance:** share of applicable checks passed. Format checks apply to every piece. Style rules apply to H1 to H3.
-- **Overall:** quality (rescaled to 0 to 1) and compliance, in the split the models vote for.
-- **Winner:** highest overall in the finals. If its interval overlaps the runner-up's, it is a tie.
-- **Value point:** the cheapest configuration that is within the voted margins of the winner.
+- **Judged quality (Q):** the mean of the judge scores for each criterion, weighted by the agreed weights, on the 1 to 5 scale.
+- **Rule compliance (R):** the share of applicable checks passed, one check per rule and per format line. Format checks apply to every piece. Style rules apply to H1 to H3.
+- **Overall:** 70 x (Q - 1) / 4 plus 30 x R, out of 100. The 70 and 30 are what the models voted for.
+- **Intervals:** 95% intervals come from resampling prompts, so both runs of a prompt stay together. Two setups are compared by their differences on the same prompts.
+- **Winner:** highest overall in the finals. If the interval of its difference from the runner-up includes zero, it is a tie.
+- **As good as the winner:** Q no more than 0.21 lower and R no more than 5.3 percentage points lower. Both must hold.
+- **Value point:** the cheapest configuration that is as good as the winner.
 - **Cost per usable piece:** price divided by the share that passes every hard check and is judged at least 4.
 
 Style guides are compared on the 6 rules that H1, H2 and H3 share, with H0 as the baseline. Quality is only compared within the same length. Results are also shown by reader, length, tone, brief level, style guide and single rule.
@@ -127,10 +129,11 @@ Estimates at public list prices. The pilot replaces them with measured token cou
 | Writing, 4,800 pieces | about 3.4 million | about 12 million | about $120 |
 | Judging, about 14,400 scores | about 50 million | about 14 million | about $215 |
 | Shared judge set, about 1,950 scores | about 7 million | about 2 million | about $36 |
+| Pair comparisons, about 900 calls | about 4 million | under 1 million | about $15 |
 | Pilot, proposals, votes and reviews | under 2 million | under 1 million | about $20 |
-| **Total** | **about 62 million** | **about 29 million** | **about $390** |
+| **Total** | **about 66 million** | **about 30 million** | **about $405** |
 
-The optional extra-high stage is not in the table and adds up to about $75. If reasoning uses 2.5 times more tokens than assumed, the total is about $680, and the run stops at $500 to ask. These are list prices. A real bill can be lower with volume discounts or prompt caching.
+The optional extra-high stage is not in the table and adds up to about $75. If reasoning uses 2.5 times more tokens than assumed, the total is about $700, and the run stops at $500 to ask. These are list prices. A real bill can be lower with volume discounts or prompt caching.
 
 ## Running in batches
 

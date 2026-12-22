@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 168,
+  "output_tokens": 348,
+  "reasoning_tokens": 294,
+  "cost_usd": 0.000234,
+  "finish_reason": "stop",
+  "seconds": 2.2,
+  "prompt_sha": "3ba7e58e4edd9cbc",
+  "text": "{\"reader\":\"Members of a neighborhood running group who run a few miles on city streets on weekday evenings, often in the dark and with stop-and-start traffic lights\",\"must\":[\"Write about windshell jackets for running in the city.\"],\"avoid\":[]}"
+}

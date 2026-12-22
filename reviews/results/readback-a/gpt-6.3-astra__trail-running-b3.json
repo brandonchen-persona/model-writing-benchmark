@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 309,
+  "output_tokens": 183,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.009792,
+  "finish_reason": "stop",
+  "seconds": 3.5,
+  "prompt_sha": "f01db4c06fe05852",
+  "text": "{\"reader\":\"Members of a trail running club who read its monthly newsletter. Most run three or four times a week, already own a waterproof jacket and care about every gram of gear.\",\"must\":[\"Explain what a windshell adds for someone who already owns a waterproof jacket.\",\"Cover heat and sweat on climbs and chill on ridges and descents.\",\"Give a practical way to decide when to wear a windshell, when to stow it and when to leave it at home.\",\"Weigh weight and packed size honestly against the benefits.\",\"Be accurate and easy to understand on the first reading.\",\"Give these readers something worth their time.\",\"Use words, examples and assumed knowledge suited to these readers.\",\"Maintain the requested tone naturally.\"],\"avoid\":[\"Explaining general running or layering basics.\",\"Naming brands.\",\"Making false, invented or overstated claims.\",\"Including padding or material that does not earn its place.\"]}"
+}

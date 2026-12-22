@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 142,
+  "output_tokens": 49,
+  "reasoning_tokens": 0,
+  "cost_usd": 3.9e-05,
+  "finish_reason": "stop",
+  "seconds": 1.0,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for ultralight hiking\"], \"avoid\": [\"not stated\"]}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 132,
+  "output_tokens": 336,
+  "reasoning_tokens": 304,
+  "cost_usd": 0.002718,
+  "finish_reason": "stop",
+  "seconds": 2.4,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "```json\n{\"reader\": \"not stated\", \"must\": [\"write about windshell jackets for running in the city\"], \"avoid\": []}\n```"
+}

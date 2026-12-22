@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 436,
+  "output_tokens": 254,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.003412,
+  "finish_reason": "stop",
+  "seconds": 1.9,
+  "prompt_sha": "f01db4c06fe05852",
+  "text": "{\"reader\": \"Members of a trail running club who read its monthly newsletter. Most run three or four times a week, already own a waterproof jacket, and like to argue about every gram.\", \"must\": [\"Be about windshell jackets for trail running\", \"Explain what a windshell adds for someone who already has a waterproof jacket\", \"Cover heat and sweat on climbs, and chill on ridges and descents\", \"Give a practical way to decide when to wear it, when to stow it and when to leave it at home\", \"Weigh weight and packed size honestly against what is gained\"], \"avoid\": [\"Explaining general running or layering basics (explaining what a windshell itself does is allowed)\", \"Naming any brands\", \"False, invented or overstated claims\", \"Padding or parts that don't earn their place\"]}"
+}

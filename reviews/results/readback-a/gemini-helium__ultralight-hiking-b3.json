@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 354,
+  "output_tokens": 233,
+  "reasoning_tokens": null,
+  "cost_usd": 0.002279,
+  "finish_reason": "stop",
+  "seconds": 2.1,
+  "prompt_sha": "1f1a083a8c5003ed",
+  "text": "```json\n{\n  \"reader\": \"Ultralight hikers on a forum who walk routes lasting several days, weigh every item they carry, and mostly already pack a rain jacket and a warm insulated layer.\",\n  \"must\": [\n    \"Write about windshell jackets for ultralight hiking as a forum post.\",\n    \"Compare a windshell with the rain jacket and insulated layer already carried, and say what advantage it offers, if any.\",\n    \"Set its weight against the use it gets over several days, without inventing figures.\",\n    \"Cover wearing it while moving, at rest stops, and in camp.\",\n    \"Be honest about its limits, including rain, little warmth on its own, and wear under a pack.\",\n    \"Help the reader decide whether to carry one or leave it at home.\"\n  ],\n  \"avoid\": [\n    \"Inventing figures.\",\n    \"Explaining ultralight basics.\",\n    \"Naming brands.\",\n    \"False, invented, or overstated claims.\",\n    \"Padding or parts that do not earn their place.\"\n  ]\n}\n```"
+}

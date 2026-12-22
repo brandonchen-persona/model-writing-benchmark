@@ -1,4 +1,4 @@
-Below are the briefs, style guides, length formats, tone lines, judge fact sheet and judges' description of each reader for a writing test. Models from several companies, including yours, will be tested with this text.
+Below are the briefs, style guides, length formats, tone lines, judge fact sheet, judges' description of each reader and the agreed scoring criteria for a writing test. Models from several companies, including yours, will be tested and will judge with this text. The criteria and their weights are settled, but their wording can still be improved.
 
 Do not write any of the pieces. Look for:
 1. briefs that are unclear, unfair or leading
@@ -6,5 +6,9 @@ Do not write any of the pieces. Look for:
 3. wording that one company's models would be likely to read better than another's
 4. factual errors in the fact sheet
 5. anything a reader needs that the judges' description of that reader misses or gets wrong
+6. criteria a judge could read in two ways, or that count the same thing twice
 
-For each problem, give the file, the exact text, what is wrong and your replacement. If a file is fine, say so. Do not suggest changes for taste alone.
+List at most 12 problems, the most important first. Do not suggest changes for taste alone. If you find none, return an empty list.
+
+Reply with JSON only, in this shape:
+{"suggestions": [{"file": "", "old_text": "", "problem": "", "replacement": ""}]}

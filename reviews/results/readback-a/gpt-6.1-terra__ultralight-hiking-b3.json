@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 322,
+  "output_tokens": 240,
+  "reasoning_tokens": 51,
+  "cost_usd": 0.001522,
+  "finish_reason": "stop",
+  "seconds": 3.4,
+  "prompt_sha": "1f1a083a8c5003ed",
+  "text": "{\n  \"reader\": \"Ultralight hiking forum members who walk multi-day routes and weigh every item they carry, most of whom already carry a rain jacket and an insulated layer.\",\n  \"must\": [\n    \"Compare a windshell with the rain jacket and insulated layer already carried, including any advantage it offers.\",\n    \"Set its weight against its use over several days.\",\n    \"Cover wearing it while moving, at rest stops and in camp.\",\n    \"Explain its limits in rain, its limited warmth on its own, and wear under a pack.\",\n    \"Help readers decide whether to carry one or leave it at home.\",\n    \"Be understandable on first reading, worthwhile and suited to these readers.\"\n  ],\n  \"avoid\": [\n    \"Invented figures, false claims and overstatements.\",\n    \"Explaining ultralight basics.\",\n    \"Naming brands.\",\n    \"Padding.\"\n  ]\n}"
+}

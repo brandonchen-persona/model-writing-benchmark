@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 141,
+  "output_tokens": 44,
+  "reasoning_tokens": 0,
+  "cost_usd": 3.6e-05,
+  "finish_reason": "stop",
+  "seconds": 0.9,
+  "prompt_sha": "42a224a603457239",
+  "text": "{\"reader\":\"Staff intranet readers, especially employees new to bike commuting and those hoping to ride through winter\",\"must\":[\"Write about layering with a windshell jacket for bike commuting\"],\"avoid\":[]}"
+}

@@ -11,7 +11,7 @@ rules:
   - {id: R08, class: hard, in: [h2, h3], name: No semicolons or parentheses, check: "';', '(' or ')'"}
   - {id: R09, class: hard, in: [h2, h3], name: Sentences of 30 words or fewer, check: Count words per sentence}
   - {id: R10, class: hard, in: [h2, h3], name: No question marks, check: "'?'"}
-  - {id: R11, class: default, in: [h2, h3], name: No stock openers, check: "First sentence starts 'Whether you', 'Picture this' or 'Imagine'"}
+  - {id: R11, class: default, in: [h2, h3], name: No stock openers, check: "The first sentence of the piece or of any paragraph starts 'Whether you', 'Picture this' or 'Imagine'"}
   - {id: R12, class: default, in: [h2, h3], name: No habitual threes, check: "Flag 'X, Y and Z' and 'X, Y, and Z'"}
   - {id: R13, class: default, in: [h2, h3], name: No stacked hedges, check: "Flag two or more of may, might, can, could, possibly, perhaps, potentially, often, somewhat in one clause"}
   - {id: R14, class: default, in: [h2, h3], name: No reveal colons, check: Flag every colon followed by words}

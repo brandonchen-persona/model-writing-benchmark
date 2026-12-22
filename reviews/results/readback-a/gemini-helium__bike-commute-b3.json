@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 357,
+  "output_tokens": 678,
+  "reasoning_tokens": 414,
+  "cost_usd": 0.00562,
+  "finish_reason": "stop",
+  "seconds": 4.4,
+  "prompt_sha": "fa8547f3b60b0e65",
+  "text": "```json\n{\n  \"reader\": \"Office staff reading the staff intranet after the office added bike racks and showers; many are trying bike commuting for the first time, some hope to keep riding through winter, and they may own no cycling clothing.\",\n  \"must\": [\n    \"Write about layering with a windshell jacket for bike commuting\",\n    \"Give a simple way to choose layers as the seasons change\",\n    \"Explain when starting slightly cool helps avoid overheating, and when to dress warmly from the start\",\n    \"Cover what to do about sweat, and how to arrive at work comfortable\",\n    \"Say when a windshell is not enough by itself, such as in steady rain or deep cold\",\n    \"Mention being seen, and say that reflective details help but do not replace lights\",\n    \"Suit someone who owns no cycling clothing\",\n    \"Be understandable on the first reading\",\n    \"Give these readers something worth their time\",\n    \"Use words, examples, and assumed knowledge that suit these readers\",\n    \"Hold the requested tone naturally\"\n  ],\n  \"avoid\": [\n    \"Naming brands\",\n    \"Anything false, invented, or overstated\",\n    \"Padding\"\n  ]\n}\n```"
+}

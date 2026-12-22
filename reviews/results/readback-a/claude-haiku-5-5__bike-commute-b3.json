@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 461,
+  "output_tokens": 617,
+  "reasoning_tokens": 328,
+  "cost_usd": 0.000355,
+  "finish_reason": "stop",
+  "seconds": 3.7,
+  "prompt_sha": "fa8547f3b60b0e65",
+  "text": "{\"reader\": \"Staff at an office that has just added bike racks and showers: many are about to try commuting by bike for the first time, and some hope to keep riding through winter. They may own no cycling clothing.\", \"must\": [\"Give a simple way to choose layers as the seasons change\", \"Explain when starting slightly cool helps avoid overheating, and when to dress warmly from the start\", \"Cover what to do about sweat and how to arrive at work comfortable\", \"Say when a windshell is not enough by itself, such as in steady rain or deep cold\", \"Mention being seen: reflective details help but do not replace lights\", \"Suit someone who owns no cycling clothing\"], \"avoid\": [\"Naming any brands\", \"Anything false, invented or overstated\", \"Padding, or parts that do not earn their place\", \"Words, examples or assumed knowledge that do not suit first-time or occasional riders\"]}"
+}

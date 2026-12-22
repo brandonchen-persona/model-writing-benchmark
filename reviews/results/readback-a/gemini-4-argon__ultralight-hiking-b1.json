@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 131,
+  "output_tokens": 27,
+  "reasoning_tokens": null,
+  "cost_usd": 0.001064,
+  "finish_reason": "stop",
+  "seconds": 2.7,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for ultralight hiking.\"], \"avoid\": []}"
+}
