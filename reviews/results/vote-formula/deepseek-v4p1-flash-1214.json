@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "high",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 1102,
+  "output_tokens": 581,
+  "reasoning_tokens": 503,
+  "cost_usd": 0.000514,
+  "finish_reason": "stop",
+  "seconds": 3.3,
+  "prompt_sha": "53c9be6bb31c5287",
+  "text": "{\"add\": \"no\", \"reason\": \"Stock phrasing is already handled by the separately scored style rules and, where it actually damages the piece, by C1, C4, C5 or C7, so C8 would double-count some pieces while judging others unevenly.\", \"new_wording\": \"\", \"weight\": 0, \"brief_line\": \"no\"}"
+}

@@ -2,12 +2,12 @@
   "model": "gpt-6.3-astra",
   "level": "low",
   "answered_as": "gpt-6.3-astra",
-  "input_tokens": 321,
-  "output_tokens": 220,
+  "input_tokens": 335,
+  "output_tokens": 238,
   "reasoning_tokens": 0,
-  "cost_usd": 0.011368,
+  "cost_usd": 0.0122,
   "finish_reason": "stop",
   "seconds": 3.9,
-  "prompt_sha": "c4f8d6167340e61d",
-  "text": "{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets after work on weekday evenings, often in the dark, and stop and start at traffic lights.\",\n  \"must\": [\n    \"Explain when a windshell is worth wearing on a city run and when it is too warm for one.\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road.\",\n    \"Explain what a runner without a pack can do with the windshell once warm.\",\n    \"Explain that reflective details help but do not replace a light or care at crossings.\",\n    \"State plainly that a windshell will not keep the runner dry in steady rain.\",\n    \"Be accurate, clear on first reading and useful to these readers.\",\n    \"Use words, examples and assumed knowledge suited to these readers.\",\n    \"Maintain a natural tone suited to the brief.\"\n  ],\n  \"avoid\": [\n    \"Naming brands.\",\n    \"Assuming specialist knowledge.\",\n    \"False, invented or overstated claims.\",\n    \"Padding or unnecessary content.\"\n  ]\n}"
+  "prompt_sha": "81febdb1edbebf86",
+  "text": "{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets after work on weekday evenings, often in the dark, and stop and start at traffic lights.\",\n  \"must\": [\n    \"Explain when a windshell is worth wearing on a city run and when it is too warm for one.\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road.\",\n    \"Explain what a runner without a pack can do with the jacket once warm.\",\n    \"Explain that reflective details help but do not replace a light or care at crossings.\",\n    \"State plainly that a windshell will not keep the reader dry in steady rain.\",\n    \"Be accurate and understandable on the first reading.\",\n    \"Give readers useful information worth their time.\",\n    \"Use words, examples and a natural tone suited to these readers.\",\n    \"Make every part earn its place.\",\n    \"Read as though written specifically for these readers.\"\n  ],\n  \"avoid\": [\n    \"Naming brands.\",\n    \"Assuming specialist knowledge.\",\n    \"False, invented or overstated claims.\",\n    \"Padding.\",\n    \"Formulaic writing.\"\n  ]\n}"
 }

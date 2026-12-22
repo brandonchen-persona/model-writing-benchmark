@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "medium",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 1080,
+  "output_tokens": 172,
+  "reasoning_tokens": 9,
+  "cost_usd": 0.01552,
+  "finish_reason": "stop",
+  "seconds": 5.8,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\":\"yes\",\"reason\":\"Formulaic writing can diminish a reader\u2019s experience even when it is clear, concise and well pitched, and pieces without a style guide should be judged on that quality too.\",\"new_wording\":\"The phrasing and rhetorical moves feel chosen for the particular point being made rather than borrowed from a template. Familiar constructions are not faults in themselves. Judge their effect in context, not the number of recognizable patterns or breaches of style rules. Do not count audience fit (C3), tone (C5) or padding (C7) again.\\n1: Stock phrasing and predictable rhetorical moves dominate the piece. 3: Some passages feel noticeably templated. 5: No passage feels noticeably templated.\",\"weight\":6,\"brief_line\":\"yes\"}"
+}

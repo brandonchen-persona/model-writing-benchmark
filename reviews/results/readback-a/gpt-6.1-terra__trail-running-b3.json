@@ -2,12 +2,12 @@
   "model": "gpt-6.1-terra",
   "level": "low",
   "answered_as": "gpt-6.1-terra",
-  "input_tokens": 309,
-  "output_tokens": 219,
-  "reasoning_tokens": 70,
-  "cost_usd": 0.001404,
+  "input_tokens": 323,
+  "output_tokens": 183,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.001238,
   "finish_reason": "stop",
   "seconds": 3.6,
-  "prompt_sha": "f01db4c06fe05852",
-  "text": "{\"reader\":\"Members of a trail running club who typically run three or four times a week, already own a waterproof jacket, and care about every gram.\",\"must\":[\"Explain what a windshell adds for someone who already has a waterproof jacket.\",\"Cover heat and sweat on climbs, and chill on ridges and descents.\",\"Give a practical way to decide when to wear a windshell, stow it, or leave it at home.\",\"Weigh its weight and packed size honestly against what it provides.\",\"Be clear on first reading, worthwhile, concise, and suited to these readers.\"],\"avoid\":[\"Explaining general running or layering basics.\",\"Naming brands.\",\"False, invented, or overstated claims.\",\"Padding.\"]}"
+  "prompt_sha": "b00b0c8d69bb6df0",
+  "text": "{\"reader\":\"Members of a trail running club, most of whom run three or four times a week, own a waterproof jacket, and care about every gram.\",\"must\":[\"Explain what a windshell adds for someone who already owns a waterproof jacket.\",\"Cover heat and sweat on climbs, and chill on ridges and descents.\",\"Give a practical way to decide when to wear it, stow it, or leave it at home.\",\"Weigh its weight and packed size honestly against what is gained.\",\"Be accurate, clear on first reading, and worth these readers' time.\",\"Use words, examples, and assumed knowledge suited to these readers.\",\"Hold the requested tone naturally and feel written for these readers.\"],\"avoid\":[\"Explaining general running or layering basics.\",\"Naming brands.\",\"False, invented, or overstated claims.\",\"Padding or parts that do not earn their place.\",\"A formulaic feel.\"]}"
 }

@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "medium",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 1080,
+  "output_tokens": 430,
+  "reasoning_tokens": 283,
+  "cost_usd": 0.00323,
+  "finish_reason": "stop",
+  "seconds": 11.1,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\":\"yes\",\"reason\":\"It captures formulaic writing even when no style guide applies, provided the score reflects the writing rather than rule violations.\",\"new_wording\":\"Not formulaic: Judge whether the phrasing and rhetorical moves feel predictable or interchangeable rather than responsive to the subject. Common expressions are not faults by themselves. Do not lower the score solely for breaking a style rule, or count audience fit (C3), tone (C5), or padding (C7) again. 1: formulaic throughout. 3: some noticeable stock phrasing or patterns. 5: phrasing and rhetorical moves feel natural and specific to the subject.\",\"weight\":5,\"brief_line\":\"yes\"}"
+}

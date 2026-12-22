@@ -2,12 +2,12 @@
   "model": "gpt-6.3-astra",
   "level": "low",
   "answered_as": "gpt-6.3-astra",
-  "input_tokens": 322,
-  "output_tokens": 231,
+  "input_tokens": 336,
+  "output_tokens": 246,
   "reasoning_tokens": 0,
-  "cost_usd": 0.011816,
+  "cost_usd": 0.012528,
   "finish_reason": "stop",
-  "seconds": 4.8,
-  "prompt_sha": "1f1a083a8c5003ed",
-  "text": "{\n  \"reader\": \"Ultralight hiking forum members who hike multi-day routes, weigh every item they carry and mostly already pack a rain jacket and a warm insulated layer.\",\n  \"must\": [\n    \"Compare a windshell with the rain jacket and insulated layer already carried, identifying any advantage it offers.\",\n    \"Weigh the windshell's weight against how much use it gets over several days.\",\n    \"Cover wearing it while moving, at rest stops and in camp.\",\n    \"Explain its limitations, including rain protection, little warmth on its own and wear under a pack.\",\n    \"Help readers decide whether to carry a windshell or leave it at home.\",\n    \"Be accurate and understandable on the first reading.\",\n    \"Give readers information worth their time.\",\n    \"Use language, examples and assumed knowledge suited to these readers.\",\n    \"Maintain the requested tone naturally.\"\n  ],\n  \"avoid\": [\n    \"Invented figures.\",\n    \"False, invented or overstated claims.\",\n    \"Explanations of ultralight hiking basics.\",\n    \"Brand names.\",\n    \"Padding or unnecessary content.\"\n  ]\n}"
+  "seconds": 4.2,
+  "prompt_sha": "cf98d9b6116bf77b",
+  "text": "{\n  \"reader\": \"Ultralight hikers on a forum who hike multi-day routes, weigh every item they carry and mostly already pack a rain jacket and a warm insulated layer.\",\n  \"must\": [\n    \"Compare a windshell with the rain jacket and insulated layer already carried, identifying any advantages it offers.\",\n    \"Weigh the windshell's weight against how much use it gets over several days.\",\n    \"Cover wearing it while moving, at rest stops and in camp.\",\n    \"Explain its limitations, including rain protection, minimal warmth on its own and wear under a pack.\",\n    \"Help readers decide whether to carry a windshell or leave it at home.\",\n    \"Be accurate, clear on first reading and worth the readers' time.\",\n    \"Use words, examples and assumed knowledge suited to these readers.\",\n    \"Maintain a natural tone appropriate to the forum and its readers.\",\n    \"Make every part earn its place.\"\n  ],\n  \"avoid\": [\n    \"Explaining ultralight hiking basics.\",\n    \"Naming brands.\",\n    \"Inventing figures or other information.\",\n    \"Making false or overstated claims.\",\n    \"Padding.\",\n    \"Formulaic writing.\"\n  ]\n}"
 }

@@ -1,13 +1,14 @@
 #!/usr/bin/env python3
 """Sends the review stages to every model and saves each answer under reviews/results/.
 
-Usage: python3 scripts/run.py probe|propose|vote|tally|review|revote|tally-changes|readback-a|readback-b|score-readback
+Usage: python3 scripts/run.py probe|propose|vote|tally|review|revote|tally-changes|readback-a|readback-b|score-readback|vote-formula|tally-formula|vote-wording|tally-wording
 
 Gateway settings come from scripts/local.json, which is not committed. See local.example.json.
 Finished calls are skipped on a rerun unless their prompt changed.
 """
 import concurrent.futures as cf
 import hashlib
+import http.client
 import json
 import pathlib
 import random
@@ -54,11 +55,11 @@ def same_model(requested, answered):
     return bool(answered) and plain(requested) in plain(answered)
 
 
-def request(local, model, prompt, level):
+def request(local, model, prompt, level, system=None):
     token = subprocess.run(local["token_command"], capture_output=True, text=True, check=True, timeout=20).stdout.strip()
     body = {
         "model": local["model_ids"][model["id"]],
-        "messages": [{"role": "user", "content": prompt}],
+        "messages": ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}],
         "reasoning_effort": level,
         "max_tokens": 60000,
         "stream": True,
@@ -86,9 +87,9 @@ def request(local, model, prompt, level):
     return "".join(parts), usage, finish, answered
 
 
-def ask(local, stage, key, model, prompt, level, extra=None):
-    path = RESULTS / stage / f"{key}.json"
-    sha = hashlib.sha256(f"{level}\n{prompt}".encode()).hexdigest()[:16]
+def ask(local, stage, key, model, prompt, level, extra=None, system=None, root=RESULTS):
+    path = root / stage / f"{key}.json"
+    sha = hashlib.sha256((f"{level}\n{prompt}" + (f"\n{system}" if system else "")).encode()).hexdigest()[:16]
     if path.exists() and json.loads(path.read_text()).get("prompt_sha") == sha:
         return "kept"
     if spent() >= local["limit_usd"]:
@@ -96,14 +97,14 @@ def ask(local, stage, key, model, prompt, level, extra=None):
     for attempt in range(4):
         started = time.time()
         try:
-            text, usage, finish, answered = request(local, model, prompt, level)
+            text, usage, finish, answered = request(local, model, prompt, level, system)
             break
         except urllib.error.HTTPError as error:
             detail = error.read().decode(errors="replace")[:300]
             if error.code not in (429, 500, 502, 503, 504) or attempt == 3:
                 return f"failed: HTTP {error.code} {detail}"
             time.sleep(float(error.headers.get("Retry-After") or 10 * 2 ** attempt))
-        except (urllib.error.URLError, TimeoutError, RuntimeError) as error:
+        except (urllib.error.URLError, http.client.HTTPException, ConnectionError, TimeoutError, RuntimeError) as error:
             if attempt == 3:
                 return f"failed: {error}"
             time.sleep(10 * 2 ** attempt)
@@ -156,6 +157,10 @@ def jobs(stage):
             yield name, model, read(instructions + "1-propose-criteria.md") + "\n" + read("rubric/sources.md"), level, None
         elif stage == "vote":
             yield name, model, read(instructions + "2-vote-criteria.md") + "\n" + read("reviews/merged-criteria.md"), level, None
+        elif stage == "vote-formula":
+            yield name, model, read(instructions + "5-vote-formula.md").replace("{CRITERIA}", read("rubric/agreed.md")), level, None
+        elif stage == "vote-wording":
+            yield name, model, read(instructions + "6-vote-formula-wording.md"), level, None
         elif stage == "review":
             yield name, model, read(instructions + "3-review-materials.md") + "\n" + materials(), level, None
         elif stage == "revote":
@@ -219,6 +224,36 @@ def tally_changes():
         lines.append(f"- {change}: {'applied' if count >= 3 else 'not applied'}, {count} of 5 companies, {models_yes} of {len(votes)} models")
     (ROOT / "reviews/change-votes.md").write_text("\n".join(lines) + "\n")
     print("\n".join(lines))
+
+
+def tally_formula():
+    votes = answers("vote-formula")
+    added = companies_in_favour(votes, lambda v: v["add"] == "yes")
+    line = companies_in_favour(votes, lambda v: v["brief_line"] == "yes")
+    weight = by_company(votes, lambda v: v["weight"] if v["add"] == "yes" else 0)
+    lines = [
+        "# Vote on a score for formulaic writing", "",
+        "The question is in instructions/5-vote-formula.md. It passes when 3 of the 5 companies vote yes.", "",
+        f"- Add it: {len(added)} of 5 companies ({', '.join(added) or 'none'}), {sum(v['add'] == 'yes' for _, v in votes)} of {len(votes)} models.",
+        f"- Weight, averaged by company with a no counting as 0: {weight:.1f}.",
+        f"- Line in the detailed briefs: {len(line)} of 5 companies.", "",
+    ]
+    lines += [f"- {m['id']}: {v['add']}, {v['weight']}. {v['reason']}" for m, v in votes]
+    (ROOT / "reviews/formula-vote.md").write_text("\n".join(lines) + "\n")
+    print("\n".join(lines))
+    for m, v in votes:
+        if v.get("new_wording"):
+            print(f"-- {m['id']} wording: {v['new_wording']}")
+
+
+def tally_wording():
+    votes = answers("vote-wording")
+    for_b = companies_in_favour(votes, lambda v: v["choice"] == "B")
+    models_b = sum(v["choice"] == "B" for _, v in votes)
+    line = f"- Wording: the tighter version B was chosen by {len(for_b)} of 5 companies and {models_b} of {len(votes)} models."
+    path = ROOT / "reviews/formula-vote.md"
+    path.write_text(re.sub(r"(- Line in the detailed briefs: .*\n)", r"\1" + line + "\n", path.read_text()))
+    print(line)
 
 
 def rule_numbers(guide):
@@ -296,7 +331,7 @@ def tally():
 
 def main():
     stage = sys.argv[1]
-    offline = {"tally": tally, "tally-changes": tally_changes, "score-readback": score_readback}
+    offline = {"tally": tally, "tally-changes": tally_changes, "score-readback": score_readback, "tally-formula": tally_formula, "tally-wording": tally_wording}
     if stage in offline:
         return offline[stage]()
     local = json.loads(read("scripts/local.json"))

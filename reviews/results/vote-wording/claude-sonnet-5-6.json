@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "medium",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 456,
+  "output_tokens": 310,
+  "reasoning_tokens": 68,
+  "cost_usd": 0.004012,
+  "finish_reason": "stop",
+  "seconds": 3.2,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\": \"B\", \"reason\": \"B asks graders to judge the effect across the whole piece instead of tallying patterns, which keeps one tidy closing line from sinking a strong piece and avoids favoring longer or shorter texts by raw count. It protects familiar phrases that do useful work, such as standard fabric or weather terms a windshell piece may need. Its anchors are also clearer: 3 is defined as noticeable patterns among otherwise specific writing, which separates it from 1 better than A's brief 'some stock patterns.' It drops 'reader' from the opening test, which reduces overlap with audience fit (C3). One possible refinement would be to describe the 2 and 4 levels, or state that they fall between the anchors.\"}"
+}

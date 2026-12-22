@@ -2,12 +2,12 @@
   "model": "gemini-helium",
   "level": "low",
   "answered_as": "gemini-helium",
-  "input_tokens": 357,
-  "output_tokens": 270,
-  "reasoning_tokens": null,
-  "cost_usd": 0.00256,
+  "input_tokens": 371,
+  "output_tokens": 536,
+  "reasoning_tokens": 332,
+  "cost_usd": 0.004576,
   "finish_reason": "stop",
-  "seconds": 2.3,
-  "prompt_sha": "c4f8d6167340e61d",
-  "text": "```json\n{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets on weekday evenings after work, often in the dark, stopping and starting at traffic lights, carrying no pack, and without specialist knowledge.\",\n  \"must\": [\n    \"Write about windshell jackets for running in the city.\",\n    \"Say when a windshell is worth wearing on a city run and when it is too warm for one.\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road.\",\n    \"Explain what to do with it once warm, for a runner who carries no pack.\",\n    \"Say that reflective details help but do not replace a light or care at crossings.\",\n    \"Say plainly that it will not keep the reader dry in steady rain.\",\n    \"Be understandable on the first reading.\",\n    \"Give these readers something worth their time.\",\n    \"Use words, examples, and assumed knowledge that suit these readers.\",\n    \"Hold the requested tone naturally.\"\n  ],\n  \"avoid\": [\n    \"Naming any brands.\",\n    \"Assuming specialist knowledge.\",\n    \"Writing anything false, invented, or overstated.\",\n    \"Padding or parts that do not earn their place.\"\n  ]\n}\n```"
+  "seconds": 3.4,
+  "prompt_sha": "81febdb1edbebf86",
+  "text": "```json\n{\n  \"reader\": \"Members of a neighborhood running group that meets on weekday evenings to run a few miles on city streets after work, often in the dark for half the year, stopping and starting at traffic lights.\",\n  \"must\": [\n    \"Say when a windshell is worth wearing on a city run and when it is too warm for one\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road\",\n    \"Explain what to do with it once warm, for a runner who carries no pack\",\n    \"Say that reflective details help but do not replace a light or care at crossings\",\n    \"Say plainly that it will not keep the reader dry in steady rain\"\n  ],\n  \"avoid\": [\n    \"Naming brands\",\n    \"Assuming specialist knowledge\",\n    \"False, invented, or overstated information\",\n    \"Padding\",\n    \"Formulaic writing\"\n  ]\n}\n```"
 }

@@ -2,12 +2,12 @@
   "model": "gemini-helium",
   "level": "low",
   "answered_as": "gemini-helium",
-  "input_tokens": 343,
-  "output_tokens": 127,
+  "input_tokens": 357,
+  "output_tokens": 162,
   "reasoning_tokens": null,
-  "cost_usd": 0.001467,
+  "cost_usd": 0.001751,
   "finish_reason": "stop",
-  "seconds": 2.8,
-  "prompt_sha": "f01db4c06fe05852",
-  "text": "{\"reader\": \"Members of a trail running club who read the monthly newsletter; most run three or four times a week, already own a waterproof jacket, and care strongly about gear weight.\", \"must\": [\"explain what a windshell adds for someone who already has a waterproof jacket\", \"cover heat and sweat on climbs, and chill on ridges and descents\", \"give a practical way to decide when to wear it, when to stow it, and when to leave it at home\", \"weigh weight and packed size honestly against what is gained\"], \"avoid\": [\"explaining general running or layering basics\", \"naming brands\"]}"
+  "seconds": 1.6,
+  "prompt_sha": "b00b0c8d69bb6df0",
+  "text": "```json\n{\n  \"reader\": \"Members of a trail running club who receive the monthly newsletter; most run three or four times a week, already own a waterproof jacket, and care closely about gear weight.\",\n  \"must\": [\n    \"explain what a windshell adds for someone who already has a waterproof jacket\",\n    \"cover heat and sweat on climbs, and chill on ridges and descents\",\n    \"give a practical way to decide when to wear it, when to stow it, and when to leave it at home\",\n    \"weigh weight and packed size honestly against what is gained\"\n  ],\n  \"avoid\": [\n    \"explaining general running or layering basics\",\n    \"naming any brands\"\n  ]\n}\n```"
 }

@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "medium",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 1080,
+  "output_tokens": 166,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00382,
+  "finish_reason": "stop",
+  "seconds": 3.9,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\n  \"add\": \"yes\",\n  \"reason\": \"A low-weight criterion captures when stock patterns make a piece feel interchangeable, even without a style guide, while limiting the effect of overlap with rule scoring.\",\n  \"new_wording\": \"Judge whether stock phrasing or rhetorical moves make the piece feel interchangeable with writing about other products. Count their effect on the reading experience, not their mere presence or any style-rule violation. Do not rescore audience fit, tone, or padding. 1: Stock patterns dominate and make the piece feel interchangeable. 3: Some stock patterns make parts feel interchangeable. 5: No stock pattern makes the piece feel interchangeable; familiar phrasing is fine when it serves the point.\",\n  \"weight\": 5,\n  \"brief_line\": \"no\"\n}"
+}

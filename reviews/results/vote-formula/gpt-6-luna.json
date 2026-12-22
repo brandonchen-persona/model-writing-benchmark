@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "medium",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 1080,
+  "output_tokens": 632,
+  "reasoning_tokens": 479,
+  "cost_usd": 0.000424,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\":\"yes\",\"reason\":\"Formulaic phrasing can make a piece feel generic even when it follows the style guide, so it deserves a distinct, modestly weighted score.\",\"new_wording\":\"Not formulaic. The piece reads as written for this subject and reader, rather than assembled from stock patterns such as generic openings, announcing what comes next, tidy closing lines, contrasts set up to be knocked down, or phrases that could describe any product. Do not score audience fit (C3), tone (C5), padding (C7), or rule compliance again. 1: stock patterns dominate. 3: some noticeable stock patterns. 5: no noticeable stock patterns.\",\"weight\":8,\"brief_line\":\"yes\"}"
+}

@@ -2,12 +2,12 @@
   "model": "gpt-6-luna",
   "level": "low",
   "answered_as": "gpt-6-luna",
-  "input_tokens": 322,
-  "output_tokens": 141,
+  "input_tokens": 336,
+  "output_tokens": 193,
   "reasoning_tokens": 0,
-  "cost_usd": 0.000103,
+  "cost_usd": 0.00013,
   "finish_reason": "stop",
-  "seconds": 1.4,
-  "prompt_sha": "1f1a083a8c5003ed",
-  "text": "{\"reader\":\"Ultralight hikers who walk routes lasting several days and weigh every item they carry; most already pack a rain jacket and a warm insulated layer.\",\"must\":[\"Compare a windshell with the rain jacket and insulated layer already carried, and say what advantage it offers, if any.\",\"Set its weight against the use it gets over several days, without inventing figures.\",\"Cover wearing it while moving, at rest stops and in camp.\",\"Be honest about its limits, including rain, little warmth on its own and wear under a pack.\",\"Help the reader decide whether to carry one or leave it at home.\"],\"avoid\":[\"Explaining ultralight basics.\",\"Naming brands.\"]}"
+  "seconds": 1.6,
+  "prompt_sha": "cf98d9b6116bf77b",
+  "text": "{\"reader\":\"A forum audience of ultralight hikers who walk routes lasting several days, weigh every item they carry, and usually already pack a rain jacket and a warm insulated layer.\",\"must\":[\"Compare a windshell with the rain jacket and insulated layer they already carry, and explain any advantage it offers.\",\"Assess its weight against how much it gets used over several days, without inventing figures.\",\"Cover wearing it while moving, at rest stops, and in camp.\",\"Be honest about its limits, including rain, little warmth on its own, and wear under a pack.\",\"Help readers decide whether to carry one or leave it at home.\",\"Use words, examples, assumed knowledge, and a natural tone suited to these readers.\",\"Be clear on first reading, accurate, useful, concise, and written specifically for this audience.\"],\"avoid\":[\"Explaining ultralight basics.\",\"Naming brands.\",\"Inventing or overstating claims or figures.\",\"Padding.\"]}"
 }

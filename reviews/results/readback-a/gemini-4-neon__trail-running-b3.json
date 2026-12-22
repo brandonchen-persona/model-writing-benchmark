@@ -2,12 +2,12 @@
   "model": "gemini-4-neon",
   "level": "low",
   "answered_as": "gemini-4-neon",
-  "input_tokens": 343,
-  "output_tokens": 891,
-  "reasoning_tokens": 695,
-  "cost_usd": 0.014394,
+  "input_tokens": 357,
+  "output_tokens": 1000,
+  "reasoning_tokens": 756,
+  "cost_usd": 0.016071,
   "finish_reason": "stop",
-  "seconds": 9.5,
-  "prompt_sha": "f01db4c06fe05852",
-  "text": "{\"reader\": \"Members of a trail running club reading the monthly newsletter; most run three or four times a week, already own a waterproof jacket, and like to argue about every gram.\", \"must\": [\"Write about windshell jackets for trail running\", \"Explain what a windshell adds for someone who already has a waterproof jacket\", \"Cover heat and sweat on climbs, and chill on ridges and descents\", \"Give a practical way to decide when to wear it, when to stow it, and when to leave it at home\", \"Weigh weight and packed size honestly against what is gained\", \"Be understandable on the first reading\", \"Give these readers something worth their time\", \"Ensure every part earns its place\", \"Use words, examples, and assumed knowledge that suit these readers\", \"Hold the requested tone naturally\"], \"avoid\": [\"Explaining general running or layering basics\", \"Naming brands\", \"Anything false, invented, or overstated\", \"Padding\"]}"
+  "seconds": 10.0,
+  "prompt_sha": "b00b0c8d69bb6df0",
+  "text": "```json\n{\n  \"reader\": \"Members of a trail running club who mostly run three or four times a week, already own a waterproof jacket, and like to argue about every gram.\",\n  \"must\": [\n    \"Write about windshell jackets for trail running\",\n    \"Explain what a windshell adds for someone who already has a waterproof jacket\",\n    \"Cover heat and sweat on climbs, and chill on ridges and descents\",\n    \"Give a practical way to decide when to wear it, when to stow it, and when to leave it at home\",\n    \"Weigh weight and packed size honestly against what is gained\",\n    \"Be understandable on the first reading and give these readers something worth their time\",\n    \"Use words, examples, and assumed knowledge suited to these readers, holding the tone naturally\"\n  ],\n  \"avoid\": [\n    \"Explaining general running or layering basics\",\n    \"Naming any brands\",\n    \"Anything false, invented, or overstated\",\n    \"Padding or parts that do not earn their place\",\n    \"Reading as written from a formula\"\n  ]\n}\n```"
 }
