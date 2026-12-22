@@ -61,7 +61,7 @@ The assistant running the benchmark, a Claude model, drafts and merges. Each com
 
 1. **Pilot, about 100 pieces.** Checks that the gateway passes prompts through unchanged, honors reasoning levels, answers with the model asked for, reports token counts and cuts off no input. Measures real cost, score spread and judge agreement, and whether judges can tell the three tones apart.
 2. **Screen, 3,648 pieces.** All 38 configurations on the 12 balanced cells in `config/screen-cells.yaml`, for all 4 readers, twice. The first pass finishes before the second starts, so a full comparison exists even if the run stops early.
-3. **Finals, 1,152 pieces.** The best configuration from each company plus 3 value picks, on 36 further balanced cells and all 4 readers. Each model enters at one reasoning level, the cheapest within the agreed margin of its best.
+3. **Finals, 1,152 pieces.** The best configuration from each company plus 3 value picks, on the 36 further cells in `config/finals-cells.yaml` and all 4 readers. With the screen that covers 48 of the 108 cells; the rest are not run. Each model enters at one reasoning level, the cheapest within the agreed margin of its best.
 4. **Write-up.**
 
 Once started, the run needs no one watching it. Each stage starts when the one before it finishes, finals included, and the projected total is logged first. It stops and sends a message only if the total would pass $500, a spending limit refuses the calls, or a pilot check fails.
@@ -130,7 +130,7 @@ Estimates at public list prices. The pilot replaces them with measured token cou
 | Pilot, proposals, votes and reviews | under 2 million | under 1 million | about $20 |
 | **Total** | **about 62 million** | **about 29 million** | **about $390** |
 
-If reasoning uses 2.5 times more tokens than assumed, the total is about $680, and the run stops at $500 to ask. These are list prices. A real bill can be lower with volume discounts or prompt caching.
+The optional extra-high stage is not in the table and adds up to about $75. If reasoning uses 2.5 times more tokens than assumed, the total is about $680, and the run stops at $500 to ask. These are list prices. A real bill can be lower with volume discounts or prompt caching.
 
 ## Running in batches
 
