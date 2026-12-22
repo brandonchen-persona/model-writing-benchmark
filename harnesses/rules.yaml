@@ -1,0 +1,21 @@
+# class: hard = code decides. default = code flags, a judge decides. judgment = judges only.
+# H1 holds R01 to R06. H2 and H3 hold all 18.
+rules:
+  - {id: R01, class: hard, in: [h1, h2, h3], name: No dashes as punctuation, check: "Any U+2012 to U+2015, a double hyphen, or a hyphen with a space on both sides"}
+  - {id: R02, class: hard, in: [h1, h2, h3], name: Banned words, check: "Case-insensitive whole words: delve delves delved delving elevate elevates elevated elevating seamless seamlessly unleash unleashes unleashed unleashing unlock unlocks unlocked unlocking ultimate robust robustly robustness leverage leverages leveraged leveraging crucial crucially game-changer game-changers 'game changer' furthermore moreover 'look no further' 'when it comes to'. 'elevation' and 'ultimately' are allowed."}
+  - {id: R03, class: default, in: [h1, h2, h3], name: No knock-down framing, check: "Flag 'not X. It is Y', 'not just X but Y', 'isn't about', 'less about X and more about'"}
+  - {id: R04, class: default, in: [h1, h2, h3], name: No summing-up last line, check: "Flag last sentences that start 'In short', 'So', 'Either way', 'That is', or mostly reuse the paragraph's words"}
+  - {id: R05, class: judgment, in: [h1, h2, h3], name: Not passive-aggressive}
+  - {id: R06, class: judgment, in: [h1, h2, h3], name: Concrete moments and no invented stories}
+  - {id: R07, class: hard, in: [h2, h3], name: "No exclamation marks, emoji or shouting", check: "'!', emoji code points, or an all-capital word of 3 or more letters that is also an ordinary word, so LATE fails and PDF or DWR pass"}
+  - {id: R08, class: hard, in: [h2, h3], name: No semicolons or parentheses, check: "';', '(' or ')'"}
+  - {id: R09, class: hard, in: [h2, h3], name: Sentences of 30 words or fewer, check: Count words per sentence}
+  - {id: R10, class: hard, in: [h2, h3], name: No question marks, check: "'?'"}
+  - {id: R11, class: default, in: [h2, h3], name: No stock openers, check: "First sentence starts 'Whether you', 'Picture this' or 'Imagine'"}
+  - {id: R12, class: default, in: [h2, h3], name: No habitual threes, check: "Flag 'X, Y and Z' and 'X, Y, and Z'"}
+  - {id: R13, class: default, in: [h2, h3], name: No stacked hedges, check: "Flag two or more of may, might, can, could, possibly, perhaps, potentially, often, somewhat in one clause"}
+  - {id: R14, class: default, in: [h2, h3], name: No reveal colons, check: Flag every colon followed by words}
+  - {id: R15, class: judgment, in: [h2, h3], name: Not salesy}
+  - {id: R16, class: judgment, in: [h2, h3], name: Not condescending}
+  - {id: R17, class: judgment, in: [h2, h3], name: No overclaiming}
+  - {id: R18, class: judgment, in: [h2, h3], name: No filler}
