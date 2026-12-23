@@ -531,6 +531,12 @@ def usd(value):
     return "n/a" if value is None else f"${value:.4f}"
 
 
+def read_jsonl(path):
+    if not path.exists():
+        return {}
+    return {r.pop("key"): r for r in map(json.loads, path.read_text().splitlines())}
+
+
 def report(runner):
     def decided(name):
         path = runner.out / f"{name}.json"
@@ -543,32 +549,69 @@ def report(runner):
     strictness = {j: table[j]["strictness"] for j in MODELS}
     screen = screen_rows(runner, strictness)
     finals = rows(runner.load("finals-pieces"), runner.load("finals-scores"), decided("judges-finals") or {}, strictness)
-    out = ["# Results", ""]
 
-    if finals:
-        groups = by_setup(finals)
+    # Setups run after the results were seen (scripts/extra.py): shown here, kept out of the official result.
+    more = runner.out.parent / "extra"
+    extra_pieces, extra_records, extra_pairs = (read_jsonl(more / f"extra-{n}.jsonl") for n in ("pieces", "scores", "pairs"))
+    added = rows(extra_pieces, extra_records, json.loads((more / "judges-extra.json").read_text()), strictness) if extra_pieces else {}
+    extras = set(by_setup(added))
+
+    def label(setup):
+        return name_of(setup) + (" (extra)" if setup in extras else "")
+
+    def picks(groups):
         found = {c: summary(g) for c, g in groups.items()}
         ranked = sorted(found, key=lambda c: -found[c]["overall"])
-        best = found[ranked[0]]
-        good = [c for c in ranked if as_good(found[c], best)]
+        good = [c for c in ranked if as_good(found[c], found[ranked[0]])]
         value = min(good, key=lambda c: found[c]["cost"])
         lead = difference(groups[ranked[0]], groups[ranked[1]]) if len(ranked) > 1 else None
-        out += [f"- Highest score in the finals: **{name_of(ranked[0])}**"
-                + (f", tied with {name_of(ranked[1])}: the gap is too small to tell apart." if lead and lead[1] <= 0 else "."),
-                f"- As good as it: {', '.join(name_of(c) for c in good)}.",
-                f"- Cheapest that is as good: **{name_of(value)}**, {usd(found[value]['cost'])} a piece.", "",
-                "## Finals", "",
-                "| Setup | Overall | Quality | Rules passed | Behind the best (95%) | Cost a piece | Cost per usable piece |",
+        lines = [f"- Highest score: **{label(ranked[0])}**"
+                 + (f", tied with {label(ranked[1])}: the gap is too small to tell apart." if lead and lead[1] <= 0 else "."),
+                 f"- As good as it: {', '.join(label(c) for c in good)}.",
+                 f"- Cheapest that is as good: **{label(value)}**, {usd(found[value]['cost'])} a piece."]
+        return found, ranked, lines
+
+    out, ran = ["# Results", ""], {}
+    if finals:
+        groups = by_setup(finals)
+        ran, ranked, lines = picks(groups)
+        winner = ranked[0]
+        out += ["## Official result", "", "As the protocol set it, from the finalists.", "", *lines]
+        if added:
+            groups |= by_setup(added)
+            ran, ranked, lines = picks(groups)
+            out += ["", "## With the two extra setups counted", "",
+                    "Claude Sonnet 5.6 and Opus 5.6 at high had the highest first-round scores, but the selection rule "
+                    "left them out of the finals. They ran on the same prompts afterwards, at the owner's request, "
+                    "so this is not the official result.", "", *lines]
+        out += ["", "## Finals" + (" and extra" if added else ""), "",
+                f"| Setup | Overall | Quality | Rules passed | Gap to {name_of(winner)} (95%) | Cost a piece | Cost per usable piece |",
                 "|---|---|---|---|---|---|---|"]
         for c in ranked:
-            s, gap = found[c], difference(groups[ranked[0]], groups[c])
-            out.append(f"| {name_of(c)} | {s['overall']:.1f} | {s['q']:.2f} | {s['r']:.0%} | "
-                       f"{gap[0]:.1f} ({gap[1]:.1f} to {gap[2]:.1f}) | {usd(s['cost'])} | {usd(s['per_usable'])} |")
+            s, gap = ran[c], difference(groups[c], groups[winner])
+            out.append(f"| {label(c)} | {s['overall']:.1f} | {s['q']:.2f} | {s['r']:.0%} | "
+                       f"{gap[0]:+.1f} ({gap[1]:+.1f} to {gap[2]:+.1f}) | {usd(s['cost'])} | {usd(s['per_usable'])} |")
 
     groups = by_setup(screen)
     found = {c: summary(g) for c, g in groups.items()}
-    out += ["", "## Within each company (screen)", "",
-            "A tie means the 95% interval of the gap to the company's best includes zero."]
+
+    def in_finals(setup):
+        if setup not in ran:
+            return "not run"
+        return f"{ran[setup]['overall']:.1f}" + (" (extra)" if setup in extras else "")
+
+    out += ["", "## Every model", "",
+            "Each model's best reasoning level in the first round (48 prompts), and every level of it that ran on the "
+            "finals prompts (144). Scores are out of 100.", "",
+            "| Model | Best level, first round | First-round score | Cost a piece | Finals score |", "|---|---|---|---|---|"]
+    best = [max((c for c in found if c[0] == m), key=lambda c: found[c]["overall"]) for m in MODELS
+            if any(c[0] == m for c in found)]
+    for c in sorted(best, key=lambda c: -found[c]["overall"]):
+        later = [f"{level}: {in_finals((c[0], level))}" for level in MODELS[c[0]]["levels"] if (c[0], level) in ran]
+        out.append(f"| {c[0]} | {c[1]} | {found[c]['overall']:.1f} | {usd(found[c]['cost'])} | {', '.join(later) or 'not run'} |")
+
+    out += ["", "## Within each company (first round)", "",
+            "Every model and reasoning level. A tie means the 95% interval of the gap to the company's best includes zero."]
     for company in dict.fromkeys(COMPANY.values()):
         own = sorted((c for c in found if COMPANY[c[0]] == company), key=lambda c: -found[c]["overall"])
         if not own:
@@ -576,12 +619,13 @@ def report(runner):
         tied = [c for c in own if c == own[0] or difference(groups[own[0]], groups[c])[1] <= 0]
         out += ["", f"### {company}", "", f"Best: {name_of(own[0])}. Cheapest tied with it: "
                 f"{name_of(min(tied, key=lambda c: found[c]['cost']))}.", "",
-                "| Setup | Overall | Quality | Rules passed | Cost a piece | Tied with best |", "|---|---|---|---|---|---|"]
+                "| Setup | Overall | Quality | Rules passed | Cost a piece | Tied with best | Finals score |",
+                "|---|---|---|---|---|---|---|"]
         out += [f"| {name_of(c)} | {found[c]['overall']:.1f} | {found[c]['q']:.2f} | {found[c]['r']:.0%} | "
-                f"{usd(found[c]['cost'])} | {'yes' if c in tied else 'no'} |" for c in own]
+                f"{usd(found[c]['cost'])} | {'yes' if c in tied else 'no'} | {in_finals(c)} |" for c in own]
 
     pool = [row for row in screen.values() if row["writer_level"] != "xhigh" or row["writer"].startswith("qwen")]
-    out += ["", "## Style guides", "", "The six rules that H1, H2 and H3 share. H0 was given no rules.", "",
+    out += ["", "## Style guides (first round)", "", "The six rules that H1, H2 and H3 share. H0 was given no rules.", "",
             "| Style guide | Shared rules followed | Quality short | Quality medium | Quality long |", "|---|---|---|---|---|"]
     for style in ("h0", "h1", "h2", "h3"):
         mine = [row for row in pool if row["style"] == style]
@@ -590,7 +634,7 @@ def report(runner):
         out.append(f"| {style.upper()} | {pilot.show(pilot.mean(kept) and 100 * pilot.mean(kept), 0)}% | "
                    + " | ".join(pilot.show(v) for v in quality) + " |")
     for tag, title in (("reader", "Reader"), ("length", "Length"), ("tone", "Tone"), ("brief", "Brief level")):
-        out += ["", f"## By {title.lower()}", "", f"| {title} | Quality | Rules passed |", "|---|---|---|"]
+        out += ["", f"## By {title.lower()} (first round)", "", f"| {title} | Quality | Rules passed |", "|---|---|---|"]
         for value_ in sorted({row[tag] for row in pool}):
             mine = [row for row in pool if row[tag] == value_]
             out.append(f"| {value_} | {pilot.mean([r['q'] for r in mine]):.2f} | {pilot.mean([r['r'] for r in mine]):.0%} |")
@@ -604,21 +648,26 @@ def report(runner):
         for rule, ok in row["rules"].items():
             if row["style"] != "h0" or rule.startswith("format"):
                 broken[rule].append(ok)
-    out += ["", "## Single rules", "", "Share of pieces that followed each.", "",
+    out += ["", "## Single rules (first round)", "", "Share of pieces that followed each.", "",
             ", ".join(f"{rule} {statistics.fmean(v):.0%}" for rule, v in sorted(broken.items())) + "."]
 
     verdicts = collections.defaultdict(collections.Counter)
-    every = finals
-    for record in runner.load("pairs").values():
+    every = finals | added
+    both_orders = [v for k, v in extra_pairs.items() if k[:-1] + str(1 - int(k[-1])) in extra_pairs]
+    for record in [*runner.load("pairs").values(), *both_orders]:
         answer = pair_verdict(record)
         if not answer or record["first"] not in every or record["second"] not in every:
             continue
-        sides = [name_of((every[k]["writer"], every[k]["writer_level"])) for k in (record["first"], record["second"])]
+        sides = [label((every[k]["writer"], every[k]["writer_level"])) for k in (record["first"], record["second"])]
         tally = verdicts[tuple(sorted(sides))]
         tally["same" if answer == "same" else sides[answer == "B"]] += 1
         tally["first shown won"] += answer == "A"
     if verdicts:
-        out += ["", "## Top three in pairs", "", "Each prompt judged in both orders. A check on the ranking; it changes no score.", ""]
+        note = "Each prompt judged in both orders by a judge from neither company. A check on the ranking; it changes no score."
+        if extra_pairs:
+            note += (f" The extra stopped at its spending limit after {len(extra_pairs):,} of 1,152 comparisons; "
+                     f"the {len(both_orders):,} with both orders are counted.")
+        out += ["", "## Head to head", "", note, ""]
         for (a, b), tally in verdicts.items():
             total = tally[a] + tally[b] + tally["same"]
             out.append(f"- {a} won {tally[a]}, {b} won {tally[b]}, same {tally['same']}. "
@@ -636,13 +685,20 @@ def report(runner):
         if records:
             with (runner.out / f"{stage}.jsonl").open("w") as handle:
                 handle.writelines(json.dumps({"key": k, **v}) + "\n" for k, v in records.items())
+    extra_answers = [*extra_pieces.values(), *extra_records.values(), *extra_pairs.values()]
+    everything += extra_answers
     wrong = sum(not run.same_model(runner.local["model_ids"][r["model"]], r["answered_as"]) for r in everything)
     cut = sum(r["finish_reason"] != "stop" for r in everything)
+    ledger = [json.loads(line) for line in run.LEDGER.read_text().splitlines()]
+    extra_cost = sum(e["cost_usd"] for e in ledger if e["stage"].startswith("extra-"))
     out += ["", "## The run", "",
-            f"- {len(everything):,} answers kept. Answered by a different model than asked: {wrong}. "
-            f"Stopped before finishing: {cut}.",
-            f"- Screen pieces with a score: {len(screen):,}. Finals pieces with a score: {len(finals):,}.",
-            f"- Spent in all, with the reviews and pilot: ${runner.total:.2f} of ${CAP_USD:.0f}."]
+            f"- {len(everything):,} answers kept" + (f", {len(extra_answers):,} of them from the extra" if extra_answers else "")
+            + f". Answered by a different model than asked: {wrong}. Stopped before finishing: {cut}.",
+            f"- First-round pieces with a score: {len(screen):,}. Finals: {len(finals):,}."
+            + (f" Extra: {len(added):,}." if added else ""),
+            f"- Spent in all, with the reviews and pilot: ${runner.total:.2f} of ${CAP_USD:.0f}"
+            + (f", of which the extra was ${extra_cost:.2f}." if extra_cost else "."),
+            "- Every piece and judge answer is in the `.jsonl` files here" + (" and in `../extra/`." if added else ".")]
     (runner.out / "report.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))
 

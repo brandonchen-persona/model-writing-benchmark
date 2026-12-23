@@ -46,6 +46,17 @@ def main():
     table = decided("judge-check")
     strictness = {j: t["strictness"] for j, t in table.items()}
     pieces, records, assigned = jsonl("finals-pieces"), jsonl("finals-scores"), decided("judges-finals")
+    more = run.ROOT / "results/extra"
+    extra_pieces = full.read_jsonl(more / "extra-pieces.jsonl")
+    if extra_pieces:
+        pieces |= extra_pieces
+        records |= full.read_jsonl(more / "extra-scores.jsonl")
+        assigned |= json.loads((more / "judges-extra.json").read_text())
+    extras = {(p["writer"], p["writer_level"]) for p in extra_pieces.values()}
+
+    def shown(setup):
+        return full.name_of(setup) + (" (extra)" if setup in extras else "")
+
     base = full.rows(pieces, records, assigned, strictness)
     ways = {
         "As run": {},
@@ -55,8 +66,8 @@ def main():
     }
     setups = list(full.by_setup(base))
     out = ["# How firm is the finals ranking", "",
-           "Overall score of each finalist when one scoring choice is changed. Made by `scripts/sensitivity.py` "
-           "from the saved answers.", ""]
+           "Overall score of each finalist when one scoring choice is changed, with the two extra setups that "
+           "were run after the results. Made by `scripts/sensitivity.py` from the saved answers.", ""]
     values = {}
     for label, change in ways.items():
         q = scored(pieces, records, assigned, change.get("strictness", strictness),
@@ -66,7 +77,7 @@ def main():
     ranked = sorted(setups, key=lambda c: -values["As run"][c]["overall"])
     out += ["| Setup | " + " | ".join(ways) + " | Quality only, as run |", "|---" * (len(ways) + 2) + "|"]
     for c in ranked:
-        out.append(f"| {full.name_of(c)} | " + " | ".join(f"{values[w][c]['overall']:.1f}" for w in ways)
+        out.append(f"| {shown(c)} | " + " | ".join(f"{values[w][c]['overall']:.1f}" for w in ways)
                    + f" | {values['As run'][c]['q']:.2f} |")
 
     out += ["", "## What holds back each finalist", "",
@@ -79,7 +90,7 @@ def main():
         mine = list(groups[c].values())
         hard = [all(ok for r, ok in row["rules"].items() if r in checks.HARD) or row["style"] == "h0" for row in mine]
         share = lambda xs: f"{statistics.fmean(xs):.0%}"
-        out.append(f"| {full.name_of(c)} | {share([r['usable'] for r in mine])} | "
+        out.append(f"| {shown(c)} | {share([r['usable'] for r in mine])} | "
                    f"{share([r['rules']['format words'] for r in mine])} | "
                    f"{share([r['rules']['format shape'] for r in mine])} | {share(hard)} | "
                    f"{share([r['q'] >= 4 for r in mine])} |")
@@ -88,7 +99,8 @@ def main():
     groups = full.by_setup(screen)
     out += ["", "## Screen leaders that did not reach the finals", "",
             "Each model entered the finals at one level, the cheapest within the margins of its best. That left "
-            "out the two highest screen scores. Gaps are on the same 48 screen prompts.", ""]
+            "out the two highest screen scores, which the extra then ran on the finals prompts (tables above). "
+            "Gaps here are on the same 48 screen prompts.", ""]
     for left_out in (("claude-sonnet-5-6", "high"), ("claude-opus-5-6", "high")):
         for finalist in (("gpt-6.3-astra", "low"), ("gpt-6.2-sol", "low")):
             gap, low, high = full.difference(groups[left_out], groups[finalist])

@@ -11,7 +11,7 @@ The numbers are in [report.md](report.md), and [sensitivity.md](sensitivity.md) 
 
 - **The top four are close, and their order depends on scoring choices.** The three Claude judges are the strictest and never score Claude pieces. Without the judge strictness correction, the Claude finalists lead. Using only the judges that could score both companies, Astra leads Sonnet by less than 1 point.
 - **The pair check ordered the top three the other way round**, by small margins: Sonnet, then Sol, then Astra. It changes no score.
-- **The two highest screen setups did not reach the finals, and an extra test shows that mattered.** Claude Sonnet 5.6 and Opus 5.6 at high lost their places because each model entered at its cheapest level within the margins. Run afterwards on the finals prompts, Sonnet at high scored 95.0, 0.9 points above Astra at low (95% 0.3 to 1.4). Counting it, the cheapest setup as good as the best is GPT-6.2 Sol at low, not Terra. The extra was added after the results were seen, so the picks above stay as the protocol set them. See [the extra report](../extra/report.md).
+- **The two highest screen setups did not reach the finals, and an extra test shows that mattered.** Claude Sonnet 5.6 and Opus 5.6 at high lost their places because each model entered at its cheapest level within the margins. Run afterwards on the finals prompts, Sonnet at high scored 95.0, 0.9 points above Astra at low (95% 0.3 to 1.4). Opus at high scored 94.5, which is tied with both Sonnet at high and Astra. Counting them, the cheapest setup as good as the best is GPT-6.2 Sol at low, not Terra. The extra was added after the results were seen, so the picks above stay as the protocol set them. See [the extra report](../extra/report.md).
 
 ## What else showed
 

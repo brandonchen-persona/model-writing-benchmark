@@ -1,9 +1,11 @@
 # How firm is the finals ranking
 
-Overall score of each finalist when one scoring choice is changed. Made by `scripts/sensitivity.py` from the saved answers.
+Overall score of each finalist when one scoring choice is changed, with the two extra setups that were run after the results. Made by `scripts/sensitivity.py` from the saved answers.
 
 | Setup | As run | No cap at 5 after the strictness shift | No strictness shift | Only Google, DeepSeek and Qwen judges | Quality only, as run |
 |---|---|---|---|---|---|
+| claude-sonnet-5-6 high (extra) | 95.0 | 95.1 | 97.0 | 94.3 | 4.73 |
+| claude-opus-5-6 high (extra) | 94.5 | 94.5 | 96.5 | 94.2 | 4.74 |
 | gpt-6.3-astra low | 94.1 | 94.3 | 93.3 | 93.2 | 4.67 |
 | gpt-6.2-sol low | 93.4 | 93.5 | 92.5 | 92.4 | 4.65 |
 | claude-sonnet-5-6 medium | 93.3 | 93.4 | 94.7 | 92.5 | 4.71 |
@@ -19,6 +21,8 @@ Share of finals pieces. A piece is usable when it keeps every format line and ev
 
 | Setup | Usable | Word count right | Shape right | Code-read rules all kept | Scored 4 or more |
 |---|---|---|---|---|---|
+| claude-sonnet-5-6 high (extra) | 94% | 94% | 98% | 99% | 100% |
+| claude-opus-5-6 high (extra) | 75% | 76% | 99% | 99% | 100% |
 | gpt-6.3-astra low | 93% | 94% | 100% | 100% | 99% |
 | gpt-6.2-sol low | 83% | 84% | 99% | 100% | 100% |
 | claude-sonnet-5-6 medium | 65% | 65% | 93% | 97% | 98% |
@@ -30,7 +34,7 @@ Share of finals pieces. A piece is usable when it keeps every format line and ev
 
 ## Screen leaders that did not reach the finals
 
-Each model entered the finals at one level, the cheapest within the margins of its best. That left out the two highest screen scores. Gaps are on the same 48 screen prompts.
+Each model entered the finals at one level, the cheapest within the margins of its best. That left out the two highest screen scores, which the extra then ran on the finals prompts (tables above). Gaps here are on the same 48 screen prompts.
 
 - claude-sonnet-5-6 high minus gpt-6.3-astra low: +1.4 points (95% +0.7 to +2.2).
 - claude-sonnet-5-6 high minus gpt-6.2-sol low: +1.9 points (95% +0.9 to +2.9).
