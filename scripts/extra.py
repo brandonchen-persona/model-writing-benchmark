@@ -88,7 +88,10 @@ def report(runner):
     out += [f"| {label(c)} | " + " | ".join(f"{values[w][c]['overall']:.1f}" for w in ways) + " |" for c in shown]
 
     tallies = collections.defaultdict(collections.Counter)
-    for record in runner.load("extra-pairs").values():
+    # Only prompts judged in both orders count, so which piece came first cannot tilt a tally.
+    pairs = runner.load("extra-pairs")
+    both_orders = {k: v for k, v in pairs.items() if k[:-1] + str(1 - int(k[-1])) in pairs}
+    for record in both_orders.values():
         answer = full.pair_verdict(record)
         if not answer:
             continue
@@ -114,6 +117,8 @@ def report(runner):
                                  if (p["writer"], p["writer_level"]) == c) for c in EXTRA}
     out += ["", "## The run", "",
             "- Word count right: " + ", ".join(f"{full.name_of(c)} {v:.0%}" for c, v in words.items()) + ".",
+            f"- Head to head: {len(pairs):,} of 1,152 comparisons ran before the ${APPROVED:.0f} limit; "
+            f"the tallies use the {len(both_orders):,} where both orders ran.",
             f"- {len(everything):,} answers kept. Answered by a different model than asked: {wrong}. Stopped before finishing: {cut}.",
             f"- This extra cost ${runner.total - MAIN_SPENT:.2f}. Spent in all: ${runner.total:.2f} of $500."]
     (runner.out / "report.md").write_text("\n".join(out) + "\n")

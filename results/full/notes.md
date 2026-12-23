@@ -11,7 +11,7 @@ The numbers are in [report.md](report.md), and [sensitivity.md](sensitivity.md) 
 
 - **The top four are close, and their order depends on scoring choices.** The three Claude judges are the strictest and never score Claude pieces. Without the judge strictness correction, the Claude finalists lead. Using only the judges that could score both companies, Astra leads Sonnet by less than 1 point.
 - **The pair check ordered the top three the other way round**, by small margins: Sonnet, then Sol, then Astra. It changes no score.
-- **The two highest screen setups did not reach the finals.** Claude Sonnet 5.6 and Opus 5.6 at high lost their places because each model entered at its cheapest level within the margins. On the same 48 prompts, Sonnet at high scored 1.4 points above Astra at low (95% 0.7 to 2.2). The highest of 38 setups on 48 prompts is likely to look better than it is, and the finals did not test it.
+- **The two highest screen setups did not reach the finals, and an extra test shows that mattered.** Claude Sonnet 5.6 and Opus 5.6 at high lost their places because each model entered at its cheapest level within the margins. Run afterwards on the finals prompts, Sonnet at high scored 95.0, 0.9 points above Astra at low (95% 0.3 to 1.4). Counting it, the cheapest setup as good as the best is GPT-6.2 Sol at low, not Terra. The extra was added after the results were seen, so the picks above stay as the protocol set them. See [the extra report](../extra/report.md).
 
 ## What else showed
 
@@ -24,4 +24,4 @@ The numbers are in [report.md](report.md), and [sensitivity.md](sensitivity.md) 
 - **Only 10 of the 13 models judged.** GPT-6.3 Astra, GPT-6.2 Sol and Gemini 3.8 Flash failed pass marks fixed in advance and scored no piece.
 - **No person scored anything.** These are the preferences of AI judges.
 
-Spent $375.34 of the $500 cap, including the reviews and the pilot. The screen and finals ran at `v3`.
+Spent $375.34 of the $500 cap, including the reviews and the pilot. The screen and finals ran at `v3`. The extra test took the total to $428.63.
