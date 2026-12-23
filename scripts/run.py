@@ -60,7 +60,8 @@ def request(local, model, prompt, level, system=None):
     body = {
         "model": local["model_ids"][model["id"]],
         "messages": ([{"role": "system", "content": system}] if system else []) + [{"role": "user", "content": prompt}],
-        "reasoning_effort": level,
+        # A dict sends other reasoning fields in place of the effort level.
+        **(level if isinstance(level, dict) else {"reasoning_effort": level}),
         "max_tokens": 60000,
         "stream": True,
         "stream_options": {"include_usage": True},

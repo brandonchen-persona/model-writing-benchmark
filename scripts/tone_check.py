@@ -2,7 +2,7 @@
 """Asks four judges to score pilot pieces again, this time with each tone defined.
 
 It covers every somber piece and a third of the thoughtful ones, to see whether judges missed
-the somber tone because they were never told what it means. `tone_check.py ratings` asks for a strength for each tone instead.
+the somber tone because they were never told what it means. `tone_check.py ratings` asks for a strength for each tone instead. Both ran against version 1.
 """
 import json
 import sys

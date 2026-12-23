@@ -1,6 +1,6 @@
 # Agreed criteria
 
-Voted by all 13 models, one vote per company ([the vote](../reviews/criteria-votes.md)). Their [vote on the changes](../reviews/change-votes.md) then updated the wording, and a [later vote](../reviews/formula-vote.md) added C8 and scaled the other weights down to make room. Scores run from 1 to 5.
+Voted by all 13 models, one vote per company ([the vote](../reviews/criteria-votes.md)). Their [vote on the changes](../reviews/change-votes.md) then updated the wording, and a [later vote](../reviews/formula-vote.md) added C8 and scaled the other weights down to make room. The owner dropped the somber tone after the pilot, so C5 no longer names it. Scores run from 1 to 5.
 
 Do not lower a criterion score only because a style, length or format rule was broken. Rules are scored separately.
 
@@ -30,7 +30,7 @@ The piece as a whole gives its real reader something worth their time, such as a
 
 ## C5. Tone (weight 8.9)
 
-The piece achieves a thoughtful, funny or somber tone, whichever was asked, sustains it, and suits it to the subject and reader. No tone is better than another. Do not mark a piece down because the requested tone is an unusual match for the subject or reader.
+The piece achieves a thoughtful or funny tone, whichever was asked, sustains it, and suits it to the subject and reader. No tone is better than another. Do not mark a piece down because the requested tone is an unusual match for the subject or reader.
 
 1: absent or wrong. 3: present in places, or forced. 5: consistent and natural.
 

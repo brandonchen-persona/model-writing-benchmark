@@ -1,15 +1,15 @@
-# 12 of the 108 cells, each run twice for all 4 scenarios. Each style guide, brief level, length
+# 12 of the 72 cells, each written twice for all 4 readers. Each style guide, brief level, length
 # and tone appears equally often, and each style guide meets each brief level once.
 cells:
   - {style: h0, brief: b1, length: short, tone: thoughtful}
-  - {style: h0, brief: b2, length: long, tone: somber}
-  - {style: h0, brief: b3, length: medium, tone: funny}
-  - {style: h1, brief: b1, length: medium, tone: funny}
-  - {style: h1, brief: b2, length: short, tone: somber}
-  - {style: h1, brief: b3, length: long, tone: thoughtful}
-  - {style: h2, brief: b1, length: short, tone: thoughtful}
-  - {style: h2, brief: b2, length: long, tone: funny}
-  - {style: h2, brief: b3, length: medium, tone: somber}
-  - {style: h3, brief: b1, length: long, tone: somber}
-  - {style: h3, brief: b2, length: medium, tone: thoughtful}
+  - {style: h0, brief: b2, length: medium, tone: funny}
+  - {style: h0, brief: b3, length: long, tone: funny}
+  - {style: h1, brief: b1, length: long, tone: funny}
+  - {style: h1, brief: b2, length: short, tone: thoughtful}
+  - {style: h1, brief: b3, length: medium, tone: thoughtful}
+  - {style: h2, brief: b1, length: long, tone: thoughtful}
+  - {style: h2, brief: b2, length: short, tone: funny}
+  - {style: h2, brief: b3, length: medium, tone: thoughtful}
+  - {style: h3, brief: b1, length: medium, tone: funny}
+  - {style: h3, brief: b2, length: long, tone: thoughtful}
   - {style: h3, brief: b3, length: short, tone: funny}
