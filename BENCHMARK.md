@@ -68,6 +68,8 @@ The assistant running the benchmark, a Claude model, drafts and merges. Each com
 
 Once started, the run needs no one watching it. Each stage starts when the one before it finishes, finals included, and the projected total is logged first. It stops and sends a message only if the total would pass $500, a spending limit refuses the calls, or a pilot check fails.
 
+**Extra, added after the results.** The selection rule left the two highest screen setups, Claude Sonnet 5.6 and Opus 5.6 at high, out of the finals. At the owner's request `scripts/extra.py` runs both on the finals prompts with the same judges and strictness correction, plus head-to-head pairs against the two leading finalists, within $55. It is reported apart in `results/extra/` and does not change the main result.
+
 ## How many runs
 
 Every configuration runs each of the 48 screen prompts once. Finalists reach 192 pieces each.

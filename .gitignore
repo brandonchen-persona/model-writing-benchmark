@@ -1,3 +1,4 @@
 scripts/local.json
 __pycache__/
 results/full/raw/
+results/extra/raw/
