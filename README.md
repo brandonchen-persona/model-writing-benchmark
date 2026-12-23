@@ -2,7 +2,7 @@
 
 Which is the cheapest model that writes as well as the best one? A test of Anthropic, OpenAI, Google, DeepSeek and Qwen models writing about windshell jackets for four kinds of reader.
 
-**Status: the models agreed the test and a pilot has run. Version 2 (`v2`) drops the somber tone and cuts back judging. The screen and finals have not run.**
+**Status: the models agreed the test and a pilot has run. The screen and finals run version 3 (`v3`) with `scripts/full.py`, and no results are in yet.**
 
 Start with [BENCHMARK.md](BENCHMARK.md).
 

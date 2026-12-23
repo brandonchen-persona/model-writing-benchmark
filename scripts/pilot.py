@@ -90,7 +90,8 @@ def paragraph_plan(length):
 
 def judged_checks(piece):
     found = [{"id": f"P{n}", "rule": line} for n, line in enumerate(paragraph_plan(piece["length"]), 1)]
-    style = piece["style"]
+    # An H0 piece was given no rules; the full run still checks the shared ones on it, as the baseline.
+    style = "h1" if piece["style"] == "h0" and piece.get("baseline") else piece["style"]
     if style != "h0":
         numbered = dict(re.findall(r"^(\d+)\. (.+)$", run.read(f"harnesses/{style}.md"), re.M))
         numbers = run.rule_numbers(style)
