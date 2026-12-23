@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2076,
+  "output_tokens": 3138,
+  "reasoning_tokens": 2868,
+  "cost_usd": 0.002194,
+  "finish_reason": "stop",
+  "seconds": 14.1,
+  "prompt_sha": "719c198d96d967cb",
+  "piece": "gpt-6.3-astra__high__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"The thin fabric cuts the wind so you lose less heat at stops, but it adds little insulation.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"On breezy evenings, a lightweight windshell over your running shirt is a good compromise.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"tuck the shell into your running belt\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If gusts are in the forecast, tuck the shell into your running belt; on mild, calm evenings, leave it home.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Some windshells shed a brief drizzle, but steady rain will soak through.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Unzip before you get sweaty and zip back up at that one light you\u2019ve never once caught green.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"that one light you\u2019ve never once caught green\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

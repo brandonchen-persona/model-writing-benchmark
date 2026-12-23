@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 3414,
+  "output_tokens": 3020,
+  "reasoning_tokens": 2151,
+  "cost_usd": 0.055542,
+  "finish_reason": "stop",
+  "seconds": 22.9,
+  "prompt_sha": "646fcc050e4e2c3e",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell is water-resistant, not waterproof, so it will not keep you dry in steady rain.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Traffic lights make it harder, because sweat cools fast once you stop generating heat.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Once warm, the simplest option is to tie the sleeves around your waist, which keeps the jacket out of the way until you need it again. Tie it loosely at one side so the jacket swings less against your legs.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"Water-repellent finishes also wear off with washing, so a shell that was fine last winter may now let water in sooner.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"A wrong guess is easy to put right, so judge the air honestly before you head out.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"Evening runs on city streets ask for something different from runs in a park.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": true,\n      \"quote\": \"Evening runs on city streets ask for something different from runs in a park.\"\n    }\n  ]\n}\n```"
+}

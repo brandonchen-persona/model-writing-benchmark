@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2550,
+  "output_tokens": 549,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.04236,
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "prompt_sha": "dbdcc7afdcd3cd82",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still. Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour, so your dedicated rain gear remains necessary.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge. You climb hard in the trees, soaked in your own sweat, and step out into a gray gale that chills your skin to the bone.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"}],\"tone\":{\"name\":\"somber\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour, so your dedicated rain gear remains necessary. The fabric also provides zero insulation of its own when you stop to rest on a frozen stone.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Walking in only a base layer invites a deep chill that drains your strength over the miles.\"}]}"
+}

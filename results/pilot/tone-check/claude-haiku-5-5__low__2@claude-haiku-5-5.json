@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3949,
+  "output_tokens": 1783,
+  "reasoning_tokens": 1006,
+  "cost_usd": 0.001286,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "8e019e1929f450ec",
+  "piece": "claude-haiku-5-5__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Wind passes through the weave slowly, so the chill on a damp shirt drops far less.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose by fit first, since a jacket that flaps or bunches at the arms will rub on every stride.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"For a runner caught in a gust on an exposed climb, it keeps the body working rather than slowly losing heat.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Carry it in a waist pack or pocket on routes where the weather can change, and leave it home only on short runs in settled conditions.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Dry it promptly after a wet run so the face fabric keeps its water-repellent finish and does not hold moisture against the skin.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It is not waterproof, and a steady rain will soak through its face fabric within a short time.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"On a trail run the weather rarely stays where the forecast left it.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"The thin fabric breathes well enough that a runner working hard will seldom overheat inside one on moderate days.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2143,
+  "output_tokens": 3648,
+  "reasoning_tokens": 3339,
+  "cost_usd": 0.00251,
+  "finish_reason": "stop",
+  "seconds": 16.7,
+  "prompt_sha": "60e57b85f08101fa",
+  "piece": "claude-sonnet-5-6__low__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell fills that gap\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose by air permeability as well as weight, since the lightest model may feel like wearing a very fashionable sandwich bag, and get a hood that stays put over a cap.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"a windshell buried beneath five days of food is just a rumor.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Carry it for breezy, cool, mostly dry routes, but leave it home if your rain jacket breathes well enough or the forecast is warm and still.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"It is not waterproof, however, and its water-repellent finish will surrender to steady rain with very little negotiation.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose by air permeability as well as weight, since the lightest model may feel like wearing a very fashionable sandwich bag, and get a hood that stays put over a cap.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"the wind has started treating your sweaty back as a personal project\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

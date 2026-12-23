@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2142,
+  "output_tokens": 4986,
+  "reasoning_tokens": 4547,
+  "cost_usd": 0.0342,
+  "finish_reason": "stop",
+  "seconds": 25.8,
+  "prompt_sha": "a04a83ee311c9e12",
+  "piece": "gpt-6-luna__high__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell plugs that awkward gap: it cuts wind and takes the edge off without posing as another raincoat.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Choose one when wind, active use, or frequent stops justify its ounces.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"your puffy is too warm for climbing and too precious for sweat\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Leave it behind in calm weather if your rain shell covers the gap.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"But it is not waterproof: prolonged rain soaks through\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Carry it within reach and put it on before you cool down.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"Think trail comfort, not emergency shelter with excellent marketing.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

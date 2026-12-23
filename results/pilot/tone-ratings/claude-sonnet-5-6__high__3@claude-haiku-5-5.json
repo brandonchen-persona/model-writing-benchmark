@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5091,
+  "output_tokens": 2311,
+  "reasoning_tokens": 1524,
+  "cost_usd": 0.001665,
+  "finish_reason": "stop",
+  "seconds": 9.9,
+  "prompt_sha": "9f134013dbdedcb4",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Compared with your puffy, it offers far less warmth and much more tolerance for effort.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Your rain jacket and puffy earn their weight even if they only matter during the worst hour of the trip.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Over a puffy it adds less, since the puffy's face fabric already resists some wind.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"I would carry one where cool mornings, long ridges or persistent dry wind could keep it on for hours each day. I would leave it behind for hot, sheltered trails\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It dries quickly, and body heat can often push a damp shirt toward dry underneath it.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Blowing through the fabric gives a rough comparison, since easier airflow means less trapped sweat but also less wind protection.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Many of us just put up with it until fatigue makes the chill harder to shrug off.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"It dries quickly, and body heat can often push a damp shirt toward dry underneath it.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

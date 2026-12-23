@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3384,
+  "output_tokens": 1102,
+  "reasoning_tokens": 599,
+  "cost_usd": 0.000889,
+  "finish_reason": "stop",
+  "seconds": 9.7,
+  "prompt_sha": "35e1fd7975325815",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"You can open the zip and push up the sleeves as the slope steepens, then close up at the top without removing your pack.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"I would carry one where cool mornings, long ridges or persistent dry wind could keep it on for hours each day. I would leave it behind for hot, sheltered trails, or for trips so wet that the rain jacket will rarely come off.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"A hot, hard climb will still leave you sweaty, especially where the pack covers your back.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"In between, count how often on recent trips you walked cold or clammy for want of a middle option.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Many windshells weigh somewhere around 50 to 150 grams, a modest but real addition when your other layers already cover the essentials.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A hood and full zip add range, while leaving off the hood or using a half zip saves weight.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Changing layers at every turn of a ridge gets old by the second day.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":true,\"quote\":\"It dries quickly, and body heat can often push a damp shirt toward dry underneath it.\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

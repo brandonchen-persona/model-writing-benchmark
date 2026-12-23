@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 3385,
+  "output_tokens": 6146,
+  "reasoning_tokens": 5660,
+  "cost_usd": 0.004195,
+  "finish_reason": "stop",
+  "seconds": 26.3,
+  "prompt_sha": "6089fdcd443d335e",
+  "piece": "gpt-6-luna__high__3",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"On a sustained climb, body heat rises quickly, and a windshell can turn a cold headwind into manageable airflow rather than a sealed layer.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Weigh the shell with its stuff sack, if it has one, and see whether its packed shape fits your usual vest.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Test it at your usual effort, since the fabric that feels airy walking may feel sticky at threshold pace.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Stow it on a climb when you are overheating, then retrieve it before exposed terrain rather than after you cool.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Some shed a brief sprinkle, while persistent rain can soak through, so treat any water resistance as limited.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"A shell that stays buried because access is awkward may be weight without much practical value.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Think of it as a comfort option for dry, windy running, while the waterproof stays your protection for sustained rain.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Think of it as a comfort option for dry, windy running, while the waterproof stays your protection for sustained rain.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

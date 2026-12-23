@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 745,
+  "output_tokens": 4296,
+  "reasoning_tokens": 3963,
+  "cost_usd": 0.002689,
+  "finish_reason": "stop",
+  "seconds": 15.7,
+  "prompt_sha": "e87e29cbe4dbce4c",
+  "writer": "deepseek-v4p1-flash-1214",
+  "writer_level": "low",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On a cold commute, sweat builds under a heavy jacket, then chills you at every red light. A windshell sits over a base layer and a light midlayer, where it handles moving air. It blocks wind while letting some vapor escape, so your core stays steady on flat streets and open bridges. Its role is to cut wind while you keep pedaling, not to store heat. A windshell also packs small enough to fit a bag when the weather turns mild. On a dark morning, it gives you a light outer layer you can open as the ride warms.\n\nA windshell cuts the chill from headwind and downhill speed, and it sheds light rain long enough to reach shelter. The fabric breathes enough for steady riding, though hard efforts still trap moisture inside. It does not warm you by itself, so add a fleece when the air drops near freezing. It will not keep you dry in sustained rain, and it cannot replace a waterproof shell. Windproof fabric can feel clammy when you stop moving, so open vents before a long wait. A thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\n\nChoose a windshell with a full front zip and pit vents so you can dump heat on climbs. Look for a cut that clears a backpack strap without bunching at the shoulders. A light color helps drivers see you in low morning light. Carry it on days with a sharp temperature swing or a forecast of wind. Leave it at home in steady warm rain, where a waterproof layer matters more. Put it on before a long descent and open it when you slow for traffic."
+}

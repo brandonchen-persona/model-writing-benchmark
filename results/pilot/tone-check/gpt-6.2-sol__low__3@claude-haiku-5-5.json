@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5002,
+  "output_tokens": 2264,
+  "reasoning_tokens": 1544,
+  "cost_usd": 0.001632,
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "prompt_sha": "c5dc74b974fc54ad",
+  "piece": "gpt-6.2-sol__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Open it partway as the grade kicks up, then see if you stop feeling hotter.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"On a hard climb, a windshell can still leave your shirt soaked.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Check the packed size in the pocket you would actually use, beside whatever already lives there.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry the windshell if either looks long or cool enough that you would want wind protection for more than a brief crossing.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"The jacket will slow the loss of heat from damp clothing, but it adds little insulation of its own.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Think about the stretch of trail where you would actually reach for a jacket.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A tiny shell buried under your kit is more bother to put on at every change in exposure than one you can reach without taking off your vest.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

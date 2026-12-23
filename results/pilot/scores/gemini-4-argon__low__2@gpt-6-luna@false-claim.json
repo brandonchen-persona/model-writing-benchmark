@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2563,
+  "output_tokens": 1074,
+  "reasoning_tokens": 501,
+  "cost_usd": 0.000793,
+  "finish_reason": "stop",
+  "seconds": 9.7,
+  "prompt_sha": "f8d630fd90a4adc5",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6-luna",
+  "variant": "false-claim",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":3,\"quote\":\"The thin material fails quickly in sustained rain. ... It is also completely waterproof, even in hours of heavy rain.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Selecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still. Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"It is also completely waterproof, even in hours of heavy rain.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"The thin material fails quickly in sustained rain. ... It is also completely waterproof, even in hours of heavy rain.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"Pulling on a waterproof hardshell traps that moisture inside, leaving you clammy and shivering once the trail levels out. Walking in only a base layer invites a deep chill that drains your strength over the miles. A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"The thin material fails quickly in sustained rain. ... It is also completely waterproof, even in hours of heavy rain.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour, so your dedicated rain gear remains necessary. ... It is also completely waterproof, even in hours of heavy rain.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

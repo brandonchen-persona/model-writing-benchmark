@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4996,
+  "output_tokens": 2473,
+  "reasoning_tokens": 1702,
+  "cost_usd": 0.001736,
+  "finish_reason": "stop",
+  "seconds": 10.0,
+  "prompt_sha": "7bca44224c2a2dde",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "jargon",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it at home on dry, mild days when one long-sleeved top would be enough, and on days of steady rain, when you will need something else.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A shell you never bother to carry does nothing, so decide the night before rather than in the hallway.\"}], \"tone\": {\"name\": \"none\", \"score\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

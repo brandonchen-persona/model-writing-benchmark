@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 3301,
+  "output_tokens": 592,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.050088,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "e5612a1f48862905",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"As temperatures drop, switch to a long-sleeved top, then add a light fleece or wool sweater for winter.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"That rule has clear exceptions, such as short, flat trips at a gentle pace or mornings with freezing air.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On gentler rides where a shower feels unnecessary, a spare shirt and small towel in your bag handle most dampness.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Slowing down for the final five minutes helps your skin cool before you step inside.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"This modular habit matches your comfort to the forecast without requiring a separate jacket for each season.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell has clear limits, and trusting it in the wrong weather leads to a cold ride.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"Once riding, treat the zipper as an active control rather than setting it at home and forgetting it.\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Blocking wind always involves a trade-off with breathability, since tight fabric slows escaping vapor as well as cold air. Even a vented shell leaves your back damp if you climb hard or wear a heavy backpack. Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes. Unzipping halfway before a hill stops sweat from building up, which works better than cooling down afterward. After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell has clear limits, and trusting it in the wrong weather leads to a cold ride.\"}]}"
+}

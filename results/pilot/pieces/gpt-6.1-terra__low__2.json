@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 723,
+  "output_tokens": 413,
+  "reasoning_tokens": 30,
+  "cost_usd": 0.002788,
+  "finish_reason": "stop",
+  "seconds": 11.2,
+  "prompt_sha": "b7b122cd8de6577f",
+  "writer": "gpt-6.1-terra",
+  "writer_level": "low",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "A sheltered climb can leave you warm and damp, while the exposed ridge above draws heat away with every gust. Your pace may fall on uneven ground, and the warmth you counted on can disappear before you reach the descent. A windshell gives you a thin layer to put between your damp clothing and moving air. It suits runs where conditions change quickly but a heavier jacket would spend most of the day in your pack. On a long descent, it can slow the chill that follows when you stop working as hard. It also has limits that matter when the forecast turns severe or help is far away.\n\nMost windshells use tightly woven synthetic fabric that reduces airflow without holding much warmth of its own. That reduced airflow helps preserve the warm air near your body, especially when your shirt is damp with sweat. Breathability varies by fabric, and hard climbing can still leave moisture trapped inside the jacket. A front zip lets you release heat before your clothing becomes too wet, though open fabric offers less protection. Some jackets shed light drizzle for a short time, but they are not substitutes for waterproof shells in sustained rain. In cold, wet conditions, a windshell alone may leave you dangerously exposed, particularly if injury forces you to stop.\n\nChoose a fit that allows free arm movement and leaves room for the layers you expect to wear underneath. A hood, secure cuffs and a hem adjustment can reduce drafts, though each feature adds some weight or bulk. Check the forecast and consider the exposure, distance and consequences of an unexpected stop before deciding what to carry. On a mild, sheltered route close to home, you may choose to leave the jacket behind. On a remote ridge, pack it where you can reach it without emptying your bag, and add warmer or waterproof layers when conditions demand them. Put it on before you become deeply chilled, then loosen or remove it when exertion makes you sweat."
+}

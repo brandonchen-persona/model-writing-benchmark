@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3433,
+  "output_tokens": 646,
+  "reasoning_tokens": 117,
+  "cost_usd": 0.006663,
+  "finish_reason": "stop",
+  "seconds": 8.5,
+  "prompt_sha": "aa5ef0220dfae936",
+  "piece": "gpt-6-luna__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"If the shell becomes clammy, changing your pace or removing it may work better than expecting its fabric to manage all your sweat.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"If you regularly hike in cool, dry wind, it may earn its weight by keeping the rain jacket packed and reducing layer changes.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Your rain jacket still has to come along if rain is possible, so a windshell does not replace that safeguard.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"After several days, judge it by hours worn and comfort gained, not by whether it seemed useful once.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"the shell does little once you stop moving for long\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Keep the rain jacket ready for persistent rain, and avoid treating a windshell\u2019s water resistance as dependable rain protection.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"That gap is the windshell\u2019s territory, and its value depends on how often your route puts you there.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"The choice is about a frequent comfort problem, not a universal addition to an ultralight kit.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Consider your routes, season, pace, and how often wind makes your current layers uncomfortable.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"the shell does little once you stop moving for long\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Keep the rain jacket ready for persistent rain, and avoid treating a windshell\u2019s water resistance as dependable rain protection.\"}]}"
+}

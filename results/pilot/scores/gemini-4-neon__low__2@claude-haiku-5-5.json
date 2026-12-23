@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3807,
+  "output_tokens": 2199,
+  "reasoning_tokens": 1379,
+  "cost_usd": 0.00148,
+  "finish_reason": "stop",
+  "seconds": 12.0,
+  "prompt_sha": "5709a05cc2cd30e8",
+  "piece": "gemini-4-neon__low__2",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"leaving you heavy and cold blocks from home\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose a cut that fits over a midweight fleece without flapping loudly in a crosswind. Reflective trim on the cuffs and back matters on dark city streets where drivers rarely look for runners.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Tall glass buildings funnel harsh gusts down narrow streets, and long red lights force you to stand still in damp clothes.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If the forecast threatens rain, leave the windshell on its hook and accept the weight of a true rain jacket. On dry, uncertain mornings, you can fold the shell into its own chest pocket and carry it in your hand.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Tightly woven fabric slows the wind enough to keep your core temperature steady on open bridges.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The shell also holds no real insulation of its own, so it relies entirely on the base layer underneath.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell occupies the narrow, quiet space between those two failures.\"}], \"tone\": {\"name\": \"none\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Tightly woven fabric slows the wind enough to keep your core temperature steady on open bridges.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2029,
+  "output_tokens": 335,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.007408,
+  "finish_reason": "stop",
+  "seconds": 4.6,
+  "prompt_sha": "30c0e76ad70ccb78",
+  "piece": "deepseek-v4p1-flash-1214__high__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Wear it on the windy first mile, unzip or shed it once warm\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is the thin packable layer you pull over a base layer or light fleece to block wind while letting heat escape.\"},\n    {\"id\": \"C3\", \"score\": 4, \"quote\": \"Your first bike commute can feel like a climate guessing game: chilly start, sweaty middle, and a headwind with a grudge.\"},\n    {\"id\": \"C4\", \"score\": 3, \"quote\": \"Choose one with a zip and room for a light fleece; a sausage-tight windshell invites regret.\"},\n    {\"id\": \"C6\", \"score\": 4, \"quote\": \"to block wind while letting heat escape\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"Pause at a cold light and the chill sneaks back in.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"a headwind with a grudge\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

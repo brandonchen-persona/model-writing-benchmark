@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2608,
+  "output_tokens": 514,
+  "reasoning_tokens": 56,
+  "cost_usd": 0.005178,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "7252d4f00e70c581",
+  "piece": "gpt-6.3-astra__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A more permeable fabric lets sweat evaporate more readily on steep climbs but offers less protection on a windy ridge.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin, tightly woven jacket that cuts the wind reaching your damp shirt.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"For a long crossing above the trees, keep it in a pocket you can reach without taking off your pack.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"On a short, sheltered loop with an easy retreat, you may have little reason to carry a windshell.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish can shed brief drizzle, but sustained rain will usually soak through.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on before you leave shelter, while your hands are still warm enough to work the zip.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"If it has a hood, check that you can see the ground at your feet with the hood drawn snug.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

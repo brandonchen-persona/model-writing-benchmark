@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2037,
+  "output_tokens": 335,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.007424,
+  "finish_reason": "stop",
+  "seconds": 4.5,
+  "prompt_sha": "80b529e534b2136e",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"when the forecast is insulting but your arms are still cold\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"You own a waterproof jacket, yet it feels like wearing a sauna when the trail is breezy and mild. A windshell is the sensible middle child\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"costs fewer grams than your gel supply\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it when wind, summit ridges, or long descents are likely; leave it when the plan is coffee-paced shelter.\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"blocks gusts, breathes better, and costs fewer grams than your gel supply\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"Think of it as a windy-day trick, not a mountain rescue plan.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell is the sensible middle child\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

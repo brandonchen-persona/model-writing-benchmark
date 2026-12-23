@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3301,
+  "output_tokens": 593,
+  "reasoning_tokens": 111,
+  "cost_usd": 0.006266,
+  "finish_reason": "stop",
+  "seconds": 9.7,
+  "prompt_sha": "e5612a1f48862905",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"As temperatures drop, switch to a long-sleeved top, then add a light fleece or wool sweater for winter.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In steady rain, water soon pushes through fabric and seams, so a waterproof jacket with taped seams is needed instead.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Ordinary tops paired with one thin outer shell handle these shifts well, so you do not need cycling clothing.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Slowing down for the final five minutes helps your skin cool before you step inside.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Even a vented shell leaves your back damp if you climb hard or wear a heavy backpack.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A windshell has clear limits, and trusting it in the wrong weather leads to a cold ride.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Unzipping halfway before a hill stops sweat from building up\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell has clear limits, and trusting it in the wrong weather leads to a cold ride.\"}]}"
+}

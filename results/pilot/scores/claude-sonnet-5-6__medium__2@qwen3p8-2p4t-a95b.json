@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2695,
+  "output_tokens": 8561,
+  "reasoning_tokens": 7768,
+  "cost_usd": 0.056756,
+  "finish_reason": "stop",
+  "seconds": 46.0,
+  "prompt_sha": "f8a9393e929082dc",
+  "piece": "claude-sonnet-5-6__medium__2",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Its place is between a bare shirt and a true waterproof shell, on days that are cold or exposed but mostly dry.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"The cold on a trail run often arrives after the climb, when your shirt is wet and the ridge offers no shelter.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Try it over your running pack if you hope to pull it on without stopping to unpack.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"It weighs little enough to be forgotten until needed.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"Steady rain will soak through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Put it on just before you reach the exposed ground, while warmth remains.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"blow through the fabric and notice the resistance\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

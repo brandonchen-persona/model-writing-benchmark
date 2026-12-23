@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "high",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 726,
+  "output_tokens": 1227,
+  "reasoning_tokens": 857,
+  "cost_usd": 0.013722,
+  "finish_reason": "stop",
+  "seconds": 21.3,
+  "prompt_sha": "2ada3a4df5edc658",
+  "writer": "gpt-6.2-sol",
+  "writer_level": "high",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Wind can cut through your shirt on the first few blocks, before your legs settle into their pace. By the time you reach the long rise, the layer that kept you comfortable at the first light can start to hold too much heat. A windshell gives you a thin outer layer for the stretches where moving air strips warmth from your torso. Wear it over a base layer that manages sweat, adding a thin fleece between them on colder mornings. Once you warm up, the base layer and shell may be enough. Allow for more insulation if the route includes long descents or waits at exposed junctions.\n\nThe tightly woven fabric slows the air reaching your inner layers, which matters most on a descent or a bridge with no shelter. The shell adds little insulation of its own. It also slows the escape of some heat and moisture, so sweat can collect under it on a sustained climb. If your shirt gets damp, you may feel the chill again as soon as your pace drops. A water-repellent finish may shed a brief drizzle, but a typical windshell will wet through in steady rain. Take a waterproof shell if you expect rain to last through much of the ride.\n\nChoose a cut that covers your lower back when you reach for the bars and leaves enough room for the layers you wear underneath. Check that you can work the zipper with your usual gloves while stopped. If the ride home is likely to be colder, carry the shell where you can reach it without unpacking your work bag. Leave it behind if both rides will be mild and your usual riding shirt is enough for the exposed parts of the route. Open the zipper before a long climb, or pull over and stow the shell if you are still getting hot. Put it back on before the descent, while you still have some warmth from the climb."
+}

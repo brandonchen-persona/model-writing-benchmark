@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 221,
+  "output_tokens": 2212,
+  "reasoning_tokens": 2024,
+  "cost_usd": 0.033843,
+  "finish_reason": "stop",
+  "seconds": 16.8,
+  "prompt_sha": "1e2b3aa863be7740",
+  "writer": "gemini-4-neon",
+  "writer_level": "low",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You already pack a rain jacket that doubles as a personal sauna and a puffy that cooks you on climbs. Adding another layer feels like heresy after you sawed your toothbrush in half. Yet a tiny windshell bridges that gap, blocking biting gusts while letting your sweat actually escape.\n\nOn breezy ridges, it feels like magic, trapping a thin layer of warmth without soaking your baselayer in sweat. Just remember it is a windshell, not a miracle, so it surrenders to real rain within minutes. It also provides zero static warmth, meaning it never replaces your puffy at camp.\n\nChoose a hooded model around two ounces with decent breathability, unless you enjoy wearing a glorified garbage bag. Pack it for exposed, windy routes, and leave it home if you are hiking through a humid, tree-choked monsoon. Keep it stuffed in an outside pocket so you can throw it over a fleece before your fingers go numb."
+}

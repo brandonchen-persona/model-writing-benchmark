@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5025,
+  "output_tokens": 1956,
+  "reasoning_tokens": 1063,
+  "cost_usd": 0.001481,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "62223eb0ae75639e",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Part of what keeps you warm in a running shirt is the thin layer of warm air it holds close to your skin. Wind blows some of that air away, especially if the shirt is made of a loose knit.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Wind funnels between tall buildings... You\u2019re making less heat now, and the wind cools you quickly if your shirt is damp with sweat... If you run without a pack, decide where the jacket will go once you\u2019re warm enough to take it off.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Then you reach a busy crossing just as the signal changes and have to stand still for a minute.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you usually warm up by the end of the first block, you can probably leave the jacket at home. On mild, humid evenings, even a thin shell can leave you feeling clammy at an easy pace.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"Give some thought to how warm you felt on your last run at a similar pace in similar weather.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A windshell may shed a little drizzle, but it won\u2019t keep you dry in steady rain. Water can soak through the fabric or find its way in along the seams\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A shell you carried for most of the run can feel particularly welcome on that walk.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Those swings make it hard to judge what to wear for even a few miles around the neighborhood.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

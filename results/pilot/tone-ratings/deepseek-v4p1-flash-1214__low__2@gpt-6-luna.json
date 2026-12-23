@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2574,
+  "output_tokens": 933,
+  "reasoning_tokens": 414,
+  "cost_usd": 0.000724,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "885a0b990660a498",
+  "piece": "deepseek-v4p1-flash-1214__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"\u201cA windshell sits over a base layer and a light midlayer, where it handles moving air.\u201d\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"\u201cPut it on before a long descent and open it when you slow for traffic.\u201d\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"\u201cOn a cold commute, sweat builds under a heavy jacket, then chills you at every red light.\u201d\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"\u201cA light color helps drivers see you in low morning light.\u201d\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"\u201cIt blocks wind while letting some vapor escape, so your core stays steady on flat streets and open bridges.\u201d\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"\u201cIt does not warm you by itself\u201d and \u201cA thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cPut it on before a long descent and open it when you slow for traffic.\u201d\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"\u201cIts role is to cut wind while you keep pedaling, not to store heat.\u201d\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cA thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"\u201cThe fabric breathes enough for steady riding\u201d\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"\u201cA thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\u201d\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2648,
+  "output_tokens": 3280,
+  "reasoning_tokens": 2598,
+  "cost_usd": 0.057144,
+  "finish_reason": "stop",
+  "seconds": 27.2,
+  "prompt_sha": "dbdcc7afdcd3cd82",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"The tightly woven nylon blocks most of the wind while allowing your rising body heat and vapor to escape slowly through the fabric.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell bridges this gap for the hiker counting every ounce.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Selecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A factory DWR coating sheds a passing mist or brief drizzle, though the thin material fails quickly in sustained rain.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"It weighs little more than a handful of dry leaves and occupies the space of a small apple in an outside pocket.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"somber\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

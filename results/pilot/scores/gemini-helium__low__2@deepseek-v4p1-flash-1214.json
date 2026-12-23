@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2530,
+  "output_tokens": 5267,
+  "reasoning_tokens": 4809,
+  "cost_usd": 0.00354,
+  "finish_reason": "stop",
+  "seconds": 36.1,
+  "prompt_sha": "cd98eff7e45fa9fb",
+  "piece": "gemini-helium__low__2",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Tightly woven nylon blocks most moving air while still letting small amounts of warm vapor escape.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A thin windshell occupies the narrow margin between a bare jersey and a full storm jacket.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Stopping to check a map or nurse a twisted ankle accelerates that chill until your hands stop working cleanly.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Leave the shell behind on sheltered forest loops where the air stays calm and warm. Carry it whenever the forecast hints at falling temperatures, exposed elevation, or an uncertain return time.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Most models carry a DWR finish that sheds light mist and brief drizzle for a short while.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Packed down to the size of a fist, it stays out of mind until the exposed ground arrives.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Abrasive granite scrambles and dense brush tear the thin weave easily if you brush too close.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

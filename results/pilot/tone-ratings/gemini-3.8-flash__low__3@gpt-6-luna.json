@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3483,
+  "output_tokens": 1148,
+  "reasoning_tokens": 582,
+  "cost_usd": 0.000922,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "35a81686060d9f86",
+  "piece": "gemini-3.8-flash__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"\u201cA windshell enters the pack as an answer to that specific gap between your base top and foul-weather gear.\u201d\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"\u201cDeciding to pack a windshell comes down to the forecast, your planned route, and how much time you will spend above tree line.\u201d\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"\u201cIf your rain jacket features pit zips and a supple fabric, you can sometimes vent well enough to manage without it.\u201d\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"\u201cA wooded valley route with modest elevation change rarely justifies bringing an extra layer alongside your rain shell.\u201d\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"\u201cAround camp, it works well as a defensive skin over your insulation, protecting fragile down fabrics from cooking sparks or dirt.\u201d\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"\u201cA windshell enters the pack as an answer to that specific gap between your base top and foul-weather gear.\u201d\"},{\"id\":\"C8\",\"score\":2,\"quote\":\"\u201cA windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\u201d\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"\u201cCarrying both a rain shell and a puffy jacket feels like a solved system until a brisk ridge wind cuts through your base layer.\u201d\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cA windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":true,\"quote\":\"\u201cHikers who run naturally hot often find a windshell indispensable\u201d\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"\u201cA durable water-repellent finish turns away a five-minute spitting shower or drifting mountain mist\u201d\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

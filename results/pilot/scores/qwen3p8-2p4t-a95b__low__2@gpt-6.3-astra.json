@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2475,
+  "output_tokens": 489,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.03936,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "88a4a7d30e92dce5",
+  "piece": "qwen3p8-2p4t-a95b__low__2",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"It cannot handle steady rain, because the shell wets out and the body underneath has little reserve.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A cold river gust can arrive between two tall blocks and chill a wet shirt in seconds. A windshell fits that narrow trouble.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"It cannot keep you warm if you stop for long at a traffic light in freezing air.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it when wind is likely, or when the route opens beside water and evening will fall before you return.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"It also cannot move much moisture if you push hard, so the back can feel damp and cold.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It stands between your base layer and the kind of wind that makes an easy run feel harsh.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"City running rarely asks for one garment to solve the whole weather.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It stands between your base layer and the kind of wind that makes an easy run feel harsh.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"It also cannot move much moisture if you push hard, so the back can feel damp and cold.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"City running rarely asks for one garment to solve the whole weather.\"}]}"
+}

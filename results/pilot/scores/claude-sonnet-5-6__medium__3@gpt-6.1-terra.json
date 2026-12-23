@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3287,
+  "output_tokens": 627,
+  "reasoning_tokens": 160,
+  "cost_usd": 0.006422,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "a07e294e5b1f2108",
+  "piece": "claude-sonnet-5-6__medium__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"On a dry, mild or cool morning with a steady ride ahead, aim to feel slightly cool for the first few minutes.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A sports top, a thin fleece or sweater and a windshell will cover many dry commutes.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If you already have a thin running or hiking jacket, try it before buying anything.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"After each early ride, note what you wore and where you felt hot or cold.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"These temperatures are rough, since pace, hills, wind and your own body all make a difference.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Open the zip before you feel overheated, and ease your pace for the last several minutes so you arrive cooler.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"A spare pair of socks is worth keeping at work for mornings when spray finds its way into your shoes.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":true,\"quote\":\"These temperatures are rough, since pace, hills, wind and your own body all make a difference.\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

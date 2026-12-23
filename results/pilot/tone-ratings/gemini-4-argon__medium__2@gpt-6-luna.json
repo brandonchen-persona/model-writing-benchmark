@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2643,
+  "output_tokens": 799,
+  "reasoning_tokens": 297,
+  "cost_usd": 0.000664,
+  "finish_reason": "stop",
+  "seconds": 4.2,
+  "prompt_sha": "e58308ad614e197b",
+  "piece": "gemini-4-argon__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A thin nylon windshell occupies the narrow space between a bare long-sleeve shirt and a true hardshell.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A chest snap or two-way zipper helps you vent heat on an overpass without taking the jacket off or letting the fabric billow behind you.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Pull the zipper down to your sternum as soon as your breathing deepens, before sweat begins to gather at the small of your back.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A shell that packs into its own chest pocket can be carried in a cold hand or tucked into the back of your waistband.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Most shells carry a DWR coating that sheds mist or twenty minutes of light drizzle under the streetlights.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Sustained rain will still push through the fabric at the shoulders and soak your shirt.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"You warm up in the sheltered quiet between apartment blocks, then turn onto a wide avenue where the wind comes straight off the river.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Most shells carry a DWR coating that sheds mist or twenty minutes of light drizzle under the streetlights.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3808,
+  "output_tokens": 1780,
+  "reasoning_tokens": 963,
+  "cost_usd": 0.001271,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "6b27758486d8b49a",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Pack the jacket down and carry it in your palm or waist belt.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Leave it at home on humid evenings when rain is the only threat, since nylon turns clammy in wet heat.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches. Fasten it tight again before you reach the exposed summit where river gales wait in the dark.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"Winter dusk turns city streets into cold corridors where wind gathers force between high walls.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Prolonged rain will soak through the seams within minutes, as water-repellent coatings quickly surrender to steady downpours.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Choose a model cut close enough to your torso to prevent constant flapping against your ribs.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Yet the material provides no genuine insulation of its own.\"}], \"tone\": {\"name\": \"somber\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Prolonged rain will soak through the seams within minutes\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

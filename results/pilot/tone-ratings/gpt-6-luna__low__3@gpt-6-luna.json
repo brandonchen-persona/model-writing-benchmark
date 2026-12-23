@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3433,
+  "output_tokens": 969,
+  "reasoning_tokens": 488,
+  "cost_usd": 0.000828,
+  "finish_reason": "stop",
+  "seconds": 6.8,
+  "prompt_sha": "aa5ef0220dfae936",
+  "piece": "gpt-6-luna__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"The choice is about a frequent comfort problem, not a universal addition to an ultralight kit.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Your rain jacket still has to come along if rain is possible, so a windshell does not replace that safeguard.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Check areas under the shoulder straps and hip belt, since those are the places most exposed to repeated contact.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"After several days, judge it by hours worn and comfort gained, not by whether it seemed useful once.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"A windshell usually uses a lighter, more breathable fabric than a rain jacket, with enough wind resistance to slow heat loss.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"A shell that stays in the pack for most of a trip is an easy item to leave at home.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"That gap is the windshell\u2019s territory, and its value depends on how often your route puts you there.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Consider your routes, season, pace, and how often wind makes your current layers uncomfortable.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3384,
+  "output_tokens": 645,
+  "reasoning_tokens": 125,
+  "cost_usd": 0.006609,
+  "finish_reason": "stop",
+  "seconds": 19.3,
+  "prompt_sha": "35e1fd7975325815",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"You can open the zip and push up the sleeves as the slope steepens, then close up at the top without removing your pack.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell mostly buys comfort, so judge it by the hours you expect to wear it.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Your rain jacket and puffy earn their weight even if they only matter during the worst hour of the trip.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"In between, count how often on recent trips you walked cold or clammy for want of a middle option.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"It dries quickly, and body heat can often push a damp shirt toward dry underneath it.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"That leaves a familiar choice between walking a bit cold and walking a bit clammy. Changing layers at every turn of a ridge gets old by the second day. Many of us just put up with it until fatigue makes the chill harder to shrug off.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Keep it in a hipbelt or outer pocket, because a shell buried under your food bag will mostly stay there.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":true,\"quote\":\"body heat can often push a damp shirt toward dry underneath it\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"easier airflow means less trapped sweat\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Many of us just put up with it until fatigue makes the chill harder to shrug off.\"}]}"
+}

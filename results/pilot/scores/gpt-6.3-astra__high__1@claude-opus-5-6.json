@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3064,
+  "output_tokens": 501,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.022276,
+  "finish_reason": "stop",
+  "seconds": 4.3,
+  "prompt_sha": "719c198d96d967cb",
+  "piece": "gpt-6.3-astra__high__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"The thin fabric cuts the wind so you lose less heat at stops, but it adds little insulation.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Look for reflective details on all sides, a full zipper, and enough room to swing your arms freely.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Three blocks into an after-work run, you\u2019re warm enough to regret wearing a jacket.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If gusts are in the forecast, tuck the shell into your running belt; on mild, calm evenings, leave it home.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"One long red light later, you\u2019re eyeing the bus shelter like it\u2019s a ski lodge.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some windshells shed a brief drizzle, but steady rain will soak through.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Unzip before you get sweaty and zip back up at that one light you\u2019ve never once caught green.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"zip back up at that one light you\u2019ve never once caught green\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

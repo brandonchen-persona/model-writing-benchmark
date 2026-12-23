@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2675,
+  "output_tokens": 689,
+  "reasoning_tokens": null,
+  "cost_usd": 0.00459,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "6640f56ff072b61d",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gemini-3.8-flash",
+  "variant": "jargon",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is a light outer layer for those unsettled stretches, worn over a running top rather than insulation.\"},\n    {\"id\": \"C3\", \"score\": 3, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"In sustained rain, you will get wet, and a shell may hold sweat if the pace rises. It offers little insulation once you stop\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": true, \"quote\": \"At crossings, along the river, or on exposed bridges\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}\n  ]\n}\n```"
+}

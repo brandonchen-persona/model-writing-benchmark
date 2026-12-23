@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2608,
+  "output_tokens": 669,
+  "reasoning_tokens": 229,
+  "cost_usd": 0.000595,
+  "finish_reason": "stop",
+  "seconds": 3.8,
+  "prompt_sha": "ce64a469572d0b4c",
+  "piece": "gpt-6.2-sol__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin layer you pull over your running shirt to slow that heat loss.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A water-repellent finish can shed a brief sprinkle, but sustained rain can soak through.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Carry it where you can reach it without emptying your vest onto wet ground.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"You can leave it behind on a short, sheltered loop in mild, settled weather.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish can shed a brief sprinkle, but sustained rain can soak through.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Zip up before the ridge, then vent or stow the shell as you drop back into shelter.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"On exposed routes, consider how slowly you might have to walk back if you turn an ankle.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

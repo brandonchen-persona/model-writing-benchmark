@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2120,
+  "output_tokens": 1695,
+  "reasoning_tokens": 1205,
+  "cost_usd": 0.031785,
+  "finish_reason": "stop",
+  "seconds": 13.0,
+  "prompt_sha": "4bb371c728f029c6",
+  "piece": "gpt-6.3-astra__medium__1",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell cuts the breeze while typically letting more air through than a rain jacket, so less sweat collects inside.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Halfway up an exposed climb, you\u2019re too cold in a shirt and slowly poaching in your rain jacket. Your puffy would have you fully cooked by the next switchback.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"a weight you\u2019ll recognize as several days\u2019 worth of toothbrush handles.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Pack it for long stretches above treeline; leave it home if your rain jacket vents well enough for the forecast.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It adds little insulation on its own, and steady rain will come right through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Stash it in a side pocket and slip it on just before you crest a windy pass.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"You can still soak your shirt if you attack every climb like there\u2019s a working toilet at the top.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

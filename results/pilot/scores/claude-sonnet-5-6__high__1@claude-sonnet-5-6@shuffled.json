@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3092,
+  "output_tokens": 760,
+  "reasoning_tokens": 220,
+  "cost_usd": 0.013784,
+  "finish_reason": "stop",
+  "seconds": 4.8,
+  "prompt_sha": "bba98585db94617a",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "shuffled",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":3,\"quote\":\"Favour breathability if you run hard, check it fits over your vest, and debate the hood among yourselves. Skip it on warm, sheltered loops\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"A windshell fills that gap, often weighing no more than three fossilised emergency gels.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Nor will it replace the waterproof on a mandatory kit list, however passionately you explain grams to the marshal.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Put it on before you shiver, unzip before you steam, and do neither mid-descent\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"It blocks wind, shrugs off brief drizzle and usually breathes better than your waterproof... It will not keep you dry in proper rain or add much warmth when you stop.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts, alongside your waterproof when conditions demand.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell fills that gap\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":true,\"quote\":\"Favour breathability if you run hard, check it fits over your vest, and debate the hood among yourselves.\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":true,\"quote\":\"You climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2102,
+  "output_tokens": 427,
+  "reasoning_tokens": null,
+  "cost_usd": 0.003178,
+  "finish_reason": "stop",
+  "seconds": 3.8,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "again",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs. If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs. Start zipped, then vent early\u2014before your next climb becomes a sauna encore.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"But it is not rain armor: sustained rain will soak through, and wind-blocking fabrics still trap some heat.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"mid-run jacket negotiations with your own sleeves.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

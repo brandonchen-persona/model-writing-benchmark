@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6-luna",
+  "level": "medium",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 725,
+  "output_tokens": 2129,
+  "reasoning_tokens": 1705,
+  "cost_usd": 0.001137,
+  "finish_reason": "stop",
+  "seconds": 17.9,
+  "prompt_sha": "d62e82f9940c607b",
+  "writer": "gpt-6-luna",
+  "writer_level": "medium",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On an exposed ridge, a steady wind can drain warmth from a hiker who is moving hard, then stopping often. A damp base layer makes the chill sharper, while a heavy shell may trap sweat during a climb. A windshell is a thin outer layer meant to reduce wind exposure without the weight and bulk of a rain jacket. It suits moving hours when air is cold or gusty, but precipitation is limited and effort remains high. That narrow role matters on long routes, where every layer competes for room and every pause exposes a tired body. It can reduce abrupt cooling without becoming the main defense against cold or weather.\n\nMost windshells block much of the moving air, and their thin fabric lets body heat and some moisture escape. That balance can help on a climb, especially when a windproof layer would leave you wet with sweat. Ventilation still varies by fabric, fit, and openings, so a shell that feels calm at a rest may feel stifling uphill. Some fabrics shed brief spray or light mist, though seams and zippers usually provide little protection in sustained rain. A windshell adds little insulation, and it cannot replace a warm layer when you stop, become soaked, or face severe cold. In prolonged rain, wet snow, or exposed winter conditions, use suitable rainwear and insulation rather than trusting a thin shell.\n\nChoose a windshell by the weather, your pace, and how easily you overheat, rather than by the lowest stated weight. A hood and adjustable cuffs can help in gusts, while a simple hem and front zip make heat release easier. Check whether the fabric tolerates pack straps and repeated use, since ultralight materials vary in durability. Carry it when forecasts or route exposure make wind likely, and keep it reachable instead of buried beneath food and spare clothes. Leave it behind on sheltered, warm trips if its likely use does not justify its weight, while keeping rain protection appropriate to the forecast. Put it on before you cool at a ridge, open the zip during hard climbing, and remove it before trapped sweat chills you."
+}

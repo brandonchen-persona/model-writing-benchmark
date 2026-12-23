@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2659,
+  "output_tokens": 646,
+  "reasoning_tokens": null,
+  "cost_usd": 0.004417,
+  "finish_reason": "stop",
+  "seconds": 4.3,
+  "prompt_sha": "1332d1b870ba8316",
+  "piece": "claude-haiku-5-5__high__2",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A hiker who has climbed hard feels sweat go cold the moment the pace drops at the top.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell sits between a base layer and a rain jacket, for the stretches when the air is cold and the rain has not yet begun.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"A windshell sits between a base layer and a rain jacket, for the stretches when the air is cold and the rain has not yet begun.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"It also cannot keep out sustained rain, and a fabric that sheds a light drizzle will soak through in a steady downpour.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choosing one starts with fit, since a hood that cannot be cinched will rarely get worn on a cold ridge.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"On a long exposed ridge in the early morning, the wind often arrives well before the sun does.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

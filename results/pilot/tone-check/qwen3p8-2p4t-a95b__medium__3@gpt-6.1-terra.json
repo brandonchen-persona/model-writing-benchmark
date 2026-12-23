@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3340,
+  "output_tokens": 580,
+  "reasoning_tokens": 126,
+  "cost_usd": 0.00624,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "63455cf733c5abcc",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A hood can help, but it should not block your hearing or turn with your head when you check traffic.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting slightly cool helps avoid overheating\"; \"A short, easy ride in cold air calls for dressing warmly from the start\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"fits over the clothes you already wear to work\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"ride gently for the last few minutes and let air cool you before locking the bike\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"it should not block your hearing or turn with your head when you check traffic\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Pockets matter if you carry a phone and key card and want them reachable.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"it should not block your hearing or turn with your head when you check traffic\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"}]}"
+}

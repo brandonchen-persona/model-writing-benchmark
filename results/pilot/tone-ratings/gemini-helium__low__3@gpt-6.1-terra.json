@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3319,
+  "output_tokens": 554,
+  "reasoning_tokens": 54,
+  "cost_usd": 0.006089,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "a348a93d3d99486a",
+  "piece": "gemini-helium__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Starting out slightly cool for the first five minutes helps prevent overheating halfway to the office.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"On warm summer mornings, a breathable shirt alone is usually enough for the ride. As autumn arrives, a windshell over a t-shirt or thin knit takes the edge off the early breeze.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You do not need cycling clothing to handle that shift between standing still and pedaling.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Keeping a spare shirt and towel at your desk removes the pressure to guess perfectly every morning.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"That brief chill fades once your legs warm up, leaving you comfortable on a steady ride.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Building your commute around adaptable layers saves money and keeps your wardrobe simple all year.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Building your commute around adaptable layers saves money and keeps your wardrobe simple all year.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"That brief chill fades once your legs warm up, leaving you comfortable on a steady ride.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}]}"
+}

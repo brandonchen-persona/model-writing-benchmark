@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 209,
+  "output_tokens": 1121,
+  "reasoning_tokens": 926,
+  "cost_usd": 0.000704,
+  "finish_reason": "stop",
+  "seconds": 5.4,
+  "prompt_sha": "8bd470ea7c4fbbbb",
+  "writer": "deepseek-v4p1-flash-1214",
+  "writer_level": "low",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You already own a waterproof jacket, but on a breezy ridge it turns your run into a sauna with a view. A windshell is the light layer for cold wind and drizzle-free chill, not a substitute for rain protection. It buys comfort when the weather is merely rude rather than committed.\n\nIt blocks wind, breathes enough to stop you stewing, and packs smaller than your post-run sandwich. It will not keep you dry in steady rain, so don't ask it to perform miracles. Treat it as a wind fence, not a waterproof jacket with delusions of grandeur.\n\nChoose a breathable, wind-resistant fabric with a hood and a fit that layers over a base layer without flapping like a distressed kite. Carry it if the forecast is windy or you're heading above the trees, and leave it when you need every gram for a calm summer loop. Put it on before you freeze, not after your fingers have forgotten how zips work."
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2615,
+  "output_tokens": 810,
+  "reasoning_tokens": 305,
+  "cost_usd": 0.000666,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "ab6315d4a82b2e14",
+  "piece": "gpt-6.3-astra__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cPut it on while you still have shelter and adjust the front zip as you warm up on the climb.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell gives you a thin layer over your hiking shirt that cuts the wind while you keep moving.\u201d\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"\u201cFor an ultralight hiker, the decision to carry those extra ounces depends largely on how much time the route leaves you exposed.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cOn a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\u201d\"},{\"id\":\"C5\",\"score\":5,\"quote\":\"\u201cA windshell also provides little insulation once you stop walking and your body produces less heat.\u201d\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"\u201cA water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cIf an injury forces you to wait for help on an exposed slope, you may need both dry insulation and a waterproof shell.\u201d\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"\u201cIf you carry it, keep it in an outside pocket where you can reach it before leaving the trees.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

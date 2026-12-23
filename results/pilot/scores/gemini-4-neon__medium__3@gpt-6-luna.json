@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3301,
+  "output_tokens": 950,
+  "reasoning_tokens": 450,
+  "cost_usd": 0.000805,
+  "finish_reason": "stop",
+  "seconds": 6.3,
+  "prompt_sha": "e5612a1f48862905",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Blocking wind always involves a trade-off with breathability, since tight fabric slows escaping vapor as well as cold air.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"For most cool rides at a steady pace, starting slightly chilly prevents you from overheating once your legs warm up.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"A roomier cut fits a sweater underneath in winter, though loose fabric flaps noisily in a headwind.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"When you still arrive sweaty, the office showers let you rinse off and change into dry work clothes.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A full-length zipper makes heat control easier than a pullover, letting you open up on climbs and close on descents.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell has clear limits, and trusting it in the wrong weather leads to a cold ride.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

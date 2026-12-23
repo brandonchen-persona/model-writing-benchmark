@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2023,
+  "output_tokens": 307,
+  "reasoning_tokens": 51,
+  "cost_usd": 0.003558,
+  "finish_reason": "stop",
+  "seconds": 4.5,
+  "prompt_sha": "830eb5a06e79660b",
+  "piece": "deepseek-v4p1-flash-1214__low__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Carry it if the forecast is windy or you're heading above the trees\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is the light layer for cold wind and drizzle-free chill, not a substitute for rain protection.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"leave it when you need every gram for a calm summer loop\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it if the forecast is windy or you're heading above the trees, and leave it when you need every gram for a calm summer loop.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"breathes enough to stop you stewing\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"not a substitute for rain protection ... not a waterproof jacket with delusions of grandeur\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"packs smaller than your post-run sandwich\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

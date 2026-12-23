@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3383,
+  "output_tokens": 589,
+  "reasoning_tokens": 68,
+  "cost_usd": 0.006328,
+  "finish_reason": "stop",
+  "seconds": 63.8,
+  "prompt_sha": "62223eb0ae75639e",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"If you usually warm up by the end of the first block, you can probably leave the jacket at home.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Reflective details don\u2019t replace a light or the care you take checking for turning traffic before you step off the curb.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Then you reach a busy crossing just as the signal changes and have to stand still for a minute.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Try jogging a few steps with it there to see how much it bounces or pulls at your waistband.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell may shed a little drizzle, but it won\u2019t keep you dry in steady rain.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Keep it handy if the route home takes you back into the wind or you\u2019ll be walking home afterward. A shell you carried for most of the run can feel particularly welcome on that walk.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"If you clip a light to your waistband, make sure the jacket won\u2019t cover it.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Keep it handy if the route home takes you back into the wind or you\u2019ll be walking home afterward. A shell you carried for most of the run can feel particularly welcome on that walk.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A shell you carried for most of the run can feel particularly welcome on that walk.\"}]}"
+}

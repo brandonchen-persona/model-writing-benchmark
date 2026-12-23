@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2697,
+  "output_tokens": 583,
+  "reasoning_tokens": 133,
+  "cost_usd": 0.005612,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "c3cf143506763412",
+  "piece": "gpt-6-luna__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Ventilation still varies by fabric, fit, and openings, so a shell that feels calm at a rest may feel stifling uphill.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it when forecasts or route exposure make wind likely\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Check whether the fabric tolerates pack straps and repeated use\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it behind on sheltered, warm trips if its likely use does not justify its weight\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"without the weight and bulk of a rain jacket\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It can reduce abrupt cooling without becoming the main defense against cold or weather.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"every layer competes for room and every pause exposes a tired body\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can reduce abrupt cooling without becoming the main defense against cold or weather.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"without the weight and bulk of a rain jacket\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It can reduce abrupt cooling without becoming the main defense against cold or weather.\"}]}"
+}

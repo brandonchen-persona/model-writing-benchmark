@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3486,
+  "output_tokens": 1177,
+  "reasoning_tokens": 582,
+  "cost_usd": 0.000937,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "3baccbe280cad4c0",
+  "piece": "gemini-4-argon__medium__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A weave near zero blocks almost all wind and feels warm right away, though it behaves uncomfortably close to a cheap plastic raincoat once your heart rate climbs.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave the windshell at home when the forecast calls for sustained heavy rain... Bring it INSTEAD of the waterproof on dry, windy days... Carry both only on long mountain runs with mixed forecasts.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Put the windshell on fifty yards before you crest the treeline rather than waiting until your sweat has already turned icy on the ridge.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If the climb ahead is sheltered and steep, take the thirty seconds to stow it in a side pocket before your base layer saturates.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"You are trading durability and weather protection for breathability during high output.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"A waterproof relies on a membrane or coating to keep liquid water out, which always restricts airflow no matter what the lab numbers claim.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"A weave near zero blocks almost all wind and feels warm right away, though it behaves uncomfortably close to a cheap plastic raincoat once your heart rate climbs.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"When you shop for one, look for a quiet matte weave, an elastic hood that stays put without toggles, and a fit trim enough not to billow on fast descents.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It bridges the gap between a soaked base layer and a sealed hardshell.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":true,\"quote\":\"A waterproof relies on a membrane or coating to keep liquid water out\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"which always restricts airflow no matter what the lab numbers claim.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3355,
+  "output_tokens": 635,
+  "reasoning_tokens": 184,
+  "cost_usd": 0.00653,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "6912147c7d858958",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"It changes more than anything else with the weather\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Dressing one layer lighter than feels right\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"A middle layer, such as a sweatshirt or a fleece\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Riding at a steady pace with the zip partly open keeps most rides comfortable.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Test it in the riding position and check that the hem does not ride up.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Riding at a steady pace with the zip partly open keeps most rides comfortable.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"}]}"
+}

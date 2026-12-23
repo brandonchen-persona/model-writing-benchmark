@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3394,
+  "output_tokens": 685,
+  "reasoning_tokens": 191,
+  "cost_usd": 0.006819,
+  "finish_reason": "stop",
+  "seconds": 9.3,
+  "prompt_sha": "83a8e6299aca8f4a",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"If you still feel too warm, take it off and tie it around your waist by the sleeves.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In steady rain, water will reach your shirt, and you will get wet.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On a weekday evening, a few miles through city streets means you warm up, stop at lights, turn a corner into wind, and cool down again.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Keep the light on your body or shoe rather than on the jacket\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"when you stop sweating but still stand in moving air\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"On a mild night ... the same jacket will feel like too much ... If the forecast says a warm evening with little wind, leave the windshell at home.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Between tall buildings, wind can arrive in short hard gusts as street corners funnel it across your path.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"when you stop sweating but still stand in moving air\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"On a mild night ... the same jacket will feel like too much ... If the forecast says a warm evening with little wind, leave the windshell at home.\"}]}"
+}

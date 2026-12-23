@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2579,
+  "output_tokens": 846,
+  "reasoning_tokens": 387,
+  "cost_usd": 0.000681,
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "prompt_sha": "17c8552abfe6bfc8",
+  "piece": "gemini-helium__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A thin windshell occupies the narrow margin between a bare jersey and a full storm jacket.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Open the front during steep climbs to vent sweat before the fabric turns clammy against your arms.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Leave the shell behind on sheltered forest loops where the air stays calm and warm.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it whenever the forecast hints at falling temperatures, exposed elevation, or an uncertain return time.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Tightly woven nylon blocks most moving air while still letting small amounts of warm vapor escape.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Most models carry a DWR finish that sheds light mist and brief drizzle for a short while.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Packed down to the size of a fist, it stays out of mind until the exposed ground arrives.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Heavy waterproof shells trap moisture inside, leaving you soaked from hard effort long before any rain actually falls.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

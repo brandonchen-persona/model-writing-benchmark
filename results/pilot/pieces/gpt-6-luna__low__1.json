@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 185,
+  "output_tokens": 1155,
+  "reasoning_tokens": 948,
+  "cost_usd": 0.000596,
+  "finish_reason": "stop",
+  "seconds": 11.0,
+  "prompt_sha": "8bd470ea7c4fbbbb",
+  "writer": "gpt-6-luna",
+  "writer_level": "low",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse. A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs. If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\n\nIt blocks much of the wind and sheds a brief sprinkle, while letting more heat and moisture escape than most waterproof shells. That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves. But it is not rain armor: sustained rain will soak through, and wind-blocking fabrics still trap some heat.\n\nChoose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use. Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs. Start zipped, then vent early\u2014before your next climb becomes a sauna encore."
+}

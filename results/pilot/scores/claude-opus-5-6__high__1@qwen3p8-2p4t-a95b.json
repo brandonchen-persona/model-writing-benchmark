@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2179,
+  "output_tokens": 6742,
+  "reasoning_tokens": 6271,
+  "cost_usd": 0.04481,
+  "finish_reason": "stop",
+  "seconds": 33.6,
+  "prompt_sha": "994094a0fe24094f",
+  "piece": "claude-opus-5-6__high__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"You dress for the first cold mile, regret it by the second, then meet a red light on a windy corner and reconsider.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Choose a breathable one with a long zip, reflective details and no flapping, then add a light\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"then add a light, because drivers can't admire what they can't see.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Stuff it in a pocket on breezy evenings, and leave it home when it's warm or properly pouring.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It shrugs off drizzle, but real rain gets through with little argument, and it has no insulation.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Unzip before you boil, then zip up at red lights with whatever dignity remains.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"the uninsulated jacket that resembles an ambitious sandwich bag\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

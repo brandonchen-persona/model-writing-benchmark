@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2074,
+  "output_tokens": 3415,
+  "reasoning_tokens": 3137,
+  "cost_usd": 0.00236,
+  "finish_reason": "stop",
+  "seconds": 16.0,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "again",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If grams matter\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"letting more heat and moisture escape than most waterproof shells\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"But it is not rain armor\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

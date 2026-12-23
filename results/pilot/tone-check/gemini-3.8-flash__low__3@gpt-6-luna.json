@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3471,
+  "output_tokens": 1096,
+  "reasoning_tokens": 516,
+  "cost_usd": 0.000895,
+  "finish_reason": "stop",
+  "seconds": 12.0,
+  "prompt_sha": "4e8aa74a88848e1e",
+  "piece": "gemini-3.8-flash__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":3,\"quote\":\"A windshell earns its place by moving air through tightly woven fabric instead of relying on a solid membrane.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Deciding to pack a windshell comes down to the forecast, your planned route, and how much time you will spend above tree line.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"When climbing hard into a headwind, use the front zipper to dump heat quickly while keeping your arms and chest protected.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"A wooded valley route with modest elevation change rarely justifies bringing an extra layer alongside your rain shell.\"},{\"id\":\"C5\",\"score\":3,\"quote\":\"A windshell enters the pack as an answer to that specific gap between your base top and foul-weather gear.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"Treating it like rain gear leads straight to hypothermia.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell enters the pack as an answer to that specific gap between your base top and foul-weather gear.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"For trips across exposed terrain, that narrow function can reshape how you spend your waking hours on trail.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A durable water-repellent finish turns away a five-minute spitting shower or drifting mountain mist, but real rain pushes right through the weave.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}]}"
+}

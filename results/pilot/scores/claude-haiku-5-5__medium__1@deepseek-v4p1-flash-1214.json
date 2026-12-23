@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2079,
+  "output_tokens": 3926,
+  "reasoning_tokens": 3664,
+  "cost_usd": 0.002667,
+  "finish_reason": "stop",
+  "seconds": 17.6,
+  "prompt_sha": "55f30f62f8c8b5a8",
+  "piece": "claude-haiku-5-5__medium__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":3,\"quote\":\"Pack it unless the forecast is a bluff, since at that weight it earns its space.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell fills the gap, blocking the gale while breathing well enough that you won't summit looking like you swam up.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"pockets you can reach mid-stride, and a weight under 150 grams\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"at that weight it earns its space\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"They cannot keep you dry in sustained rain\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose one with a hood that fits over a cap, pockets you can reach mid-stride, and a weight under 150 grams.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"the wind arrives like an uninvited relative\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3831,
+  "output_tokens": 1222,
+  "reasoning_tokens": 482,
+  "cost_usd": 0.019882,
+  "finish_reason": "stop",
+  "seconds": 7.3,
+  "prompt_sha": "0bb2e00d8dfb17e2",
+  "piece": "qwen3p8-2p4t-a95b__low__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"City running rarely asks for one garment to solve the whole weather.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it when wind is likely, or when the route opens beside water and evening will fall before you return.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A cold river gust can arrive between two tall blocks and chill a wet shirt in seconds.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"A small zip pocket is useful, because it can hold keys and the jacket itself when the run changes.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It also cannot move much moisture if you push hard, so the back can feel damp and cold.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"At the door, shake off the damp and hang it wide until the outer fabric is dry.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell fits that narrow trouble.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"It stands between your base layer and the kind of wind that makes an easy run feel harsh.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"City running rarely asks for one garment to solve the whole weather.\"}]}"
+}

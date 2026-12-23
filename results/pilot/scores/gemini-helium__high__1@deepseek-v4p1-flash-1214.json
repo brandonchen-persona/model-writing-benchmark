@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2079,
+  "output_tokens": 4014,
+  "reasoning_tokens": 3713,
+  "cost_usd": 0.00272,
+  "finish_reason": "stop",
+  "seconds": 16.6,
+  "prompt_sha": "fff74d5f39dcebf4",
+  "piece": "gemini-helium__high__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"It takes the edge off cold starts without slow-cooking you by mile three.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"throw a featherlight windshell over a breathable base layer, adding a fleece underneath once winter hits ... it cannot replace a real raincoat during a downpour\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"reach our new bike racks steamed like a dumpling before seeing the showers\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Tuck it in a pocket for shifting weather, or leave a spare at your desk for surprise evening gusts. Zip up when rolling out cold, then unzip halfway as soon as you warm up.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"It offers zero insulation alone ... soaking through five minutes later\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Tuck it in a pocket for shifting weather, or leave a spare at your desk for surprise evening gusts.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Instead, throw a featherlight windshell ... This crinkly wonder\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

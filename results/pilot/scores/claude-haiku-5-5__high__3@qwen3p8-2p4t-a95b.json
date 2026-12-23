@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 3467,
+  "output_tokens": 13739,
+  "reasoning_tokens": 12881,
+  "cost_usd": 0.089368,
+  "finish_reason": "stop",
+  "seconds": 75.1,
+  "prompt_sha": "646fcc050e4e2c3e",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a lightweight jacket that blocks wind and resists light drizzle, which suits the swing from cold to warm.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Traffic lights make it harder, because sweat cools fast once you stop generating heat.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Tie it loosely at one side so the jacket swings less against your legs.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A windshell is water-resistant, not waterproof, so it will not keep you dry in steady rain.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"Evening runs on city streets ask for something different from runs in a park.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"A windshell earns its place on cool nights when the breeze is the main thing you feel.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": true,\n      \"quote\": \"A wrong guess is easy to put right, so judge the air honestly before you head out.\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": true,\n      \"quote\": \"Evening runs on city streets ask for something different from runs in a park.\"\n    }\n  ]\n}"
+}

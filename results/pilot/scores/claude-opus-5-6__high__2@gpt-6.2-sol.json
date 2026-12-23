@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2548,
+  "output_tokens": 654,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.011636,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "2872a41461ec4aee",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Look for a hood that stays put when you turn your head, and a zip you can work with numb fingers.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Many windshells weigh around 100 grams and pack down to the size of an apple, so carry one on any exposed or remote route. Leave it at home for a short, sheltered loop in warm, settled weather.\"},\n    {\"id\": \"C6\", \"score\": 4, \"quote\": \"The most wind-resistant fabrics trap more sweat on climbs, while the airiest ones let a hard gust through\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"A rolled ankle there can turn a run into a slow walk, far from the road. A body that is barely moving makes little heat, and evening does not wait for it.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"You climb for an hour in a damp shirt, and at the ridge the wind finds every wet inch of it.\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"The most wind-resistant fabrics trap more sweat on climbs, while the airiest ones let a hard gust through, so choose for the ground you usually run.\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

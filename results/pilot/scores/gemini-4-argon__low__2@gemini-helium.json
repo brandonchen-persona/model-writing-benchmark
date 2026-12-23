@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2648,
+  "output_tokens": 2162,
+  "reasoning_tokens": 1632,
+  "cost_usd": 0.020187,
+  "finish_reason": "stop",
+  "seconds": 12.1,
+  "prompt_sha": "dbdcc7afdcd3cd82",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell bridges this gap for the hiker counting every ounce.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Selecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"The tightly woven nylon blocks most of the wind while allowing your rising body heat and vapor to escape slowly through the fabric.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"It weighs little more than a handful of dry leaves and occupies the space of a small apple in an outside pocket.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

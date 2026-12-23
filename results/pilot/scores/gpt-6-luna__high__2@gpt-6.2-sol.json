@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2566,
+  "output_tokens": 573,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.010862,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "68e2eaa61a636eb7",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":4,\"quote\":\"worn over a running top rather than insulation\"},\n    {\"id\":\"C2\",\"score\":5,\"quote\":\"For a short sheltered loop, leave it behind if the temperature and pace make it unnecessary. For a long route with exposed sections, carry it compressed in a waist belt or small running vest.\"},\n    {\"id\":\"C3\",\"score\":5,\"quote\":\"a simple closure is easier to adjust at a red light\"},\n    {\"id\":\"C4\",\"score\":4,\"quote\":\"carry it compressed in a waist belt or small running vest. Put it on before you cool at a stop, and unzip it early if heat begins to gather.\"},\n    {\"id\":\"C6\",\"score\":4,\"quote\":\"Its purpose is to reduce wind exposure while letting enough heat and moisture escape during steady movement.\"},\n    {\"id\":\"C7\",\"score\":4,\"quote\":\"a bare shirt leaves you losing warmth at stops. The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},\n    {\"id\":\"C8\",\"score\":4,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":4},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R04\",\"broken\":true,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},\n    {\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"letting enough heat and moisture escape during steady movement\"},\n    {\"id\":\"R18\",\"broken\":true,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}\n  ]\n}"
+}

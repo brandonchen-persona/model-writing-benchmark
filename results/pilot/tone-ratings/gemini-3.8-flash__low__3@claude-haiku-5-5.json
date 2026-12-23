@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5320,
+  "output_tokens": 911,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000988,
+  "finish_reason": "stop",
+  "seconds": 3.2,
+  "prompt_sha": "35a81686060d9f86",
+  "piece": "gemini-3.8-flash__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell enters the pack as an answer to that specific gap between your base top and foul-weather gear.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"At rest stops, the jacket buys you only a short window of comfort while your body cools down from climbing.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"packed into an item that crushes down to the size of a lime.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you linger by a tarn for more than a few minutes, you need to pull your puffy layer out of the pack.\"}, {\"id\": \"C5\", \"score\": 3, \"quote\": \"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Because it lacks a waterproof coating, it breathes at rates an ordinary hard shell cannot match while you work up a steep pass.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Its performance depends entirely on how accurately you anticipate your metabolic heat output through the day.\"}, {\"id\": \"C8\", \"score\": 2, \"quote\": \"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": true, \"quote\": \"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Because it lacks a waterproof coating, it breathes at rates an ordinary hard shell cannot match while you work up a steep pass.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

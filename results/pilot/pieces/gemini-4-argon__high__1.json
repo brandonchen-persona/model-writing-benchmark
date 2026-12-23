@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-argon",
+  "level": "high",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 231,
+  "output_tokens": 5270,
+  "reasoning_tokens": 5074,
+  "cost_usd": 0.106324,
+  "finish_reason": "stop",
+  "seconds": 63.9,
+  "prompt_sha": "a8495f3be19a78a2",
+  "writer": "gemini-4-argon",
+  "writer_level": "high",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Our post-work runs usually involve sweating for four blocks, then freezing while waiting for the walk sign. Heavy hoodies make you boil by mile two, yet a t-shirt offers zero defense against downtown wind tunnels. A paper-thin windshell solves this dilemma, stopping you from shivering like a damp chihuahua at every red light.\n\nThis featherweight layer blocks chilly gusts and traps warmth without suffocating you like a wearable trash bag. However, the fabric provides no actual insulation, so you still need a warm shirt underneath when winter really bites. It also surrenders quickly to real rain, transforming from a protective shield into a clingy, wet napkin.\n\nBuy one in blinding neon with reflective trim so rush-hour drivers do not mistake you for a shadow. Leave it home on calm evenings, or choose one that stuffs into a pocket for easy carrying mid-run. Simply zip up while waiting for traffic and yank it open to vent steam once we get moving."
+}

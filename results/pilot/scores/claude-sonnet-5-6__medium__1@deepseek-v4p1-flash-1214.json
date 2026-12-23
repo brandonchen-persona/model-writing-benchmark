@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2131,
+  "output_tokens": 2718,
+  "reasoning_tokens": 2431,
+  "cost_usd": 0.00195,
+  "finish_reason": "stop",
+  "seconds": 11.4,
+  "prompt_sha": "377a561b2fd01b57",
+  "piece": "claude-sonnet-5-6__medium__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell, a whisper-thin jacket that blocks wind without much bulk\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"If it is mild and still, leave it home; if you are unsure, stuff it into its pocket or tie it around your waist like it's 1996.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"before the walk to the train turns you into a popsicle\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If it is mild and still, leave it home; if you are unsure, stuff it into its pocket or tie it around your waist like it's 1996.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"though it will not replace real layers on a bitter night\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"You leave work feeling warm, jog two blocks, and meet the crosswind that lives between those two tall buildings.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"before your torso becomes a private rainforest\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

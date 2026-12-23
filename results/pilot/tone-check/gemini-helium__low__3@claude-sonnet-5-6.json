@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 5087,
+  "output_tokens": 1543,
+  "reasoning_tokens": 789,
+  "cost_usd": 0.025604,
+  "finish_reason": "stop",
+  "seconds": 9.6,
+  "prompt_sha": "60d57151f18561a8",
+  "piece": "gemini-helium__low__3",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A two-way zipper or underarm vents let warm air escape without flapping in the breeze.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting out slightly cool for the first five minutes helps prevent overheating halfway to the office.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Most unlined shells fold small enough to tuck into a backpack or pannier bag.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"As autumn arrives, a windshell over a t-shirt or thin knit takes the edge off the early breeze.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"In deep cold, a thin shell adds no real warmth and relies on insulating layers underneath.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Knowing the limits of a windshell helps you avoid an uncomfortable surprise on a rough morning.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Building your commute around adaptable layers saves money and keeps your wardrobe simple all year.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The new racks and showers take away most worries about arriving flushed or slightly damp.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}]}"
+}

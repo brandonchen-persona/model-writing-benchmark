@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4892,
+  "output_tokens": 1334,
+  "reasoning_tokens": 469,
+  "cost_usd": 0.023124,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "890e6b8df68194b5",
+  "piece": "gpt-6.2-sol__high__3",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"While you\u2019re moving, a windshell slows heat loss in gusts and adds little insulation of its own. The heat you make on the climb is part of why that works.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"For a mostly dry route with cold starts and repeated exposed climbs, I\u2019d bring the windshell if it stayed comfortable at my usual pace. I\u2019d leave it home if a vented rain jacket felt fine\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Check that you can work the zip with the sternum strap clipped and that the hem stays put under the hipbelt.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Think back to where you pulled on your rain jacket in dry weather on similar trips. Count the stretches where you kept it on despite sweating because taking it off made you cold again.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A windshell with a water-repellent finish may shed a passing sprinkle, but sustained rain can wet it through.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Take it off once you\u2019re back in shelter if you\u2019re still warm. After the trip, note where it stayed on for a whole stretch of walking and where the rain jacket would have done just as well.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell fits the gap where a hiking shirt feels too exposed and the other layers feel too hot.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"The heat you make on the climb is part of why that works.\"}]}"
+}

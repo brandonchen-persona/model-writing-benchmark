@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2596,
+  "output_tokens": 901,
+  "reasoning_tokens": 410,
+  "cost_usd": 0.00071,
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "prompt_sha": "b908c9e78db6b559",
+  "piece": "deepseek-v4p1-flash-1214__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell fits between those two problems and the weather, covering the hours when you are moving.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Carry it on days when ridges are open and the forecast shows only brief showers.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it at home in settled heat or when steady rain makes a waterproof shell necessary.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"It adds warmth only through the still air it traps, so it works best over a dry base layer.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Moisture builds under any windshell if you work hard in mild air, and wet fabric loses much of its wind resistance.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"On warm climbs, unzip the front and slow down before sweat soaks the fabric and your base layer.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"On an exposed ridge, a thin layer can decide how long you keep moving before the cold starts to drain you.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Wind pushes cold through a base layer\";},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2162,
+  "output_tokens": 12092,
+  "reasoning_tokens": 11642,
+  "cost_usd": 0.076876,
+  "finish_reason": "stop",
+  "seconds": 76.4,
+  "prompt_sha": "4aeada0a582da5ce",
+  "piece": "gemini-4-neon__low__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Yet a tiny windshell bridges that gap, blocking biting gusts while letting your sweat actually escape.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Pack it for exposed, windy routes, and leave it home if you are hiking through a humid, tree-choked monsoon.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"You already pack a rain jacket that doubles as a personal sauna and a puffy that cooks you on climbs.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Keep it stuffed in an outside pocket so you can throw it over a fleece before your fingers go numb.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 4,\n      \"quote\": \"It also provides zero static warmth\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Choose a hooded model around two ounces with decent breathability\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"it feels like magic\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

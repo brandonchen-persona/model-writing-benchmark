@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2645,
+  "output_tokens": 518,
+  "reasoning_tokens": 71,
+  "cost_usd": 0.005235,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "292bb46b566616ba",
+  "piece": "claude-sonnet-5-6__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"You dress for the chill at the door, and ten minutes later your back is damp beneath a heavy coat.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A thin windshell belongs in that uneasy space, worn over a jersey, a T-shirt or a light wool base layer.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Reach forward as if for the handlebars when you try it on\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it when morning and evening differ sharply, and leave it behind when the day is warm and still.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"In steady rain the cloth will soak or leak, and you will need a true rain jacket.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Start with it zipped, then open it before a climb, while your skin is still dry.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Later, stopped at a crossing or coasting downhill with the coat hanging open, you feel that dampness turn cold.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

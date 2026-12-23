@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 776,
+  "output_tokens": 2010,
+  "reasoning_tokens": 1676,
+  "cost_usd": 0.016239,
+  "finish_reason": "stop",
+  "seconds": 12.0,
+  "prompt_sha": "b7b122cd8de6577f",
+  "writer": "gemini-helium",
+  "writer_level": "low",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Body heat leaves a damp runner quickly once the trail climbs above the treeline. A steady ridge wind cuts straight through a wet shirt and turns warm sweat cold within minutes. Stopping to check a map or nurse a twisted ankle accelerates that chill until your hands stop working cleanly. Heavy waterproof shells trap moisture inside, leaving you soaked from hard effort long before any rain actually falls. A thin windshell occupies the narrow margin between a bare jersey and a full storm jacket. Packed down to the size of a fist, it stays out of mind until the exposed ground arrives.\n\nTightly woven nylon blocks most moving air while still letting small amounts of warm vapor escape. Your pace generates the heat inside, and the fabric slows how fast the wind strips it away. Most models carry a DWR finish that sheds light mist and brief drizzle for a short while. Steady rain will overwhelm that coating quickly, soaking the fabric flat against your skin and draining warmth. The jacket holds almost no insulation of its own, so standing still in freezing air leaves you vulnerable. Abrasive granite scrambles and dense brush tear the thin weave easily if you brush too close.\n\nChoose a cut loose enough to fit over a thin fleece on bleak autumn mornings. A fitted hood helps protect your neck and ears when gusts strike sideways across an open saddle. Leave the shell behind on sheltered forest loops where the air stays calm and warm. Carry it whenever the forecast hints at falling temperatures, exposed elevation, or an uncertain return time. Pull the zipper up before your core feels cold, rather than waiting until shivering already begins. Open the front during steep climbs to vent sweat before the fabric turns clammy against your arms."
+}

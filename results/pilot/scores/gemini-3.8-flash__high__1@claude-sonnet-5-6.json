@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3153,
+  "output_tokens": 766,
+  "reasoning_tokens": 287,
+  "cost_usd": 0.013966,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "e8e1f410b82feac5",
+  "piece": "gemini-3.8-flash__high__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"bridging the thermal chasm between your portable sauna and fragile insulation\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Skip it for muggy, tree-covered lowlands, but definitely pack it whenever exposed, high-elevation ridges promise relentless headwinds.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You trimmed your toothbrush, yet you still hike windy ridges\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Skip it for muggy, tree-covered lowlands, but definitely pack it whenever exposed, high-elevation ridges promise relentless headwinds.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"It breathes infinitely better than any waterproof membrane\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Think of it as active climate control for moving fast, not a storm fortress or armor against thorny briars.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Enter the windshell... Think of it as active climate control for moving fast, not a storm fortress\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

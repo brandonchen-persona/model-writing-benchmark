@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4004,
+  "output_tokens": 827,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000814,
+  "finish_reason": "stop",
+  "seconds": 2.9,
+  "prompt_sha": "74e2d5815eb73da5",
+  "piece": "gpt-6.1-terra__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"They do not provide reliable protection in sustained rain, and their thin material supplies little insulation when you stop.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"An ultralight pack leaves little room for clothing that spends most of the day unused\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role.\"}, {\"id\": \"C5\", \"score\": 1, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Many windshells have a water-repellent finish that sheds light drizzle for a time, but seams and fabric can wet through.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Compare packed size and breathability, using measurements or trusted reviews where available, since fabrics that look alike can perform differently.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}], \"tone\": {\"thoughtful\": 3, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": true, \"quote\": \"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

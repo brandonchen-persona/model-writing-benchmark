@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "high",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 196,
+  "output_tokens": 503,
+  "reasoning_tokens": 318,
+  "cost_usd": 0.021688,
+  "finish_reason": "stop",
+  "seconds": 15.8,
+  "prompt_sha": "a8495f3be19a78a2",
+  "writer": "gpt-6.3-astra",
+  "writer_level": "high",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Three blocks into an after-work run, you\u2019re warm enough to regret wearing a jacket. One long red light later, you\u2019re eyeing the bus shelter like it\u2019s a ski lodge. On breezy evenings, a lightweight windshell over your running shirt is a good compromise.\n\nThe thin fabric cuts the wind so you lose less heat at stops, but it adds little insulation. Some windshells shed a brief drizzle, but steady rain will soak through. Even a breathable shell can get clammy if you\u2019re racing the bus to the next stop.\n\nLook for reflective details on all sides, a full zipper, and enough room to swing your arms freely. If gusts are in the forecast, tuck the shell into your running belt; on mild, calm evenings, leave it home. Unzip before you get sweaty and zip back up at that one light you\u2019ve never once caught green."
+}

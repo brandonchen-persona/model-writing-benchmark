@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3458,
+  "output_tokens": 532,
+  "reasoning_tokens": 97,
+  "cost_usd": 0.006118,
+  "finish_reason": "stop",
+  "seconds": 70.3,
+  "prompt_sha": "78c2070b99d8da59",
+  "piece": "claude-opus-5-6__high__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"check the temperature for the hour you leave, then add or remove one at a time\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Dress warmly from the start when the ride is short, mostly downhill or very easy\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You can start with clothes you already have, such as a sports T-shirt, a thin jumper and stretchy trousers.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Note what you wore for the first week or two, and trust that over any general guide.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Tightly woven fabric blocks more wind but holds in more sweat\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Carry the windshell when morning and evening temperatures differ\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"a morning that feels mild at your front door can feel cold by the second street\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Tightly woven fabric blocks more wind but holds in more sweat\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

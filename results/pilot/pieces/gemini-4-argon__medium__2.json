@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-argon",
+  "level": "medium",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 778,
+  "output_tokens": 388,
+  "reasoning_tokens": null,
+  "cost_usd": 0.010872,
+  "finish_reason": "stop",
+  "seconds": 14.9,
+  "prompt_sha": "49aa643fee37f390",
+  "writer": "gemini-4-argon",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Winter streets hold their own weather. You warm up in the sheltered quiet between apartment blocks, then turn onto a wide avenue where the wind comes straight off the river. Your damp base layer goes cold against your ribs before you reach the next crosswalk. A heavy waterproof jacket traps too much sweat during the steady miles, leaving you soaked from the inside while you wait for the traffic light to change. A thin nylon windshell occupies the narrow space between a bare long-sleeve shirt and a true hardshell. It weighs about as much as a pair of gloves and exists only to slow the air hitting your chest.\n\nTightly woven nylon or polyester blocks most of the gusts while allowing a small amount of vapor to escape. Most shells carry a DWR coating that sheds mist or twenty minutes of light drizzle under the streetlights. Sustained rain will still push through the fabric at the shoulders and soak your shirt. The thin material offers no real insulation of its own once you stop moving. If you pull up with a cramp two miles from home, you will still chill quickly on the cold concrete. A chest snap or two-way zipper helps you vent heat on an overpass without taking the jacket off or letting the fabric billow behind you.\n\nLook for a trim cut that stays quiet in a headwind and has reflective trim low on the sleeves, where headlights actually strike. A shell that packs into its own chest pocket can be carried in a cold hand or tucked into the back of your waistband. On calm evenings above forty degrees, leave it in the closet, because even the most breathable weave will eventually feel clammy. In colder or more uncertain air, wear it out the door over a single merino or synthetic shirt. Pull the zipper down to your sternum as soon as your breathing deepens, before sweat begins to gather at the small of your back. Close it again only when you turn back into the wind along the exposed waterfront."
+}

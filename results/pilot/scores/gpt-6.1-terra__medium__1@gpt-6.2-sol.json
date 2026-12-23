@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2035,
+  "output_tokens": 401,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00808,
+  "finish_reason": "stop",
+  "seconds": 5.3,
+  "prompt_sha": "6061a86c0bdf2ff6",
+  "piece": "gpt-6.1-terra__medium__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"It\u2019s a lightweight layer for runs where wind, rather than sustained rain, is the main nuisance.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"You already own a waterproof jacket, but on a breezy, dry ridge it can feel like running in a crisp packet.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it for exposed routes or changeable conditions; leave it home on a sheltered, warm, settled day and save those sacred grams. Pull it on before you get chilled, unzip on climbs, and pack it away when the wind drops.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"Many shed a brief shower, but seams and fabric are not reliably waterproof, and prolonged rain will get through. It adds little insulation on its own\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Pull it on before you get chilled, unzip on climbs, and pack it away when the wind drops.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"on a breezy, dry ridge it can feel like running in a crisp packet\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

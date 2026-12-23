@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2635,
+  "output_tokens": 810,
+  "reasoning_tokens": 301,
+  "cost_usd": 0.000669,
+  "finish_reason": "stop",
+  "seconds": 7.4,
+  "prompt_sha": "8e019e1929f450ec",
+  "piece": "claude-haiku-5-5__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin, unlined jacket built to stop wind while letting heat and moisture escape.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose by fit first... Carry it in a waist pack or pocket... and leave it home only on short runs in settled conditions.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Carry it in a waist pack or pocket on routes where the weather can change\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Most windshells weigh between 80 and 150 grams and pack down to about the size of a fist.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"The runner who has sweated through a shirt, then stops for a rest, feels the cold arrive all at once.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"The thin fabric breathes well enough that a runner working hard will seldom overheat inside one on moderate days.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Its performance comes from a tightly woven or membrane face fabric, often with a light water-repellent finish.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A ridge that was calm at the trailhead can turn raw and fast within the hour.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The thin fabric breathes well enough that a runner working hard will seldom overheat inside one on moderate days.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

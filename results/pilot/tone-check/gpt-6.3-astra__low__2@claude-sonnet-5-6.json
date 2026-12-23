@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3949,
+  "output_tokens": 1136,
+  "reasoning_tokens": 372,
+  "cost_usd": 0.019258,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "ab6315d4a82b2e14",
+  "piece": "gpt-6.3-astra__low__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"At the treeline, a steady wind against that damp cloth can leave you cold within minutes.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"the decision to carry those extra ounces depends largely on how much time the route leaves you exposed.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"If an injury forces you to wait for help on an exposed slope, you may need both dry insulation and a waterproof shell.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"For an ultralight hiker, the decision to carry those extra ounces depends largely on how much time the route leaves you exposed.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3961,
+  "output_tokens": 1774,
+  "reasoning_tokens": 916,
+  "cost_usd": 0.001283,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "daa9503eec05c98a",
+  "piece": "gpt-6.3-astra__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell gives you a thin layer over your hiking shirt that cuts the wind while you keep moving.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You still have enough climbing ahead to make a fleece uncomfortably warm under your pack.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Try the jacket over your usual hiking layers and reach forward to check that the cuffs still cover your wrists.\"}, {\"id\": \"C5\", \"score\": 0, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A windshell also provides little insulation once you stop walking and your body produces less heat.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"For an ultralight hiker, the decision to carry those extra ounces depends largely on how much time the route leaves you exposed.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"For an ultralight hiker, the decision to carry those extra ounces depends largely on how much time the route leaves you exposed.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"On a long climb through sheltered woods, you can soak the back of your shirt before you feel much wind.\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

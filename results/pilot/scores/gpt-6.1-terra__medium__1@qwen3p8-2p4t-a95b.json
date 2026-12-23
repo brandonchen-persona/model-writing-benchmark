@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2160,
+  "output_tokens": 4608,
+  "reasoning_tokens": 4146,
+  "cost_usd": 0.031968,
+  "finish_reason": "stop",
+  "seconds": 29.1,
+  "prompt_sha": "6061a86c0bdf2ff6",
+  "piece": "gpt-6.1-terra__medium__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"It\u2019s a lightweight layer for runs where wind, rather than sustained rain, is the main nuisance.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"You already own a waterproof jacket\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Carry it for exposed routes or changeable conditions; leave it home on a sheltered, warm, settled day and save those sacred grams.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"Many shed a brief shower, but seams and fabric are not reliably waterproof, and prolonged rain will get through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Pull it on before you get chilled, unzip on climbs, and pack it away when the wind drops.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"running in a crisp packet\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

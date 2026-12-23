@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2590,
+  "output_tokens": 964,
+  "reasoning_tokens": 421,
+  "cost_usd": 0.000741,
+  "finish_reason": "stop",
+  "seconds": 6.7,
+  "prompt_sha": "0261493d949fc88c",
+  "piece": "claude-opus-5-6__low__2",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell belongs in this gap, as a thin layer of woven nylon or polyester\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Put it on before you step out of the trees, and change to the rain jacket before the fabric is soaked.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Begin with air permeability, often listed in CFM, because it governs how the jacket feels on a hard climb.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave the jacket at home when the route stays in sheltered forest on warm nights, or when your rain shell breathes well enough to walk in.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"A windshell belongs in this gap, as a thin layer of woven nylon or polyester that often weighs between 2 and 5 ounces.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A hood is worth its small weight on open ground, where the wind finds the neck and ears first.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"If you carry it, keep it in a hip belt or outer pocket, since a layer buried under your tent tends to stay there while you grow cold.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"The rain jacket in your pack would stop it, but once you start walking again the sweat gathers inside and the chill returns. A fleece worn alone lets the moving air pass straight through to your skin. A windshell belongs in this gap\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"For that reason a windshell does not replace a rain jacket on any trip where lasting rain is possible.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

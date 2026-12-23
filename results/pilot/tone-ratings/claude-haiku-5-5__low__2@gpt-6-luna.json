@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2647,
+  "output_tokens": 926,
+  "reasoning_tokens": 440,
+  "cost_usd": 0.000728,
+  "finish_reason": "stop",
+  "seconds": 4.8,
+  "prompt_sha": "f1d1689379900fcd",
+  "piece": "claude-haiku-5-5__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A ridge that was calm at the trailhead can turn raw and fast within the hour.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it in a waist pack or pocket on routes where the weather can change, and leave it home only on short runs in settled conditions.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Test it on a training run first, since a jacket that feels right standing still can chafe after an hour of movement.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it in a waist pack or pocket on routes where the weather can change, and leave it home only on short runs in settled conditions.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"The thin fabric breathes well enough that a runner working hard will seldom overheat inside one on moderate days.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It is not waterproof, and a steady rain will soak through its face fabric within a short time.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"On a trail run the weather rarely stays where the forecast left it.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A windshell is a thin, unlined jacket built to stop wind while letting heat and moisture escape.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

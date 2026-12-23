@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2589,
+  "output_tokens": 808,
+  "reasoning_tokens": 310,
+  "cost_usd": 0.000663,
+  "finish_reason": "stop",
+  "seconds": 5.5,
+  "prompt_sha": "4d16618579716f70",
+  "piece": "gpt-6.1-terra__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cA windshell gives you a light outer layer that slows moving air before it reaches your clothing.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell provides little insulation on its own, so it cannot replace a warm layer in freezing weather.\u201d\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"\u201cA thick coat may feel reassuring at the door, then become oppressive as your effort builds.\u201d\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"\u201cLook for reflective details if you ride in darkness.\u201d The reader gets practical layering and rain advice, but the piece doesn\u2019t mention that reflective details do not replace lights.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cSustained rain will eventually pass through without a waterproof membrane.\u201d This is broadly useful advice, though waterproofing can also come from coatings, so the wording about a membrane is too narrow.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"\u201cBefore setting out, adjust the zip and cuffs so you can manage airflow without stopping repeatedly.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cA thick coat may feel reassuring at the door, then become oppressive as your effort builds.\u201d This concrete opening feels tailored to commuting rather than like a generic product introduction.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

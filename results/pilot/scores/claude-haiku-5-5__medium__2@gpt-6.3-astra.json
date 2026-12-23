@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2541,
+  "output_tokens": 505,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.040528,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "df932ca764404d95",
+  "piece": "claude-haiku-5-5__medium__2",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"the rider has to carry that difference the whole way\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"It sits over a base layer and a light midlayer, so warmth can be adjusted by adding or removing one piece.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Check the forecast for the ride home as well, since evening air often drops fast.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"A windshell adds almost no warmth, so a rider in deep cold still needs insulation beneath it.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Breathability is limited, so on a steep climb the shell can trap moisture against the base layer.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Choosing a windshell begins with fit, since a shell cut too tight compresses the insulation beneath it.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Its job is to keep moving air off the body while the layers beneath handle warmth and sweat.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":true,\"quote\":\"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Breathability is limited\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}]}"
+}

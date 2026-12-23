@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "medium",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 196,
+  "output_tokens": 201,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.002402,
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "prompt_sha": "437c0e55d73c77eb",
+  "writer": "gpt-6.2-sol",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You leave work warm, turn a corner into a headwind, and spend the next red light doing a tiny dance to stay warm. For a few city miles on a cool, gusty evening, a running windshell takes the edge off without the bulk of a coat. It won\u2019t make the light change faster, but neither will glaring at it.\n\nA windshell blocks wind, and a water-repellent finish can shrug off a light sprinkle. It isn\u2019t insulation, and most windshells won\u2019t keep you dry in steady rain. Even a breathable one can get clammy when you hustle to make the light, so crack the zipper before you become your own weather system.\n\nPick a shell that fits over your usual running layer, with a zipper you can work on the move and reflective details for after-dark runs. Pack it if the wind might pick up, or leave it home on warm, calm evenings. Zip up for exposed stretches and vent once you\u2019re warm."
+}

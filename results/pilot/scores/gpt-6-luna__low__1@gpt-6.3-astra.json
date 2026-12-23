@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2035,
+  "output_tokens": 295,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.02808,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Start zipped, then vent early\u2014before your next climb becomes a sauna encore.\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

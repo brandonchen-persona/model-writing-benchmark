@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3355,
+  "output_tokens": 1176,
+  "reasoning_tokens": 651,
+  "cost_usd": 0.000923,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "6912147c7d858958",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"A middle layer, such as a sweatshirt or a fleece, adds warmth when the air is cold.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Zip the shell up on the way out, and open it as soon as you feel warm, since waiting until you are sweating is too late.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Riding to work for the first time raises a simple problem.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"In deep cold the shell blocks wind but does little for your hands, feet and face, which chill fastest.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"These features matter more than the jacket's weight, which is usually light whatever you choose.\"}]}"
+}

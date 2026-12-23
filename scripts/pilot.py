@@ -361,7 +361,7 @@ def report(local):
             f"- A piece costs ${mean([p['cost_usd'] for p in pieces.values()]):.4f} and takes {mean([p['seconds'] for p in pieces.values()]):.0f}s on average.",
             f"- A judge answer costs ${per_score:.4f} and takes {mean([r['seconds'] for r in records.values()]):.0f}s on average.",
             f"- Screen and finals: writing about ${writing:.0f}, judging and pairs about ${judging:.0f}, "
-            f"total with what is spent about ${writing + judging + total:.0f}. The cap is $500.",
+            f"total with what is spent about ${writing + judging + total:.0f}. The cap is $500. This counts every judge equally and so runs low: see scripts/estimate.py.",
             f"- {sum(calls.values()):,} calls. About {seconds / 3600 / 5:.0f} hours at 5 at a time, {seconds / 3600 / 10:.0f} hours at 10."]
     (OUT / "report.md").write_text("\n".join(out) + "\n")
     print("\n".join(out))

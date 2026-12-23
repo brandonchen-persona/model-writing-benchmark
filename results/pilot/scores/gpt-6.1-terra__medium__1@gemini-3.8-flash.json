@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2099,
+  "output_tokens": 410,
+  "reasoning_tokens": null,
+  "cost_usd": 0.003112,
+  "finish_reason": "stop",
+  "seconds": 3.3,
+  "prompt_sha": "6061a86c0bdf2ff6",
+  "piece": "gpt-6.1-terra__medium__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"Write about windshell jackets for trail running... Most members run three or four times a week, already own a waterproof jacket, and like to argue about every gram.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"leave it home on a sheltered, warm, settled day and save those sacred grams.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"Pull it on before you get chilled, unzip on climbs, and pack it away when the wind drops.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"Many shed a brief shower, but seams and fabric are not reliably waterproof, and prolonged rain will get through. It adds little insulation on its own\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Its tightly woven fabric cuts wind while usually breathing better than a waterproof membrane, so climbs feel less like a mobile sauna.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"running in a crisp packet. A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

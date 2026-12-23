@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2582,
+  "output_tokens": 919,
+  "reasoning_tokens": 417,
+  "cost_usd": 0.000718,
+  "finish_reason": "stop",
+  "seconds": 8.8,
+  "prompt_sha": "614965016e8badd1",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is meant to sit over your layers and slow that moving air without adding much weight.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is meant to sit over your layers and slow that moving air without adding much weight.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Choose a windshell with enough room to move over a midlayer without tearing seams at the shoulders.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Put it on before your hands go numb, and take it off before you overheat in a crowded hallway.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"A water-repellent face sheds light spray, but it will not carry you through heavy rain or sustained wet conditions.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It offers little once rain reaches seams or spray rises from a passing wheel.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"If your commute is short and dry, a small stuff pocket may be enough to keep it folded out of the way.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A water-repellent face sheds light spray, but it will not carry you through heavy rain or sustained wet conditions. It offers little once rain reaches seams or spray rises from a passing wheel.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It offers little once rain reaches seams or spray rises from a passing wheel.\"}]}"
+}

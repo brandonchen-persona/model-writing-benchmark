@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4995,
+  "output_tokens": 2321,
+  "reasoning_tokens": 1596,
+  "cost_usd": 0.00166,
+  "finish_reason": "stop",
+  "seconds": 9.9,
+  "prompt_sha": "63455cf733c5abcc",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"The shell works best when its job is keeping moving air away from your clothes.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Unzip the shell before you set off, then adjust it as your body heat rises.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Start with a first layer that can handle sweat, such as a breathable shirt you already own.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you expect to sweat, use the shower and change at work rather than overdressing and carrying damp clothes home.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It is not a raincoat, and steady rain can wet the fabric and your sleeves within minutes.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"As seasons change, keep the shell as a backup and swap only the layers beneath it instead of replacing your work clothes.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A useful rule is to dress for the ride and then adjust for the hour at a desk after you arrive.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

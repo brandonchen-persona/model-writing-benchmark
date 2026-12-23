@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4005,
+  "output_tokens": 1522,
+  "reasoning_tokens": 763,
+  "cost_usd": 0.02323,
+  "finish_reason": "stop",
+  "seconds": 9.6,
+  "prompt_sha": "0908462e8e6d4b31",
+  "piece": "gemini-4-neon__high__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell addresses this narrow margin between freezing early and overheating on climbs.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Worn over wool or synthetic knit, the thin layer keeps cold drafts from stripping heat off your chest.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Once your base layer turns wet, a shaded descent chills your ribs quickly.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Start your ride feeling slightly cold at the doorway, since ten minutes of pedaling brings your temperature up inside the fabric.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Steady pedaling supplies the warmth while the fabric holds a quiet pocket of still air near your skin.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"That breathability carries a clear cost once mist turns into steady rain along the route.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Steady pedaling supplies the warmth while the fabric holds a quiet pocket of still air near your skin.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2132,
+  "output_tokens": 1631,
+  "reasoning_tokens": 1135,
+  "cost_usd": 0.01543,
+  "finish_reason": "stop",
+  "seconds": 13.4,
+  "prompt_sha": "55f30f62f8c8b5a8",
+  "piece": "claude-haiku-5-5__medium__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell fills the gap, blocking the gale while breathing well enough that you won't summit looking like you swam up.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Your waterproof is in the pack, but it weighs as much as a small cat and cooks you from the inside.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Choose one with a hood that fits over a cap, pockets you can reach mid-stride, and a weight under 150 grams.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Unzip before you overheat, or it becomes a damp sock by the descent.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"They cannot keep you dry in sustained rain, since unsealed seams let water in, so don't call your 90-gram layer a fortress.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Most are thin woven nylon with a water-repellent finish, so they shrug off drizzle and stop wind chill.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"the wind arrives like an uninvited relative.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

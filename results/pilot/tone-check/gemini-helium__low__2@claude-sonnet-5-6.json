@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3940,
+  "output_tokens": 1233,
+  "reasoning_tokens": 503,
+  "cost_usd": 0.02021,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "3f376b51b8a1b3a1",
+  "piece": "gemini-helium__low__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Body heat leaves a damp runner quickly once the trail climbs above the treeline.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A thin windshell occupies the narrow margin between a bare jersey and a full storm jacket.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Leave the shell behind on sheltered forest loops where the air stays calm and warm.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Carry it whenever the forecast hints at falling temperatures, exposed elevation, or an uncertain return time.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Tightly woven nylon blocks most moving air while still letting small amounts of warm vapor escape.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Stopping to check a map or nurse a twisted ankle accelerates that chill until your hands stop working cleanly.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"occupies the narrow margin between a bare jersey and a full storm jacket\"}], \"tone\": {\"name\": \"somber\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

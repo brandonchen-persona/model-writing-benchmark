@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 741,
+  "output_tokens": 342,
+  "reasoning_tokens": null,
+  "cost_usd": 0.001838,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "e87e29cbe4dbce4c",
+  "writer": "gemini-3.8-flash",
+  "writer_level": "low",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The dark miles of an early commute strip away body heat before your legs can generate any warmth. Morning air cuts through knitted sweaters and fleece, chilling sweat against your ribs while traffic presses close. Bulky winter coats offer a false shelter because they trap moisture until you soak from within. A thin windshell jacket sits between these two failures, acting as an outer barrier over light insulating clothes. It traps still air in the weave of your base layer while deflecting the relentless draft of your forward motion. You pull it on beneath streetlights, relying on tight nylon to keep dawn frost from penetrating to your skin.\n\nThe garment operates through simple wind resistance rather than synthetic insulation. It takes the sharp edge off a headwind on long bridge crossings and downhill glides. It cannot stop prolonged rain, since the light fabric saturates after ten minutes of steady downpour. Heavy precipitation leaks past the seams, clinging cold and flat against your forearms. Breathability remains limited during steep climbs, requiring you to monitor your effort to avoid internal dampness. The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\n\nChoose a shell with an unlined collar that seals against the neck without chafing raw skin. Pick a cut long enough in the lower back to cover your waistband when bent over the handlebars. Pack it down into a jersey pocket or pannier corner when the afternoon brings higher temperatures. Leave the shell at home only on days of unyielding rain that call for heavy waterproof gear. On cold rides, use the front zipper on flat stretches to vent heat before perspiration builds inside the sleeves. Fasten the pull tab again as your pace drops, preserving whatever warmth remains in your body."
+}

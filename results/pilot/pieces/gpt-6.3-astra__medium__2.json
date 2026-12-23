@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "medium",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 725,
+  "output_tokens": 397,
+  "reasoning_tokens": 8,
+  "cost_usd": 0.02168,
+  "finish_reason": "stop",
+  "seconds": 14.9,
+  "prompt_sha": "49aa643fee37f390",
+  "writer": "gpt-6.3-astra",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On a cold evening run through the city, the wind can feel distant until you turn the corner of a tall building. For the next six blocks, you face it head on, with sweat already soaking through the front of your shirt. At a long red light, the chill settles across your chest and stays with you after you start running again. A heavier top might leave you too warm on the sheltered streets that make up most of your route. A thin windshell fits over your usual running shirt and cuts the wind on exposed stretches. It earns its place on routes where you have little choice but to cross open ground or follow the river home.\n\nThe tightly woven fabric slows the passage of air, so the wind carries less heat away from your skin. Most running windshells let some air through, though the amount varies considerably from one fabric to another. In a jacket that blocks nearly all the wind, sweat can collect along your back even on a cold night. Opening the front zip partway lets warm, damp air escape as you climb a long hill. A water-repellent finish can shed a little drizzle, but steady rain will work its way through most windshells. The thin fabric provides little insulation if an injury leaves you walking the last few miles home.\n\nTry the jacket over the thickest shirt you expect to wear, then swing your arms to check for pulling across the shoulders. Look for a zip you can work with cold fingers and a hem that stays down as you run. If you plan to carry the shell in a shorts pocket, check how much it bounces at your usual pace. Take it along if the wind is due to rise before you head back across the bridge. On a mild evening with a sheltered route home, you can leave it behind. On colder nights, put it on just before you leave the shelter of the buildings, while you still have some warmth to keep."
+}

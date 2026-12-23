@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2532,
+  "output_tokens": 677,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.011834,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "02e59af200adc19b",
+  "piece": "gemini-4-neon__medium__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A chest zip or a snap at the sternum lets you vent heat on steep grades without stopping to remove the garment.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell occupies the narrow margin between those two outcomes. \u2026 When selecting a windshell, check the air permeability rather than chasing the lowest possible weight on a scale. \u2026 Leave it at home on calm, humid mornings under tree cover\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"On an exposed traverse \u2026 A chest zip or a snap at the sternum lets you vent heat on steep grades\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"A full rain shell often traps too much moisture during steady movement \u2026 Pack the jacket in your vest whenever the forecast calls for strong gusts or a sharp drop in temperature. Leave it at home on calm, humid mornings under tree cover\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"Sustained rain will soak through the weave within minutes and leave the cloth clinging heavily to your arms.\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"Cold air hitting a damp shirt at the top of a climb drains body heat quickly. Sweat from the ascent turns against you the moment the trees thin out and the ridge opens.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell occupies the narrow margin between those two outcomes. \u2026 a snap at the sternum lets you vent heat on steep grades\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"Sustained rain will soak through the weave within minutes\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"Cold air hitting a damp shirt at the top of a climb drains body heat quickly.\"}\n  ]\n}"
+}

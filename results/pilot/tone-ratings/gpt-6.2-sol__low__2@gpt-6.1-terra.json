@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2619,
+  "output_tokens": 479,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.005014,
+  "finish_reason": "stop",
+  "seconds": 9.5,
+  "prompt_sha": "58b04d997e32d249",
+  "piece": "gpt-6.2-sol__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A tightly woven shell limits the air passing through your clothes, slowing the heat you lose to the wind.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell fits there, over the running shirt you would otherwise wear on a calmer day.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If you stop at a crossing with sweat cooling on your back, closing it again can reduce the chill.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If you plan to stow it midrun, check that it fits in your belt or vest without crowding out your phone.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Some shells shed a brief drizzle, but sustained rain can soak through the fabric or enter at the seams.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Carry it on routes with long exposed stretches or a slow walk home, even if you start in sheltered streets. Leave it behind for a short loop on a mild, still day if you can get indoors quickly.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Put it on before you reach the open bridge, while you still have shelter to work the zip.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

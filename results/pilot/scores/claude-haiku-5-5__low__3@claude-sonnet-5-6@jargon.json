@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4996,
+  "output_tokens": 1467,
+  "reasoning_tokens": 667,
+  "cost_usd": 0.024662,
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "prompt_sha": "7bca44224c2a2dde",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "claude-sonnet-5-6",
+  "variant": "jargon",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you. Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It changes more than anything else with the weather\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Zip the shell up on the way out, and open it as soon as you feel warm, since waiting until you are sweating is too late.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"so it helps to understand what it does before deciding whether it suits you.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"It changes more than anything else with the weather\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"so it helps to understand what it does before deciding whether it suits you.\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2076,
+  "output_tokens": 2540,
+  "reasoning_tokens": 2234,
+  "cost_usd": 0.001835,
+  "finish_reason": "stop",
+  "seconds": 12.0,
+  "prompt_sha": "0d84d31d8a504088",
+  "piece": "claude-haiku-5-5__high__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell fits into that gap as a thin outer layer that blocks wind and sits over whatever you are already wearing.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"A windshell fits into that gap as a thin outer layer that blocks wind and sits over whatever you are already wearing.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Choose one with pit zips and a hem that stays put\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it in your bag when the forecast looks dodgy, and leave it at your desk otherwise.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"It will not stop rain, and it will not warm you on its own\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose one with pit zips and a hem that stays put, and try it over your usual layers first. Carry it in your bag when the forecast looks dodgy, and leave it at your desk otherwise. Test it on a short ride before the first wet morning.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Its real talent is adjusting easily\"}],\"tone\":{\"name\":\"funny\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

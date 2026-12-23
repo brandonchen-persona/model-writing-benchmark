@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3369,
+  "output_tokens": 1034,
+  "reasoning_tokens": 516,
+  "cost_usd": 0.000854,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "2151db377ed77766",
+  "piece": "gemini-4-neon__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Pulling on a waterproof for wind alone usually turns a climb into a clammy slog.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave the windshell at home on warm summer runs below the treeline, or whenever steady rain already puts a waterproof on your back. Pack it for cool, breezy training loops, shoulder-season ridge runs, and dry races with long exposed stretches.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"For anyone who weighs their vest before a long run, carrying a second shell can feel like duplication.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Pull it on five minutes before you reach an exposed ridge, while you still carry warmth from the climb.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Most models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Knowing when to put the jacket on matters more than which model you own.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell has clear limits when the weather turns against you.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A windshell fills that narrow gap between a bare base layer and a full rain shell.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"The fabric is also fragile around rough gritstone, brambles, and sharp pack buckles.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Most models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

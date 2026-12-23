@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5139,
+  "output_tokens": 2201,
+  "reasoning_tokens": 1284,
+  "cost_usd": 0.001614,
+  "finish_reason": "stop",
+  "seconds": 8.3,
+  "prompt_sha": "2151db377ed77766",
+  "piece": "gemini-4-neon__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Unlike a waterproof, a windshell uses a single layer of tightly woven nylon with no membrane behind it. That missing membrane lets air pass through the fabric slowly rather than sealing you inside.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Most trail windshells weigh 45 to 110 grams and pack down to the size of a small apple.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"On a wet, driving day on the moor, that jacket earns every gram.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave the windshell at home on warm summer runs below the treeline, or whenever steady rain already puts a waterproof on your back. Pack it for cool, breezy training loops, shoulder-season ridge runs, and dry races with long exposed stretches.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Most models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Keeping it in a front vest pocket or tucked into a waist belt makes those transitions fast enough to do on the move.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Knowing when to put the jacket on matters more than which model you own.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Practising that quick on-and-off habit on a few windy club runs is the surest way to see whether the extra grams earn their place.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": true, \"quote\": \"Ultralight fabrics under 60 grams often feel nearly airtight and trap sweat almost like a rain shell.\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"The fabric dries much faster than a laminated shell once the grade eases.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2634,
+  "output_tokens": 904,
+  "reasoning_tokens": 428,
+  "cost_usd": 0.000715,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "db27cbd0a7dba17e",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"The most wind-resistant fabrics trap more sweat on climbs, while the airiest ones let a hard gust through, so choose for the ground you usually run.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it at home for a short, sheltered loop in warm, settled weather.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Many windshells weigh around 100 grams and pack down to the size of an apple, so carry one on any exposed or remote route.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A rolled ankle there can turn a run into a slow walk, far from the road.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

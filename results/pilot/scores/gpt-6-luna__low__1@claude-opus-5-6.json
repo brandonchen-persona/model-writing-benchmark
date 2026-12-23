@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3095,
+  "output_tokens": 531,
+  "reasoning_tokens": 110,
+  "cost_usd": 0.023,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"worth its few grams\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"ignore features you\u2019ll never use\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"But it is not rain armor\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

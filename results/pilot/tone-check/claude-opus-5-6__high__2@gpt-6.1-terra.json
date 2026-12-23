@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2622,
+  "output_tokens": 502,
+  "reasoning_tokens": 44,
+  "cost_usd": 0.005132,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "93dc9aed380f03ea",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"The most wind-resistant fabrics trap more sweat on climbs, while the airiest ones let a hard gust through\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Leave it at home for a short, sheltered loop in warm, settled weather.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"In steady rain the fabric soaks through and clings cold to your arms.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Open the zip when the climbing resumes, and if you start shivering despite the jacket, add the warm layer and head for lower ground.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Look for a hood that stays put when you turn your head, and a zip you can work with numb fingers.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 3389,
+  "output_tokens": 658,
+  "reasoning_tokens": null,
+  "cost_usd": 0.005009,
+  "finish_reason": "stop",
+  "seconds": 3.4,
+  "prompt_sha": "d99a283f6fcbfab9",
+  "piece": "gpt-6.3-astra__medium__3",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"The awkward stretch of a windy run often starts a few minutes below the top of the climb.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"An 80-gram windshell that fits beside your gloves is still 80 extra grams on days the waterproof comes along too.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"If you already get that from your waterproof with the zip partly open, there\u2019s little reason to carry both.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"For a dry forecast, count the exposed miles on your route and consider how hard you\u2019ll be working through them.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish may shed a brief shower, but rain can work through the fabric and seams.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Every bit of sweat that stays in your shirt goes over the top with you. You\u2019ll feel the cooling effect as it evaporates on the far side, just as your effort starts to ease.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"Keep the windshell within reach and pull it on in the last bit of shelter before you crest the ridge.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3874,
+  "output_tokens": 1244,
+  "reasoning_tokens": 446,
+  "cost_usd": 0.040376,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "b59510b81dc14e01",
+  "piece": "gemini-4-neon__high__2",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"On uncertain mornings between forty and fifty-five degrees, the folded garment weighs roughly four ounces and fits inside a side pocket.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Worn over wool or synthetic knit, the thin layer keeps cold drafts from stripping heat off your chest.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"A DWR finish sheds light spray\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Start your ride feeling slightly cold at the doorway, since ten minutes of pedaling brings your temperature up inside the fabric.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Open the front zipper before sweat forms on a hill, then close it again near the crest before the cold drop begins.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A heavy coat holds warmth at the first red light, yet traps thick sweat by the second mile.\"}], \"tone\": {\"name\": \"somber\", \"score\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

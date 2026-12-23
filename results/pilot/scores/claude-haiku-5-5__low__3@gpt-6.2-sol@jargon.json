@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 3382,
+  "output_tokens": 716,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.013924,
+  "finish_reason": "stop",
+  "seconds": 9.0,
+  "prompt_sha": "7bca44224c2a2dde",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gpt-6.2-sol",
+  "variant": "jargon",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":4,\"quote\":\"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you. Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\":\"C2\",\"score\":4,\"quote\":\"In mild weather it may be the only layer you need over a long-sleeved top. In colder months it goes over a fleece, so the same jacket can serve for much of the winter.\"},\n    {\"id\":\"C3\",\"score\":3,\"quote\":\"A few ordinary layers you already own can cover much of the year. The one item worth considering is a windshell, a light jacket that stops wind and sheds light rain. It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you. Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\":\"C4\",\"score\":4,\"quote\":\"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"},\n    {\"id\":\"C6\",\"score\":3,\"quote\":\"The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},\n    {\"id\":\"C7\",\"score\":3,\"quote\":\"Riding to work for the first time raises a simple problem. You leave in one kind of weather and arrive in another.\"},\n    {\"id\":\"C8\",\"score\":4,\"quote\":\"Test it in the riding position and check that the hem does not ride up.\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":4},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":true,\"quote\":\"Many people then buy a stack of specialist kit, which is not necessary to start. A few ordinary layers you already own can cover much of the year.\"},\n    {\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R05\",\"broken\":true,\"quote\":\"A shell you never bother to carry does nothing\"},\n    {\"id\":\"R06\",\"broken\":true,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":true,\"quote\":\"A shell you never bother to carry does nothing\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"a light jacket that stops wind and sheds light rain\"},\n    {\"id\":\"R18\",\"broken\":true,\"quote\":\"Riding to work for the first time raises a simple problem.\"}\n  ]\n}"
+}

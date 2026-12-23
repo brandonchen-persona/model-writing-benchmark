@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2510,
+  "output_tokens": 907,
+  "reasoning_tokens": 412,
+  "cost_usd": 0.000705,
+  "finish_reason": "stop",
+  "seconds": 6.7,
+  "prompt_sha": "6e9c3f10eefd0d50",
+  "piece": "gemini-helium__medium__2",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A thin windshell sits between those two bad options as the outer skin over your jersey or midlayer.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose a cut slim enough to stop the fabric from flapping loudly against your ribs in crosswinds.\"},{\"id\":\"C3\",\"score\":3,\"quote\":\"A two-way front zipper lets you vent your chest during hard climbs without taking off your gloves.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"On uncertain autumn mornings, roll it into a jersey pocket or strap it beneath the saddle.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Fine mist beads on the DWR finish for twenty minutes or so before dampness starts creeping through the shoulders.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Unzip it a few inches at the base of each climb before the sweat has a chance to pool.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A thin windshell sits between those two bad options as the outer skin over your jersey or midlayer.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"A thin windshell sits between those two bad options\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Fine mist beads on the DWR finish for twenty minutes or so before dampness starts creeping through the shoulders. Steady rain overwhelms the fabric quickly, leaving you cold and soaked within a mile.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2608,
+  "output_tokens": 560,
+  "reasoning_tokens": 98,
+  "cost_usd": 0.005408,
+  "finish_reason": "stop",
+  "seconds": 8.8,
+  "prompt_sha": "78e6910452bf44c7",
+  "piece": "qwen3p8-2p4t-a95b__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Put it on before the chill settles, and take it off before sweat soaks the layers below.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choosing one means weighing breathability and packed size\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"the runner can pause at a saddle\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If the day promises sheltered low ground and mild air, leaving it behind may be the calmer choice.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"sweat can escape before it gathers and cools against the body\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"In cold wind, a runner can use it to protect the chest while hands stay free for poles.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"It buys time to reach lower ground, but it does not replace dry layers or judgment.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It buys time to reach lower ground, but it does not replace dry layers or judgment.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"It is lighter than an insulation layer and less sealed than a rain shell\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"In cold wind, a runner can use it to protect the chest while hands stay free for poles.\"}]}"
+}

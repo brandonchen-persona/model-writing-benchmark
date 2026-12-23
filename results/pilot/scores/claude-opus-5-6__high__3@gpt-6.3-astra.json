@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 3372,
+  "output_tokens": 594,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.050736,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "118e8e12ae807ecc",
+  "piece": "claude-opus-5-6__high__3",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Dress warmly from the start when the ride is short, mostly downhill or very easy, because you may arrive before you have warmed up.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In spring and autumn, wear the windshell over a T-shirt, and add a thin long-sleeved top when the morning turns chilly. In winter, add a light fleece or wool jumper under the shell, and cover your hands and ears.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Before buying anything, try a light jacket you already own, such as a thin one for running or walking. When trying one on, reach forward as if holding handlebars, and check that the sleeves and back still cover you.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Ride the last five minutes gently with the zip open, so you are already cooling down at the racks. Wait a few minutes before you shower, as you can keep sweating after you stop.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Tightly woven fabric blocks more wind but holds in more sweat, so vents are worth having on a hilly route.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A windshell has clear limits, and rain is the one you will probably meet first.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"On a bike you make your own breeze, so a morning that feels mild at your front door can feel cold by the second street. Ten minutes later, after a hill or a run of green lights, the same clothes can feel too warm.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Tightly woven fabric blocks more wind but holds in more sweat, so vents are worth having on a hilly route.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell has clear limits, and rain is the one you will probably meet first.\"}]}"
+}

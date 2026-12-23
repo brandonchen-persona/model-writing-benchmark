@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3307,
+  "output_tokens": 560,
+  "reasoning_tokens": 70,
+  "cost_usd": 0.006107,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "60d57151f18561a8",
+  "piece": "gemini-helium__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Starting out slightly cool for the first five minutes helps prevent overheating halfway to the office.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In freezing weather, dress warmly from the start with a thicker midlayer, gloves, and an ear-covering cap.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You do not need cycling clothing to handle that shift between standing still and pedaling.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Unzipping the shell partway, easing off on the last mile, and changing damp layers on arrival keeps you comfortable.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"That brief chill fades once your legs warm up, leaving you comfortable on a steady ride.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Knowing the limits of a windshell helps you avoid an uncomfortable surprise on a rough morning.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Building your commute around adaptable layers saves money and keeps your wardrobe simple all year.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"That brief chill fades once your legs warm up, leaving you comfortable on a steady ride.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Knowing the limits of a windshell helps you avoid an uncomfortable surprise on a rough morning.\"}]}"
+}

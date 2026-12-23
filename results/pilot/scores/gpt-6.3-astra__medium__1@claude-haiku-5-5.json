@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3071,
+  "output_tokens": 1047,
+  "reasoning_tokens": 566,
+  "cost_usd": 0.000831,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "4bb371c728f029c6",
+  "piece": "gpt-6.3-astra__medium__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Halfway up an exposed climb, you\u2019re too cold in a shirt and slowly poaching in your rain jacket.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Look for a snug hood, a full zip for venting and a fabric you can blow through with some effort. Pack it for long stretches above treeline; leave it home if your rain jacket vents well enough for the forecast.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Pack it for long stretches above treeline; leave it home if your rain jacket vents well enough for the forecast.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"It adds little insulation on its own, and steady rain will come right through.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A windshell fills that gap for roughly 60\u2013100 grams\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Stash it in a side pocket and slip it on just before you crest a windy pass.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A weight you\u2019ll recognize as several days\u2019 worth of toothbrush handles.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

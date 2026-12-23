@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3307,
+  "output_tokens": 1109,
+  "reasoning_tokens": 619,
+  "cost_usd": 0.000885,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "60d57151f18561a8",
+  "piece": "gemini-helium__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Starting out slightly cool for the first five minutes helps prevent overheating halfway to the office.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In winter, that same shell goes over a wool sweater or fleece to hold in warmth.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"You do not need cycling clothing to handle that shift between standing still and pedaling.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Keeping a spare shirt and towel at your desk removes the pressure to guess perfectly every morning.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"Keeping the shell separate from your insulation lets you adjust as crisp mornings turn into milder afternoons.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Reflective trim helps drivers notice you in headlights, but it never replaces bright front and rear lights.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The real challenge is managing warmth as your body heats up and the seasons turn.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A simple windshell gives you room to adjust along the way.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A simple windshell gives you room to adjust along the way.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"In freezing weather, dress warmly from the start with a thicker midlayer, gloves, and an ear-covering cap.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}
