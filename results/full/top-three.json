@@ -1,0 +1,14 @@
+[
+ [
+  "gpt-6.3-astra",
+  "low"
+ ],
+ [
+  "gpt-6.2-sol",
+  "low"
+ ],
+ [
+  "claude-sonnet-5-6",
+  "medium"
+ ]
+]

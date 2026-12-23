@@ -2,9 +2,15 @@
 
 Which is the cheapest model that writes as well as the best one? A test of Anthropic, OpenAI, Google, DeepSeek and Qwen models writing about windshell jackets for four kinds of reader.
 
-**Status: the models agreed the test and a pilot has run. The screen and finals run version 3 (`v3`) with `scripts/full.py`, and no results are in yet.**
+**Status: complete. Version 3 (`v3`) ran on 23 December 2026 for $375.34, including the reviews and pilot.**
 
-Start with [BENCHMARK.md](BENCHMARK.md).
+## Result
+
+- **Highest score:** GPT-6.3 Astra at low, 94.1 out of 100, about 2.6 cents a piece. The top four are within 1.4 points and their order is not firm.
+- **Cheapest as good:** GPT-6.1 Terra at low, 89.7, about 0.35 cents a piece. GPT-6.2 Sol at low scores 93.4 for about 0.65 cents and keeps word limits better.
+- **Not tested in the finals:** Claude Sonnet 5.6 and Opus 5.6 at high had the two highest screen scores.
+
+Read [what the results support](results/full/notes.md), then the [full report](results/full/report.md). The test is described in [BENCHMARK.md](BENCHMARK.md).
 
 | Folder | What is in it |
 |---|---|
@@ -15,5 +21,5 @@ Start with [BENCHMARK.md](BENCHMARK.md).
 | `rubric/` | Agreed criteria, source notes and seed criteria |
 | `reviews/` | What each model was asked while agreeing the test, every answer and the votes |
 | `config/` | Models, reasoning levels, prices, screen cells and finals cells |
-| `scripts/` | The review runner, the code checks and the pilot |
-| `results/` | Pilot pieces, judge answers and report |
+| `scripts/` | The review runner, the code checks, the pilot and the full run |
+| `results/` | Pieces, judge answers and reports for the pilot and the full run |

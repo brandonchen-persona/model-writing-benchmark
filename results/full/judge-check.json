@@ -1,0 +1,106 @@
+{
+ "claude-haiku-5-5": {
+  "strictness": -0.5224794837367938,
+  "agreement": 0.5966033665229534,
+  "caught": 25,
+  "faults": 30,
+  "repeat_gap": 0.20325325325325333,
+  "passed": true
+ },
+ "claude-sonnet-5-6": {
+  "strictness": -0.5125804964986251,
+  "agreement": 0.8538220110577103,
+  "caught": 28,
+  "faults": 30,
+  "repeat_gap": 0.09089089089089086,
+  "passed": true
+ },
+ "claude-opus-5-6": {
+  "strictness": -0.42261420112297304,
+  "agreement": 0.8976975829270422,
+  "caught": 30,
+  "faults": 30,
+  "repeat_gap": 0.041091091091091124,
+  "passed": true
+ },
+ "gpt-6-luna": {
+  "strictness": -0.2592008972727928,
+  "agreement": 0.7810584125406509,
+  "caught": 28,
+  "faults": 30,
+  "repeat_gap": 0.1679679679679679,
+  "passed": true
+ },
+ "gpt-6.1-terra": {
+  "strictness": -0.004799213949540748,
+  "agreement": 0.8705034551011736,
+  "caught": 29,
+  "faults": 30,
+  "repeat_gap": 0.10000000000000005,
+  "passed": true
+ },
+ "gpt-6.2-sol": {
+  "strictness": -0.1079008833394799,
+  "agreement": 0.8717009516616044,
+  "caught": 22,
+  "faults": 28,
+  "repeat_gap": 0.0809044338456103,
+  "passed": false
+ },
+ "gpt-6.3-astra": {
+  "strictness": -0.39454925811134955,
+  "agreement": 0.8927958086441176,
+  "caught": 21,
+  "faults": 30,
+  "repeat_gap": 0.08868868868868862,
+  "passed": false
+ },
+ "gemini-3.8-flash": {
+  "strictness": 0.3905096623543226,
+  "agreement": 0.250786604100422,
+  "caught": 30,
+  "faults": 30,
+  "repeat_gap": 0.03713713713713718,
+  "passed": false
+ },
+ "gemini-helium": {
+  "strictness": 0.160437577913306,
+  "agreement": 0.681657774792999,
+  "caught": 29,
+  "faults": 30,
+  "repeat_gap": 0.1335835835835836,
+  "passed": true
+ },
+ "gemini-4-neon": {
+  "strictness": 0.20251532791985868,
+  "agreement": 0.7178749169713785,
+  "caught": 30,
+  "faults": 30,
+  "repeat_gap": 0.03953953953953957,
+  "passed": true
+ },
+ "gemini-4-argon": {
+  "strictness": 0.1853166052195179,
+  "agreement": 0.7314096910530942,
+  "caught": 27,
+  "faults": 30,
+  "repeat_gap": 0.11366366366366365,
+  "passed": true
+ },
+ "deepseek-v4p1-flash-1214": {
+  "strictness": 0.2594109260775927,
+  "agreement": 0.720861128758572,
+  "caught": 29,
+  "faults": 30,
+  "repeat_gap": 0.1724224224224225,
+  "passed": true
+ },
+ "qwen3p8-2p4t-a95b": {
+  "strictness": 0.2362769353177027,
+  "agreement": 0.7425828927957099,
+  "caught": 29,
+  "faults": 30,
+  "repeat_gap": 0.12557557557557564,
+  "passed": true
+ }
+}
