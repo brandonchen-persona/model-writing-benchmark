@@ -1,0 +1,20 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "medium",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 1089,
+  "output_tokens": 5668,
+  "reasoning_tokens": 5096,
+  "cost_usd": 0.002943,
+  "finish_reason": "stop",
+  "seconds": 22.3,
+  "prompt_sha": "6fec20292f385915",
+  "writer": "claude-haiku-5-5",
+  "writer_level": "medium",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The ride to work starts in cold air and ends in a heated office, and the rider has to carry that difference the whole way. Dressing for the start leaves many riders sweating mid-ride, and that sweat turns cold on the last stretch. A heavy insulated jacket fixes the first problem and creates the second. A windshell is a thin outer layer that stops wind with little warmth of its own. It sits over a base layer and a light midlayer, so warmth can be adjusted by adding or removing one piece. Its job is to keep moving air off the body while the layers beneath handle warmth and sweat.\n\nOn a descent or into a headwind, a windshell does much of its work, since moving air chills faster than still air. Most use a tightly woven fabric with a durable water-repellent finish that sheds light rain for a while. The fabric is not waterproof, and a long soak will wet the shell and chill the rider. Breathability is limited, so on a steep climb the shell can trap moisture against the base layer. A windshell adds almost no warmth, so a rider in deep cold still needs insulation beneath it. Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\n\nChoosing a windshell begins with fit, since a shell cut too tight compresses the insulation beneath it. Look for an adjustable cuff, a hem long enough to cover the lower back, and a collar that does not rub. Packability matters for commuters, and a shell that folds into its own pocket is easy to carry all day. Some riders keep it on the bike for the return trip, while others leave it at work on mild, dry days. Check the forecast for the ride home as well, since evening air often drops fast. Open the front on climbs before sweat builds beneath it, and zip it again on the descent."
+}

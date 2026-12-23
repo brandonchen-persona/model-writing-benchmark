@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3938,
+  "output_tokens": 1430,
+  "reasoning_tokens": 619,
+  "cost_usd": 0.022176,
+  "finish_reason": "stop",
+  "seconds": 9.3,
+  "prompt_sha": "c437277dd0960113",
+  "piece": "gemini-4-neon__low__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell occupies the narrow, quiet space between those two failures.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose a cut that fits over a midweight fleece without flapping loudly in a crosswind.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"long red lights force you to stand still in damp clothes\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"you can fold the shell into its own chest pocket and carry it in your hand\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Tightly woven fabric slows the wind enough to keep your core temperature steady on open bridges.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Running through a city in the colder months exposes you to sudden, unforgiving shifts in the air.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell occupies the narrow, quiet space between those two failures.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": true, \"quote\": \"A heavy winter jacket traps too much sweat during steady miles along the pavement. A single thermal shirt lets the wind cut straight through to your skin at every exposed intersection. A windshell occupies the narrow, quiet space between those two failures.\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"drivers rarely look for runners\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Running through a city in the colder months exposes you to sudden, unforgiving shifts in the air.\"}]}"
+}

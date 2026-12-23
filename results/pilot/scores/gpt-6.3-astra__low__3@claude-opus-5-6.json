@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 4894,
+  "output_tokens": 720,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.033976,
+  "finish_reason": "stop",
+  "seconds": 6.0,
+  "prompt_sha": "c4169c912caec711",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is a thin jacket that cuts the wind without adding much warmth of its own.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"It\u2019s worth wearing on evenings when you\u2019d be happy running in a shirt if only the wind would drop.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"On a calm evening, you may only feel chilly for the few minutes we spend outside before setting off.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"If you clip a light to your waistband, make sure the jacket won\u2019t cover it.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some shells let more air through the fabric than others, which makes them cooler to run in but less effective against wind.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Those swings make it hard to judge what to wear for even a few miles around the neighborhood.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A shell you carried for most of the run can feel particularly welcome on that walk.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "high",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 194,
+  "output_tokens": 674,
+  "reasoning_tokens": 467,
+  "cost_usd": 0.003564,
+  "finish_reason": "stop",
+  "seconds": 12.8,
+  "prompt_sha": "17d612e66c0ea165",
+  "writer": "gpt-6.1-terra",
+  "writer_level": "high",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Your first ride to work can start chilly and end with you steaming gently beside the new bike racks. A windshell is a lightweight outer layer that blocks wind without turning your commute into a full expedition. Wear it over a moisture-wicking base layer, adding a warm midlayer when winter shows up uninvited.\n\nBy cutting wind, the shell helps you hold onto warmth, while a zip or vents let excess heat escape. Breathability varies, though, so hard pedaling can still leave you damp enough to appreciate those new showers. A windshell adds little insulation and may shrug off a brief sprinkle, but it is not a substitute for a warm layer or a waterproof rain jacket.\n\nChoose one with room for layers, sleeves long enough in your riding position, and reflective details for dark commutes. Pack it for changeable weather, or keep a spare at your desk for a cold ride home. Start slightly cool, then adjust the zip or take the shell off before you become your own personal sauna."
+}

@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3993,
+  "output_tokens": 1821,
+  "reasoning_tokens": 1093,
+  "cost_usd": 0.00131,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "292bb46b566616ba",
+  "piece": "claude-sonnet-5-6__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A thin windshell belongs in that uneasy space, worn over a jersey, a T-shirt or a light wool base layer.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it when morning and evening differ sharply, and leave it behind when the day is warm and still.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"worn over a jersey, a T-shirt or a light wool base layer\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Start with it zipped, then open it before a climb, while your skin is still dry.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It cannot keep you warm through a bitter dawn on its own, least of all while you wait at a long red light.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Your hands, feet and ears will remain exposed, and they often suffer first.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell is usually a single layer of tightly woven nylon or polyester, and it blocks most of the moving air.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 150,
+  "output_tokens": 520,
+  "reasoning_tokens": 490,
+  "cost_usd": 0.00342,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for ultralight hiking\"], \"avoid\": []}"
+}

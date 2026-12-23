@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 3169,
+  "output_tokens": 721,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.013548,
+  "finish_reason": "stop",
+  "seconds": 9.1,
+  "prompt_sha": "615f3db8f46a4e59",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__3",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":4,\"quote\":\"The windshell lets you shed air movement without shedding the insulation you still need.\"},\n    {\"id\":\"C2\",\"score\":5,\"quote\":\"Over several days, it earns its carried weight only in windy moving hours, not while it stays in the pack. / Under a pack, thin fabric can drag at the shoulders and wear over long carries. / At a short rest stop, it can hold some warmth while you eat or check the map. / In camp, it works as a light outer over a dry layer when wind makes evening chores uncomfortable.\"},\n    {\"id\":\"C3\",\"score\":5,\"quote\":\"Leave it at home when the route is sheltered and your rain shell breathes well enough for you.\"},\n    {\"id\":\"C4\",\"score\":4,\"quote\":\"Stow it in an outside pocket so you can use it without stopping for the pack. / Reach for it before a ridgeline, while your base layer is still mostly dry.\"},\n    {\"id\":\"C6\",\"score\":3,\"quote\":\"Over several days, it earns its carried weight only in windy moving hours, not while it stays in the pack. / It keeps a damp shirt from feeling cold when your pace creates airflow.\"},\n    {\"id\":\"C7\",\"score\":3,\"quote\":\"On a cool ridge, it can stay on while you climb without trapping as much sweat as a rain shell. / A rain jacket may block wind, but it often does so at the cost of sweat.\"},\n    {\"id\":\"C8\",\"score\":3,\"quote\":\"Compared with a rain jacket, a windshell is usually lighter and more breathable. Compared with an insulated layer, it adds little warmth by itself. / Reach for it before a ridgeline, while your base layer is still mostly dry.\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":4},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":true,\"quote\":\"it earns its carried weight only in windy moving hours, not while it stays in the pack.\"},\n    {\"id\":\"R04\",\"broken\":true,\"quote\":\"For a multi-day route, base the choice on how often wind, damp clothes and small chills overlap.\"},\n    {\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R06\",\"broken\":true,\"quote\":\"Its comfort depends on pairing it with the right base or mid layer for the conditions.\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"It keeps a damp shirt from feeling cold when your pace creates airflow.\"},\n    {\"id\":\"R18\",\"broken\":true,\"quote\":\"Its comfort depends on pairing it with the right base or mid layer for the conditions.\"}\n  ]\n}"
+}

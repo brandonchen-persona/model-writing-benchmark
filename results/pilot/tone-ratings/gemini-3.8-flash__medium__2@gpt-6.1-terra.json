@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2598,
+  "output_tokens": 672,
+  "reasoning_tokens": 184,
+  "cost_usd": 0.005958,
+  "finish_reason": "stop",
+  "seconds": 9.1,
+  "prompt_sha": "e0891b0794bee9bd",
+  "piece": "gemini-3.8-flash__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"freezing air moving faster than your legs can generate heat\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell weighs only two or three ounces and fits directly between these two failures.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Leave the garment behind on warm lowland routes where heavy rain gear handles the rare cold blow.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it across shoulder seasons or barren alpine plateaus where wind represents the primary threat to your warmth.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"A light water-repellent coating sheds brief mist or twenty minutes of cold sleet without issue.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"You pull it over your damp shirt before the shivering sets in.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"sheds brief mist or twenty minutes of cold sleet without issue\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"}]}"
+}

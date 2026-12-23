@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "xhigh",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 354,
+  "output_tokens": 706,
+  "reasoning_tokens": 653,
+  "cost_usd": 0.004944,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "34217fc14976ee2f",
+  "text": "{\n  \"choice\": \"B\",\n  \"reason\": \"Version B gives clearer scoring guidance: it focuses on the overall effect, discourages mechanical pattern-counting, allows useful familiar phrases, and has more precise score descriptors.\"\n}"
+}

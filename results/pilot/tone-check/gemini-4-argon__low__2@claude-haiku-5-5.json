@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4001,
+  "output_tokens": 2678,
+  "reasoning_tokens": 1743,
+  "cost_usd": 0.001739,
+  "finish_reason": "stop",
+  "seconds": 12.8,
+  "prompt_sha": "eaa8b29194fbe70d",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Cold water will press right through the shoulders after ten minutes of steady downpour, so your dedicated rain gear remains necessary.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon. Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A windshell bridges this gap for the hiker counting every ounce.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still. Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Sharp granite and dead branches will tear the gossamer threads if you brush too closely against the canyon wall.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It weighs little more than a handful of dry leaves and occupies the space of a small apple in an outside pocket.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Pull it on the moment the trees thin out, before the wind steals the warmth you worked all morning to build.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Sharp granite and dead branches will tear the gossamer threads if you brush too closely against the canyon wall.\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"It weighs little more than a handful of dry leaves and occupies the space of a small apple in an outside pocket.\"}]}"
+}

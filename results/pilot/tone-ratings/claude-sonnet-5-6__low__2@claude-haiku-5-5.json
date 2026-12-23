@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3943,
+  "output_tokens": 787,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000788,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "f95c5550ce23122c",
+  "piece": "claude-sonnet-5-6__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"The jacket adds very little insulation, so on a bitter morning it needs a warm layer beneath it.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell is a thin woven layer made for this narrow trouble.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"At the long red light, you stand with sweat cooling on your back and little to do but wait.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Put it on before the open stretch, while you still have your warmth, and open the zip when the streets close around you again.\"}, {\"id\": \"C5\", \"score\": 1, \"quote\": \"Put it on before the open stretch, while you still have your warmth, and open the zip when the streets close around you again.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"If you are injured and forced to walk home in the dark, that thinness will matter.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Most windshells block much of a hard breeze while weighing about as little as a pair of socks or a little more.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A full zip lets you release heat without stopping, and reflective detail helps drivers see you when their headlights reach it.\"}], \"tone\": {\"thoughtful\": 3, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2654,
+  "output_tokens": 2230,
+  "reasoning_tokens": 1364,
+  "cost_usd": 0.041412,
+  "finish_reason": "stop",
+  "seconds": 16.2,
+  "prompt_sha": "f8a9393e929082dc",
+  "piece": "claude-sonnet-5-6__medium__2",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"The cold on a trail run often arrives after the climb, when your shirt is wet and the ridge offers no shelter.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a thin, uninsulated layer of tightly woven nylon or polyester, made for this narrower trouble.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Try it over your running pack if you hope to pull it on without stopping to unpack.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Put it on just before you reach the exposed ground, while warmth remains. Open the zip when the climb begins again, and remove the jacket before your shirt grows heavy with sweat.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"Many have a DWR finish that sheds drizzle for a while, though it wears down with use and dirt. Steady rain will soak through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Leave it at home on warm, sheltered routes, but carry it when the trail climbs high or the day may end later than planned.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a thin, uninsulated layer of tightly woven nylon or polyester, made for this narrower trouble.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

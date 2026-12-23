@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3795,
+  "output_tokens": 1875,
+  "reasoning_tokens": 1079,
+  "cost_usd": 0.001317,
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "prompt_sha": "8a1575fce0f499ef",
+  "piece": "gpt-6.3-astra__high__2",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is a thin, tightly woven jacket that cuts the wind reaching your damp shirt.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A more permeable fabric lets sweat evaporate more readily on steep climbs but offers less protection on a windy ridge.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Put it on before you leave shelter, while your hands are still warm enough to work the zip.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"On a short, sheltered loop with an easy retreat, you may have little reason to carry a windshell.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"The risk of getting dangerously cold grows if a sprained ankle leaves you walking slowly, miles from the trailhead.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish can shed brief drizzle, but sustained rain will usually soak through.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"The thin fabric provides little insulation of its own, a serious limitation if you have to wait for help.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Open the zip as you start the next climb, before sweat begins to collect inside.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

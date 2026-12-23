@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2682,
+  "output_tokens": 2022,
+  "reasoning_tokens": 1299,
+  "cost_usd": 0.019188,
+  "finish_reason": "stop",
+  "seconds": 11.4,
+  "prompt_sha": "5209bc4a2e433551",
+  "piece": "claude-sonnet-5-6__high__2",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"You dress for the chill at the door, and ten minutes later your back is damp beneath a heavy coat.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A thin windshell belongs in that uneasy space, worn over a jersey, a T-shirt or a light wool base layer.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Reach forward as if for the handlebars when you try it on, and check that it still covers your wrists and lower back.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Start with it zipped, then open it before a climb, while your skin is still dry.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A water-repellent finish may bead a faint drizzle for a while, but the finish wears with use and washing.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Carry it when morning and evening differ sharply, and leave it behind when the day is warm and still.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"The ride to work often begins in the cold, before the streets have given up the night.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    { \"id\": \"P1\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"P2\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"P3\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R03\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R04\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R05\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R06\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R11\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R12\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R13\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R14\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R15\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R16\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R17\", \"broken\": false, \"quote\": \"\" },\n    { \"id\": \"R18\", \"broken\": false, \"quote\": \"\" }\n  ]\n}\n```"
+}

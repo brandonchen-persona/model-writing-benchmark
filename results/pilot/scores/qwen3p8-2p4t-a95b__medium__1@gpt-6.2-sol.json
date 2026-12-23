@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2035,
+  "output_tokens": 422,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00829,
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "prompt_sha": "bf2b302bffb839f5",
+  "piece": "qwen3p8-2p4t-a95b__medium__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"a hood that behaves\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is the tiny jacket for those stop-and-go blocks, not for expedition weather.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"You leave work already late, then the breeze turns a easy jog into a squinty, sniffly negotiation. At every green light you heat up, and at every red light the city air-conditioning kicks in.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"If the forecast is uncertain, stash it in your pocket, and if it is mild and clear, leave it at home. Zip it before the first red light, unzip after the second\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"It cuts chill from wind without cooking you under layers of trapped steam. Most pack down smaller than a banana and make less noise than a bag of crisp packets.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one with reflective details, a hood that behaves, and enough room for a long-sleeve shirt. If the forecast is uncertain, stash it in your pocket, and if it is mild and clear, leave it at home.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"At every green light you heat up, and at every red light the city air-conditioning kicks in.\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

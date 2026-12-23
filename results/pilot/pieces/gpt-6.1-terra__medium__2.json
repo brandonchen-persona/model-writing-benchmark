@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "medium",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 726,
+  "output_tokens": 503,
+  "reasoning_tokens": 154,
+  "cost_usd": 0.003241,
+  "finish_reason": "stop",
+  "seconds": 11.0,
+  "prompt_sha": "6fec20292f385915",
+  "writer": "gpt-6.1-terra",
+  "writer_level": "medium",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The morning commute can begin in still air and turn cold once you reach an exposed bridge. A thick coat may feel reassuring at the door, then become oppressive as your effort builds. A windshell gives you a light outer layer that slows moving air before it reaches your clothing. Wear it over a jersey or a thin wool layer, with warmer insulation underneath on colder days. The layers beneath it hold warmth, while the shell reduces the cooling effect of wind. At traffic lights, that difference can matter when sweat begins to cool against your skin.\n\nMost windshells breathe better than waterproof jackets, though their fabric still restricts the escape of moisture. On a long climb, you may need to open the front zip before sweat accumulates. A close collar and cuffs limit drafts, while a longer back helps cover your waist in a riding position. A windshell provides little insulation on its own, so it cannot replace a warm layer in freezing weather. Some fabrics shed light drizzle, but sustained rain will eventually pass through without a waterproof membrane. In heavy rain, wet clothing beneath the shell can leave you cold, particularly after you stop riding.\n\nChoose a jacket that fits over your usual layers without pulling across your shoulders when you reach the handlebars. Check that the cuffs and hem stay in place, and look for reflective details if you ride in darkness. A thin shell can be folded into a bag or pocket for the exposed return journey. Leave it at home when the forecast is warm and calm, provided you have enough clothing for a delay. Before setting out, adjust the zip and cuffs so you can manage airflow without stopping repeatedly. If you become damp, change into dry clothes after the ride and let the shell air out."
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2534,
+  "output_tokens": 643,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.011498,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "f15c26c8f0dd1b44",
+  "piece": "qwen3p8-2p4t-a95b__medium__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"The runner may not notice the loss until hands grow clumsy and the pace begins to drift.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"In steady rain the shell will wet out, and in heavy sweat it may feel clammy inside.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"With the chest shielded, the runner can pause at a saddle without the wind taking over.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"If the day promises sheltered low ground and mild air, leaving it behind may be the calmer choice. If the route stays exposed as evening approaches, carrying it is a quiet way to respect the forecast. Put it on before the chill settles, and take it off before sweat soaks the layers below.\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"This helps during hard effort, because sweat can escape before it gathers and cools against the body.\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"In cold wind, a runner can use it to protect the chest while hands stay free for poles.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"It buys time to reach lower ground, but it does not replace dry layers or judgment.\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"It is lighter than an insulation layer and less sealed than a rain shell, so it suits effort.\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"In cold wind, a runner can use it to protect the chest while hands stay free for poles.\"}\n  ]\n}"
+}

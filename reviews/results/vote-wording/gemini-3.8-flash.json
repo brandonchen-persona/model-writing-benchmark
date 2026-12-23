@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "medium",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 302,
+  "output_tokens": 1209,
+  "reasoning_tokens": 1155,
+  "cost_usd": 0.00476,
+  "finish_reason": "stop",
+  "seconds": 12.1,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "```json\n{\"choice\": \"A\", \"reason\": \"Version A provides tighter, more concise wording while retaining all the essential guidance, specific examples of stock patterns, negative exclusions, and clear scale anchors without the extraneous disclaimers in Version B.\"}\n```"
+}

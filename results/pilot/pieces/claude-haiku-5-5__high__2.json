@@ -1,0 +1,20 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "high",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 1087,
+  "output_tokens": 4120,
+  "reasoning_tokens": 3503,
+  "cost_usd": 0.002169,
+  "finish_reason": "stop",
+  "seconds": 19.2,
+  "prompt_sha": "fa6d9d565d195d15",
+  "writer": "claude-haiku-5-5",
+  "writer_level": "high",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On a long exposed ridge in the early morning, the wind often arrives well before the sun does. A hiker who has climbed hard feels sweat go cold the moment the pace drops at the top. Ultralight hikers carry as little as they can, so every layer has to earn its weight. A windshell sits between a base layer and a rain jacket, for the stretches when the air is cold and the rain has not yet begun. It is the layer most often pulled on at a pass or during a brief stop on open ground. Whether it belongs in the pack at all depends mostly on the route and the season.\n\nA good windshell is usually built from thin nylon or polyester with a light water-repellent finish, and most weigh between 70 and 150 grams. Its main job is to stop wind from pulling heat out of the layers beneath, and on exposed ground it does that well. Most models breathe enough that a hiker working uphill can wear one for a while, though sweat still builds over long climbs. It does not insulate, so on a cold morning without wind it adds little warmth on its own. It also cannot keep out sustained rain, and a fabric that sheds a light drizzle will soak through in a steady downpour. Its water repellency fades with dirt and use, so a tired shell should be washed and re-treated before a trip.\n\nChoosing one starts with fit, since a hood that cannot be cinched will rarely get worn on a cold ridge. Look for a zipper that runs smoothly and sleeves that stay put when the arms reach overhead. Carry it on any route where wind could turn a mild day cold, since a shell that stays folded in the pack cannot help. Leaving it behind is reasonable on a warm, sheltered trail you know well, if the forecast and terrain support that choice. Put it on before you feel cold, while your body still has the heat to resist the wind. Stop at the first sign of shivering, since a cold hiker begins to make poorer decisions."
+}

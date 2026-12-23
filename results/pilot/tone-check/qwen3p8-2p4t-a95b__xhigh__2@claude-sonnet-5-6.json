@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3912,
+  "output_tokens": 1378,
+  "reasoning_tokens": 607,
+  "cost_usd": 0.021604,
+  "finish_reason": "stop",
+  "seconds": 8.3,
+  "prompt_sha": "614965016e8badd1",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"It remains a thin piece of the layering plan, not a substitute for wet or bitter days.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell is meant to sit over your layers and slow that moving air without adding much weight.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Choose a windshell with enough room to move over a midlayer without tearing seams at the shoulders.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Put it on before your hands go numb, and take it off before you overheat in a crowded hallway.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"It cannot replace insulation when the air is cold enough to sap your hands and stiffen your brakes.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"It offers little once rain reaches seams or spray rises from a passing wheel.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It remains a thin piece of the layering plan, not a substitute for wet or bitter days.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"It offers little once rain reaches seams or spray rises from a passing wheel.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"It remains a thin piece of the layering plan, not a substitute for wet or bitter days.\"}]}"
+}

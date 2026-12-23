@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 123,
+  "output_tokens": 112,
+  "reasoning_tokens": 85,
+  "cost_usd": 8.6e-05,
+  "finish_reason": "stop",
+  "seconds": 1.4,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"Write about windshell jackets for running in the city.\"],\"avoid\":[]}"
+}

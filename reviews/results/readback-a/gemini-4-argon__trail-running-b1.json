@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 130,
+  "output_tokens": 26,
+  "reasoning_tokens": null,
+  "cost_usd": 0.00104,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for trail running.\"], \"avoid\": []}"
+}

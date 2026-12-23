@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3382,
+  "output_tokens": 613,
+  "reasoning_tokens": 130,
+  "cost_usd": 0.006447,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "ed453773f18faa14",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"If you still feel too warm, take it off and tie it around your waist by the sleeves.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In steady rain, water will reach your shirt, and you will get wet.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On a weekday evening, a few miles through city streets means you warm up, stop at lights, turn a corner into wind, and cool down again.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Keep the light on your body or shoe rather than on the jacket, so you stay visible when the jacket comes off.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"when you stop sweating but still stand in moving air\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It is a poor choice for a hot evening\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Tuck the loose ends away from your legs so they do not catch your arm swing or a passing handlebar.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"If the forecast says a warm evening with little wind, leave the windshell at home.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"when you stop sweating but still stand in moving air\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It is a poor choice for a hot evening, because it holds warm air close to your body.\"}]}"
+}

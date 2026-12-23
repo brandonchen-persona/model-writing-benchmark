@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2512,
+  "output_tokens": 498,
+  "reasoning_tokens": 60,
+  "cost_usd": 0.005002,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "6b27758486d8b49a",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell offers a thin barrier of tightly woven nylon to blunt the draft\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"traffic lights force sudden stops that leave you shivering in damp fabric\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"pack the jacket down and carry it in your palm or waist belt\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"blunt the draft without holding sweat\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"The thin fabric cuts the sharpest edge of crosswinds while letting air move through its weave. It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"traffic lights force sudden stops that leave you shivering in damp fabric\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"blunt the draft without holding sweat\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}]}"
+}

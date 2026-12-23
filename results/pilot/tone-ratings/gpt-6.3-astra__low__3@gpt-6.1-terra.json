@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3395,
+  "output_tokens": 555,
+  "reasoning_tokens": 71,
+  "cost_usd": 0.00617,
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "prompt_sha": "c1b1dcd2e27ad4af",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin jacket that cuts the wind without adding much warmth of its own.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Reflective details don\u2019t replace a light or the care you take checking for turning traffic before you step off the curb.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On a cool evening after work, you can feel quite comfortable running in a shirt until you turn a corner.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Try jogging a few steps with it there to see how much it bounces or pulls at your waistband.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell may shed a little drizzle, but it won\u2019t keep you dry in steady rain.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A shell you carried for most of the run can feel particularly welcome on that walk.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"If you clip a light to your waistband, make sure the jacket won\u2019t cover it.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A shell you carried for most of the run can feel particularly welcome on that walk.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A shell you carried for most of the run can feel particularly welcome on that walk.\"}]}"
+}

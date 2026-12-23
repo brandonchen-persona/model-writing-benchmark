@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4765,
+  "output_tokens": 1842,
+  "reasoning_tokens": 1143,
+  "cost_usd": 0.001398,
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "prompt_sha": "615f3db8f46a4e59",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Compared with an insulated layer, it adds little warmth by itself.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Over several days, it earns its carried weight only in windy moving hours, not while it stays in the pack.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Put it on before you get chilled, then vent early if you start to overheat.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you seldom stop for long in wind, a hooded insulation piece may serve you better.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"In rain, the windshell belongs under the rain jacket only if the combination does not trap sweat.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It keeps a damp shirt from feeling cold when your pace creates airflow.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"The question is whether that small margin appears often enough on your route to justify another garment.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

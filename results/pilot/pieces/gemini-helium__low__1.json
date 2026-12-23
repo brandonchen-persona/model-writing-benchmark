@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 231,
+  "output_tokens": 2125,
+  "reasoning_tokens": 1936,
+  "cost_usd": 0.016284,
+  "finish_reason": "stop",
+  "seconds": 12.4,
+  "prompt_sha": "16a076f273a54383",
+  "writer": "gemini-helium",
+  "writer_level": "low",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You step out after work feeling heroic, only to immediately freeze while waiting for a stubborn crosswalk signal. Five minutes later you are boiling, yet stripping off your heavy hoodie feels like a mistake. This is where a featherweight windshell jacket saves the day by blocking that sneaky evening breeze without trapping your sanity.\n\nIt cuts the chill during those awkward red-light pauses and breathes decently while you dodge impatient delivery bikes. Remember that this magical tissue paper is not a raincoat, so a sudden downpour will quickly humble you. It also lacks heavy insulation, meaning you will still shiver if you treat it like a winter parka in January.\n\nPick one with reflective details so distracted commuters spot you during our dark, midwinter loops. If the forecast looks calm and balmy, leave it at home instead of awkwardly knotting it around your waist. When you do wear it, simply unzip halfway on long climbs and zip back up at the lights."
+}

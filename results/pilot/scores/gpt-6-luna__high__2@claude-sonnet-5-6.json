@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3873,
+  "output_tokens": 1349,
+  "reasoning_tokens": 626,
+  "cost_usd": 0.021236,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "68e2eaa61a636eb7",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"worn over a running top rather than insulation\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose by forecast and route exposure, then check whether the hood and hem stay put while moving.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"a windy corner can still leave a cooling runner exposed\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"For a long route with exposed sections, carry it compressed in a waist belt or small running vest.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Its purpose is to reduce wind exposure while letting enough heat and moisture escape during steady movement.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}]}"
+}

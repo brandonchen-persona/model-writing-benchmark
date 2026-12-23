@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3063,
+  "output_tokens": 1297,
+  "reasoning_tokens": 840,
+  "cost_usd": 0.000955,
+  "finish_reason": "stop",
+  "seconds": 6.0,
+  "prompt_sha": "bf2b302bffb839f5",
+  "piece": "qwen3p8-2p4t-a95b__medium__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Zip it before the first red light, unzip after the second, and keep moving like you planned.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"But it is not a raincoat, not insulation, and not a substitute for visible kit after dark.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You leave work already late, then the breeze turns a easy jog into a squinty, sniffly negotiation.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"If the forecast is uncertain, stash it in your pocket, and if it is mild and clear, leave it at home.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It cuts chill from wind without cooking you under layers of trapped steam.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Most pack down smaller than a banana and make less noise than a bag of crisp packets.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell is the tiny jacket for those stop-and-go blocks, not for expedition weather.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3393,
+  "output_tokens": 994,
+  "reasoning_tokens": 509,
+  "cost_usd": 0.000836,
+  "finish_reason": "stop",
+  "seconds": 10.2,
+  "prompt_sha": "24ae573f3611d173",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"\u201cA windshell earns its place on cool nights when the breeze is the main thing you feel.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cBeing visible does not make a crossing safe, so wait for the signal and assume a driver may not have seen you.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cOnce warm, the simplest option is to tie the sleeves around your waist, which keeps the jacket out of the way until you need it again.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cIf it feels clammy within the first mile, the night was probably too warm for it, and next time you can leave it at home.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cWater-repellent finishes also wear off with washing, so a shell that was fine last winter may now let water in sooner.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cOpen the front at the first sign of dampness, and zip it again at the lights, where the chill returns.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cEvening runs on city streets ask for something different from runs in a park.\u201d\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

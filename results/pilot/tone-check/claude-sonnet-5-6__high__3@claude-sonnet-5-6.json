@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 5079,
+  "output_tokens": 1280,
+  "reasoning_tokens": 597,
+  "cost_usd": 0.022958,
+  "finish_reason": "stop",
+  "seconds": 10.4,
+  "prompt_sha": "35e1fd7975325815",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"That saves stripping off in the wind, and you can walk on in the shell once the puffy is packed.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"I would carry one where cool mornings, long ridges or persistent dry wind could keep it on for hours each day. I would leave it behind for hot, sheltered trails\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Your rain jacket and puffy earn their weight even if they only matter during the worst hour of the trip.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A windshell mostly buys comfort, so judge it by the hours you expect to wear it.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Its water-repellent finish may shrug off light drizzle for a while, but steady rain soaks through.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A hood and full zip add range, while leaving off the hood or using a half zip saves weight. Slightly heavier cloth usually lasts longer\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell sits in that gap\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

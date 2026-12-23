@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2083,
+  "output_tokens": 411,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.008276,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "87f5e87b007a3d0a",
+  "piece": "gemini-4-argon__medium__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"you are still sweating in your rain shell or freezing in your base layer\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A two-ounce windshell bridges that frustrating gap\"; \"it will fail miserably in a sustained downpour\"; \"Leave it at home for humid summer green-tunnel hikes, but definitely pack it for exposed alpine trips\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"humid summer green-tunnel hikes\"; \"stuff it into your hipbelt pocket when the sun hits\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it at home for humid summer green-tunnel hikes, but definitely pack it for exposed alpine trips where those sixty grams earn their keep.\"},\n    {\"id\": \"C6\", \"score\": 2, \"quote\": \"breathing infinitely better than any waterproof membrane on the market\"; \"Expect it to wet out in five minutes of real rain\"; \"look for a CFM rating around thirty-five\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"keeping chilly ridgeline gusts off your torso without trapping a liter of your own sweat\"; \"blocks the wind while breathing infinitely better than any waterproof membrane on the market\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"human sous-vide pouch\"; \"handles brisk mornings and breezy passes like a champ\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

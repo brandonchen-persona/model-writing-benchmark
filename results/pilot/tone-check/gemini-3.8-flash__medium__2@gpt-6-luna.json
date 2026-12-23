@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2586,
+  "output_tokens": 1071,
+  "reasoning_tokens": 558,
+  "cost_usd": 0.000794,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "02f5488e77807c35",
+  "piece": "gemini-3.8-flash__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"It cannot keep out steady rain, and continuous precipitation will soak through the weave within a short time.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it across shoulder seasons or barren alpine plateaus where wind represents the primary threat to your warmth.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"When selecting a windshell, look for air permeability measured near thirty to forty cubic feet per minute.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Put the jacket on early, before the chill reaches your chest, and adjust the front zipper to vent excess heat.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"A windshell weighs only two or three ounces\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It cannot keep out steady rain, and continuous precipitation will soak through the weave within a short time. ... You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"},{\"id\":\"C8\",\"score\":2,\"quote\":\"A windshell weighs only two or three ounces and fits directly between these two failures.\"}],\"tone\":{\"name\":\"none\",\"score\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"A windshell weighs only two or three ounces and fits directly between these two failures.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The tightly woven nylon blocks enough moving air to stop convective heat loss while still letting internal vapor escape.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

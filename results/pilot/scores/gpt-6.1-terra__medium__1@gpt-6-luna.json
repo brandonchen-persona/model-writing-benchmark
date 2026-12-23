@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2035,
+  "output_tokens": 519,
+  "reasoning_tokens": 225,
+  "cost_usd": 0.000463,
+  "finish_reason": "stop",
+  "seconds": 4.0,
+  "prompt_sha": "6061a86c0bdf2ff6",
+  "piece": "gpt-6.1-terra__medium__1",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"It\u2019s a lightweight layer for runs where wind, rather than sustained rain, is the main nuisance.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Carry it for exposed routes or changeable conditions; leave it home on a sheltered, warm, settled day and save those sacred grams.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Pull it on before you get chilled, unzip on climbs, and pack it away when the wind drops.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Its tightly woven fabric cuts wind while usually breathing better than a waterproof membrane\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose a comfortable fit over your running layers, with a hood and pockets if you\u2019ll actually use them.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

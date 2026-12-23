@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2664,
+  "output_tokens": 467,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.004999,
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "prompt_sha": "fd0dd24d0546db8e",
+  "piece": "claude-opus-5-6__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Put it on before you step out of the trees, and change to the rain jacket before the fabric is soaked.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell belongs in this gap, as a thin layer of woven nylon or polyester\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Begin with air permeability, often listed in CFM, because it governs how the jacket feels on a hard climb.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave the jacket at home when the route stays in sheltered forest on warm nights, or when your rain shell breathes well enough to walk in.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"The DWR finish sheds mist and a brief shower\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"A tighter fabric with a low number suits bitter ridges and slow walking, while a looser one suits steep effort and heavy sweating.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"keep it in a hip belt or outer pocket, since a layer buried under your tent tends to stay there while you grow cold.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The DWR finish sheds mist and a brief shower\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

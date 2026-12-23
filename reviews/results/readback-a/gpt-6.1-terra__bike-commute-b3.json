@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 336,
+  "output_tokens": 214,
+  "reasoning_tokens": 33,
+  "cost_usd": 0.001406,
+  "finish_reason": "stop",
+  "seconds": 4.3,
+  "prompt_sha": "e5e1d7e0b12c9c81",
+  "text": "{\"reader\":\"Staff reading the office intranet, including first-time bike commuters and people hoping to ride through winter.\",\"must\":[\"Explain a simple way to choose layers with a windshell as seasons change.\",\"Explain when to start slightly cool and when to dress warmly from the start.\",\"Cover managing sweat and arriving at work comfortable.\",\"Explain when a windshell alone is not enough, such as in steady rain or deep cold.\",\"Address visibility and explain that reflective details help but do not replace lights.\",\"Suit readers who own no cycling clothing.\",\"Be accurate, clear on first reading, worthwhile, concise, and tailored to the readers.\",\"Use words, examples, assumed knowledge, and a natural tone suited to the readers.\"],\"avoid\":[\"Naming brands.\",\"False, invented, or overstated claims.\",\"Padding.\",\"Writing that feels formulaic or assumes cycling knowledge or clothing readers may not have.\"]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3381,
+  "output_tokens": 549,
+  "reasoning_tokens": 118,
+  "cost_usd": 0.006126,
+  "finish_reason": "stop",
+  "seconds": 9.0,
+  "prompt_sha": "aa6334f6ca2666a6",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Once warm, the simplest option is to tie the sleeves around your waist\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"it will not keep you dry in steady rain\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"The harder test comes at traffic lights\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Bright color and reflective trim both help drivers see you on a dark street\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Between those, judge by feel, since the shell is for the range between chilly and comfortable\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Evening runs on city streets ask for something different from runs in a park.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"sweat cools fast once you stop generating heat\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Evening runs on city streets ask for something different from runs in a park.\"}]}"
+}

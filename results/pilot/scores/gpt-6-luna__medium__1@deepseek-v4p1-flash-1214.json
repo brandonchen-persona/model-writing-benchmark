@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2089,
+  "output_tokens": 3301,
+  "reasoning_tokens": 2988,
+  "cost_usd": 0.002294,
+  "finish_reason": "stop",
+  "seconds": 14.5,
+  "prompt_sha": "fd7207232525cd84",
+  "piece": "gpt-6-luna__medium__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin, usually uninsulated jacket worn over layers, blocking wind without the bulk of a winter coat.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose a fit that works over your riding layers, allows movement, and has reflective details for dim rides. It packs small enough for a bag or desk drawer; leave a spare at work if forecasts enjoy plot twists.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Choose a fit that works over your riding layers, allows movement, and has reflective details for dim rides.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Put it on before you chill, unzip or remove it as effort rises, and let the showers handle the occasional layering defeat.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"most windshells are neither reliably waterproof nor warm enough alone for deep cold.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on before you chill, unzip or remove it as effort rises, and let the showers handle the occasional layering defeat.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"forecasts enjoy plot twists\"}],\"tone\":{\"name\":\"funny\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

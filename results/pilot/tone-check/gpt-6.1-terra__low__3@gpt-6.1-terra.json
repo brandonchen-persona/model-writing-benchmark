@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3492,
+  "output_tokens": 724,
+  "reasoning_tokens": 224,
+  "cost_usd": 0.007112,
+  "finish_reason": "stop",
+  "seconds": 80.2,
+  "prompt_sha": "30dbbd1eeb4ff6db",
+  "piece": "gpt-6.1-terra__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"For a short, gentle ride, you may not generate much heat before you arrive, so dress comfortably from the start.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Reflective details help you be seen when light reaches them, particularly after dark. They do not replace front and rear bike lights\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You can wear one over ordinary clothes, and you do not need a cycling kit to begin commuting.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Before buying anything, try a short ride in ordinary clothes and note where you felt too hot or cold.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell alone is not reliable protection in steady rain, even if its fabric sheds a brief shower.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The new racks and showers give you somewhere to leave the bike and a chance to freshen up before work.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Check that you can reach forward to the handlebars without the back riding up or the shoulders pulling tight.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":true,\"quote\":\"The new racks and showers give you somewhere to leave the bike and a chance to freshen up before work.\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"The new racks and showers give you somewhere to leave the bike and a chance to freshen up before work.\"}]}"
+}

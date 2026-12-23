@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2633,
+  "output_tokens": 1014,
+  "reasoning_tokens": 489,
+  "cost_usd": 0.00077,
+  "finish_reason": "stop",
+  "seconds": 9.1,
+  "prompt_sha": "5a59ba29e421e703",
+  "piece": "claude-sonnet-5-6__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cPut it on just before you reach the exposed ground, while warmth remains.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell is a thin, uninsulated layer of tightly woven nylon or polyester, made for this narrower trouble.\u201d\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"\u201cTry it over your running pack if you hope to pull it on without stopping to unpack.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cLeave it at home on warm, sheltered routes, but carry it when the trail climbs high or the day may end later than planned.\u201d\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"\u201cThe cold on a trail run often arrives after the climb, when your shirt is wet and the ridge offers no shelter.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cBreathability varies widely, and the fabrics that resist wind most firmly tend to hold more heat and moisture on a steep climb.\u201d\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"\u201cOpen the zip when the climb begins again, and remove the jacket before your shirt grows heavy with sweat.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cPut it on just before you reach the exposed ground, while warmth remains.\u201d\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cIts place is between a bare shirt and a true waterproof shell, on days that are cold or exposed but mostly dry.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

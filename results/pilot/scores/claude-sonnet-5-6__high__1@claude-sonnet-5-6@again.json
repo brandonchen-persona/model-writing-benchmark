@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3092,
+  "output_tokens": 615,
+  "reasoning_tokens": 220,
+  "cost_usd": 0.012334,
+  "finish_reason": "stop",
+  "seconds": 3.9,
+  "prompt_sha": "dc51aabdc801b578",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "again",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"wearing it uphill is like slow-cooking in a freezer bag\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"however passionately you explain grams to the marshal\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts, alongside your waterproof when conditions demand.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"It will not keep you dry in proper rain or add much warmth when you stop.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Favour breathability if you run hard, check it fits over your vest, and debate the hood among yourselves.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell fills that gap\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

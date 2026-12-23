@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "medium",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 336,
+  "output_tokens": 885,
+  "reasoning_tokens": 807,
+  "cost_usd": 0.014283,
+  "finish_reason": "stop",
+  "seconds": 10.7,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\": \"B\", \"reason\": \"Version B gives clearer scoring guidance by telling judges to weigh overall reader effect rather than mechanically counting patterns, explicitly excusing familiar phrases that do useful work. It also avoids overlapping with audience fit (C3) by focusing on 'subject and point' instead of 'reader,' and its level-3 anchor aligns better with level 5.\"}"
+}

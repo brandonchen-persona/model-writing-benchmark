@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2657,
+  "output_tokens": 536,
+  "reasoning_tokens": 72,
+  "cost_usd": 0.005337,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "ba3f3e4a1863b2b8",
+  "piece": "claude-sonnet-5-6__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Start with it zipped, then open it before a climb, while your skin is still dry.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A thin windshell belongs in that uneasy space, worn over a jersey, a T-shirt or a light wool base layer.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You dress for the chill at the door, and ten minutes later your back is damp beneath a heavy coat.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"On colder mornings, a thin fleece beneath the shell can hold more of the heat your body works to make.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"In steady rain the cloth will soak or leak, and you will need a true rain jacket.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Carry it when morning and evening differ sharply, and leave it behind when the day is warm and still.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Reach forward as if for the handlebars when you try it on, and check that it still covers your wrists and lower back.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

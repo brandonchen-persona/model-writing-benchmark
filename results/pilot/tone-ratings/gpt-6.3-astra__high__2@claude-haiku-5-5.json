@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3938,
+  "output_tokens": 1795,
+  "reasoning_tokens": 1040,
+  "cost_usd": 0.001291,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "7252d4f00e70c581",
+  "piece": "gpt-6.3-astra__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Choose a shell that fits over your usual running layers without flapping hard in the wind.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell is a thin, tightly woven jacket that cuts the wind reaching your damp shirt. It suits trail runs in cool, mostly dry weather\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"On a long climb through sheltered woods, you can soak your shirt with sweat before you feel a breath of wind.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"For a long crossing above the trees, keep it in a pocket you can reach without taking off your pack.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish can shed brief drizzle, but sustained rain will usually soak through.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The thin fabric provides little insulation of its own, a serious limitation if you have to wait for help.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Open the zip as you start the next climb, before sweat begins to collect inside.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

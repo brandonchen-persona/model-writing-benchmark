@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3307,
+  "output_tokens": 1036,
+  "reasoning_tokens": 520,
+  "cost_usd": 0.000849,
+  "finish_reason": "stop",
+  "seconds": 10.2,
+  "prompt_sha": "646fcc050e4e2c3e",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell earns its place on cool nights when the breeze is the main thing you feel.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Once warm, the simplest option is to tie the sleeves around your waist, which keeps the jacket out of the way until you need it again.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"A sheltered stretch can feel mild, and the next open junction can feel as if someone has switched on a fan.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Tie it loosely at one side so the jacket swings less against your legs.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Water-repellent finishes also wear off with washing, so a shell that was fine last winter may now let water in sooner.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"If it feels clammy within the first mile, the night was probably too warm for it, and next time you can leave it at home.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A sheltered stretch can feel mild, and the next open junction can feel as if someone has switched on a fan.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A wrong guess is easy to put right, so judge the air honestly before you head out.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A windshell blocks that moving air from your chest and back\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A wrong guess is easy to put right, so judge the air honestly before you head out.\"}]}"
+}

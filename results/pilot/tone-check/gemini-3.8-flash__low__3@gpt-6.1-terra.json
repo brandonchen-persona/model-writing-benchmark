@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3471,
+  "output_tokens": 651,
+  "reasoning_tokens": 138,
+  "cost_usd": 0.006726,
+  "finish_reason": "stop",
+  "seconds": 8.7,
+  "prompt_sha": "4e8aa74a88848e1e",
+  "piece": "gemini-3.8-flash__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"You pull on the rain shell, start walking uphill, and find yourself damp with sweat within twenty minutes.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A wooded valley route with modest elevation change rarely justifies bringing an extra layer alongside your rain shell.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If your rain jacket features pit zips and a supple fabric, you can sometimes vent well enough to manage without it.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Look for a balance between air permeability and wind resistance, aiming for fabric that lets a little breath pass when pressed to your lips.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"You gain the thermal efficiency of a light fleece without the bulk\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell enters the pack as an answer to that specific gap between your base top and foul-weather gear.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Because it lacks a waterproof coating, it breathes at rates an ordinary hard shell cannot match\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}]}"
+}

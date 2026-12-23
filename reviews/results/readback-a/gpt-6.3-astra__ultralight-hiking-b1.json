@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 98,
+  "output_tokens": 27,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.001864,
+  "finish_reason": "stop",
+  "seconds": 1.4,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"Write about windshell jackets for ultralight hiking.\"],\"avoid\":[]}"
+}

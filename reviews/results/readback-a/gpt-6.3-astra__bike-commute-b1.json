@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 99,
+  "output_tokens": 29,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.001952,
+  "finish_reason": "stop",
+  "seconds": 1.6,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\"reader\":\"Bike commuters\",\"must\":[\"Explain how to layer with a windshell jacket for bike commuting.\"],\"avoid\":[]}"
+}

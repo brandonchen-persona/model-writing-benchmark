@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2530,
+  "output_tokens": 867,
+  "reasoning_tokens": 355,
+  "cost_usd": 0.000687,
+  "finish_reason": "stop",
+  "seconds": 6.7,
+  "prompt_sha": "e0ad5269eca0e337",
+  "piece": "gemini-4-argon__high__2",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell occupies the narrow space between overheating in a rain jacket and shivering in a shirt.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Carry it in your vest on dry days with cold gusts, since it packs down to the size of a clenched fist.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Put the layer on before you leave the shelter of the valley, while your body still holds enough warmth to trap.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it in your vest on dry days with cold gusts, since it packs down to the size of a clenched fist.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"Its DWR finish will shed light mist or dry snow for ten to fifteen minutes before failing.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Once saturated, the thin material clings to your arms and loses its ability to keep you warm.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell occupies the narrow space between overheating in a rain jacket and shivering in a shirt.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":true,\"quote\":\"Its DWR finish will shed light mist or dry snow for ten to fifteen minutes before failing.\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A slight draft still passes through the weave, which prevents you from overheating on the next incline.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"That sudden chill drains your body heat and stiffens your muscles before the descent even begins.\"}]}"
+}

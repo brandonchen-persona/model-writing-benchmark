@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 778,
+  "output_tokens": 2623,
+  "reasoning_tokens": 2277,
+  "cost_usd": 0.041679,
+  "finish_reason": "stop",
+  "seconds": 27.1,
+  "prompt_sha": "7eedbb302b5cd190",
+  "writer": "gemini-4-neon",
+  "writer_level": "low",
+  "reader": "urban-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Running through a city in the colder months exposes you to sudden, unforgiving shifts in the air. Tall glass buildings funnel harsh gusts down narrow streets, and long red lights force you to stand still in damp clothes. A heavy winter jacket traps too much sweat during steady miles along the pavement. A single thermal shirt lets the wind cut straight through to your skin at every exposed intersection. A windshell occupies the narrow, quiet space between those two failures. This thin nylon layer blocks most of the cold air while allowing your excess body heat to escape.\n\nTightly woven fabric slows the wind enough to keep your core temperature steady on open bridges. Because the material lacks a waterproof membrane, vapor moves through the weave much faster than it does in a rain jacket. A factory DWR coating sheds light mist and passing splashes from wet asphalt for a short time. The fabric will still soak through quickly in steady rain, leaving you heavy and cold blocks from home. The shell also holds no real insulation of its own, so it relies entirely on the base layer underneath. In freezing temperatures, it slows the chill rather than stopping it completely.\n\nChoose a cut that fits over a midweight fleece without flapping loudly in a crosswind. Reflective trim on the cuffs and back matters on dark city streets where drivers rarely look for runners. If the forecast threatens rain, leave the windshell on its hook and accept the weight of a true rain jacket. On dry, uncertain mornings, you can fold the shell into its own chest pocket and carry it in your hand. Pull the zipper down before a long climb to vent heat before sweat begins to pool on your chest. Close the collar again before turning into a headwind or stopping at a crosswalk."
+}

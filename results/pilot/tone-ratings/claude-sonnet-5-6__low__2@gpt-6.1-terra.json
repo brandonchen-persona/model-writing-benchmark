@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2642,
+  "output_tokens": 538,
+  "reasoning_tokens": 97,
+  "cost_usd": 0.005332,
+  "finish_reason": "stop",
+  "seconds": 84.0,
+  "prompt_sha": "f95c5550ce23122c",
+  "piece": "claude-sonnet-5-6__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"It sits over a running top and slows the moving air before it can strip away the warmth you have made.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin woven layer made for this narrow trouble.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"At the long red light, you stand with sweat cooling on your back\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it when the route ends somewhere exposed or the evening is turning colder, folded into its pocket or tied at your waist.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Loose fabric will snap and rustle in every gust\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on before the open stretch, while you still have your warmth, and open the zip when the streets close around you again.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"the corner where the buildings stop sheltering you\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Loose fabric will snap and rustle in every gust\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2625,
+  "output_tokens": 785,
+  "reasoning_tokens": 282,
+  "cost_usd": 0.000655,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "3fe875afaa66aa60",
+  "piece": "gpt-6.1-terra__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Put it on before a windy descent, then open or remove it as exertion rises to limit sweat buildup.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Carry the shell where you can reach it without emptying your pack, such as in an outer pocket.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"Compare packed size and breathability, using measurements or trusted reviews where available, since fabrics that look alike can perform differently.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"They do not provide reliable protection in sustained rain, and their thin material supplies little insulation when you stop.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"During a steep climb, sweat can still collect inside, especially beneath a pack or when the jacket is zipped shut.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

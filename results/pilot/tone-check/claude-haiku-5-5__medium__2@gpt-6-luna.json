@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2615,
+  "output_tokens": 494,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000508,
+  "finish_reason": "stop",
+  "seconds": 3.1,
+  "prompt_sha": "ba7cec0633d69263",
+  "piece": "claude-haiku-5-5__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin outer layer that stops wind with little warmth of its own.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"It sits over a base layer and a light midlayer, so warmth can be adjusted by adding or removing one piece.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"A heavy insulated jacket fixes the first problem and creates the second.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Open the front on climbs before sweat builds beneath it, and zip it again on the descent.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Breathability is limited, so on a steep climb the shell can trap moisture against the base layer.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Check the forecast for the ride home as well, since evening air often drops fast.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"A heavy insulated jacket fixes the first problem and creates the second.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}]}"
+}

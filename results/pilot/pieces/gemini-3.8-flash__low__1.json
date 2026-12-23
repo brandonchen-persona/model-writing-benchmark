@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 186,
+  "output_tokens": 250,
+  "reasoning_tokens": null,
+  "cost_usd": 0.001077,
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "prompt_sha": "8bd470ea7c4fbbbb",
+  "writer": "gemini-3.8-flash",
+  "writer_level": "low",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "We all love our bombproof waterproofs, right up until mile four when we basically boil alive inside them. That expensive membrane keeps the biblical deluge out, but it also traps your dignity and sweat until you smell like a swamp creature. Enter the ultralight windshell, the gossamer peace offering that bridges the vast, sweaty chasm between your base layer and full-blown storm armor.\n\nTipping the scales at a saintly sixty grams, it cuts freezing ridge winds without turning your torso into a slow-cooker sous-vide experiment. It breathes brilliantly on punishing climbs, shakes off light summit mist, and will instantly sacrifice itself if the sky opens up with actual torrential rain. You will get wet eventually in a true downpour, but you will suffer in breezy comfort rather than stewing in your own humid juices.\n\nBuy a trim-fitting one that crumbles into a fist-sized ball, because excess flapping fabric is just aerodynamic treason. Shove it into your waistband pocket for blustery mornings, leaving the heavy three-layer hardshell safely home whenever the radar looks reasonably benign. Deploy it the second you hit exposed ridges, and quietly smirk while everyone else fusses with stiff, crinkly zips."
+}

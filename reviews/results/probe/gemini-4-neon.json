@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "medium",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 41,
+  "output_tokens": 66,
+  "reasoning_tokens": 64,
+  "cost_usd": 0.001113,
+  "finish_reason": "stop",
+  "seconds": 2.3,
+  "prompt_sha": "6755d02f03915d6d",
+  "text": "ready"
+}

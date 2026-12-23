@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2074,
+  "output_tokens": 2734,
+  "reasoning_tokens": 2337,
+  "cost_usd": 0.001951,
+  "finish_reason": "stop",
+  "seconds": 11.7,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"But it is not rain armor: sustained rain will soak through, and wind-blocking fabrics still trap some heat.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

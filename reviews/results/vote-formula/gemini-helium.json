@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "medium",
+  "answered_as": "gemini-helium",
+  "input_tokens": 1142,
+  "output_tokens": 1968,
+  "reasoning_tokens": 1787,
+  "cost_usd": 0.016473,
+  "finish_reason": "stop",
+  "seconds": 11.8,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\": \"yes\", \"reason\": \"Formulaic prose is a core quality flaw that goes unpenalized whenever there is no style guide, and a holistic check captures templated writing beyond what rule-based checks catch.\", \"new_wording\": \"The piece reads as written for this subject and reader, not assembled from stock patterns such as generic openings, announcing what comes next, tidy closing lines, contrasts set up to be knocked down, or phrases that could describe any product. Do not count audience fit (C3), tone (C5) or padding (C7) again, and do not mark down solely because a specific style-guide rule was broken.\\n1: reads as formula throughout. 3: some stock patterns, mostly localized. 5: none that a reader would notice.\", \"weight\": 8, \"brief_line\": \"yes\"}"
+}

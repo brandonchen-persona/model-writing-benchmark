@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 188,
+  "output_tokens": 195,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.002326,
+  "finish_reason": "stop",
+  "seconds": 5.9,
+  "prompt_sha": "1e2b3aa863be7740",
+  "writer": "gpt-6.2-sol",
+  "writer_level": "low",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "On day three, a breezy ridge can leave you too cold in a shirt and too sweaty in a rain jacket. Your insulated layer is for camp, not for turning the next climb into a boil-in-bag dinner. A windshell fills that gap: just enough protection to keep moving without dressing for a stop.\n\nA good windshell cuts the breeze and usually vents better than a waterproof shell, though tightly woven models can still get clammy uphill. It adds little insulation of its own, but it helps preserve the warmth your moving body is already making. It may shrug off a brief sprinkle, but steady rain will remind you which jacket is actually waterproof.\n\nChoose one that fits over your hiking shirt and has a zipper you can work with cold fingers. Bring it for long exposed stretches; leave it home if your rain shell already handles the occasional windy pass comfortably. Keep it handy and zip up before the ridge, not while chasing it down the ridge."
+}

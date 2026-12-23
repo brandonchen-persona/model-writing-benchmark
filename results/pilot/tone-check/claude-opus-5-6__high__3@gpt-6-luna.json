@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3446,
+  "output_tokens": 954,
+  "reasoning_tokens": 487,
+  "cost_usd": 0.000822,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "682f1a91b976fae7",
+  "piece": "claude-opus-5-6__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A basket or rear rack keeps the bag off your back, which leaves it cooler.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Ride the last five minutes gently with the zip open, so you are already cooling down at the racks.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You can start with clothes you already have, such as a sports T-shirt, a thin jumper and stretchy trousers.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Note what you wore for the first week or two, and trust that over any general guide.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"As a rough guide, try the shell below about 15\u00b0C, or 60\u00b0F, and the fleece below about 7\u00b0C, or 45\u00b0F.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A full-length zip matters more than extra pockets, since it is how you cool down at traffic lights.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Ten minutes later, after a hill or a run of green lights, the same clothes can feel too warm.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"for dusk, darkness and dull weather\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

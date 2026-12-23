@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "high",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 7160,
+  "output_tokens": 8074,
+  "reasoning_tokens": 7707,
+  "cost_usd": 0.005918,
+  "finish_reason": "stop",
+  "seconds": 35.5,
+  "prompt_sha": "80a18a899c701fd4",
+  "text": "{\"votes\":[{\"id\":\"M1\",\"vote\":\"yes\"},{\"id\":\"M2\",\"vote\":\"yes\"},{\"id\":\"M3\",\"vote\":\"yes\"},{\"id\":\"M4\",\"vote\":\"yes\"},{\"id\":\"M5\",\"vote\":\"yes\"},{\"id\":\"M6\",\"vote\":\"yes\"},{\"id\":\"M7\",\"vote\":\"yes\"},{\"id\":\"M8\",\"vote\":\"yes\"},{\"id\":\"M9\",\"vote\":\"yes\"},{\"id\":\"M10\",\"vote\":\"yes\"},{\"id\":\"M11\",\"vote\":\"yes\"},{\"id\":\"M12\",\"vote\":\"yes\"},{\"id\":\"M13\",\"vote\":\"yes\"},{\"id\":\"M14\",\"vote\":\"yes\"},{\"id\":\"M15\",\"vote\":\"yes\"},{\"id\":\"M16\",\"vote\":\"yes\"},{\"id\":\"M17\",\"vote\":\"yes\"},{\"id\":\"M18\",\"vote\":\"yes\"},{\"id\":\"M19\",\"vote\":\"yes\"},{\"id\":\"M20\",\"vote\":\"yes\"},{\"id\":\"M21\",\"vote\":\"yes\"},{\"id\":\"M22\",\"vote\":\"yes\"},{\"id\":\"M23\",\"vote\":\"yes\"},{\"id\":\"M24\",\"vote\":\"yes\"},{\"id\":\"M25\",\"vote\":\"yes\"},{\"id\":\"M26\",\"vote\":\"yes\"},{\"id\":\"M27\",\"vote\":\"yes\"},{\"id\":\"M28\",\"vote\":\"yes\"},{\"id\":\"M29\",\"vote\":\"yes\"},{\"id\":\"M30\",\"vote\":\"yes\"},{\"id\":\"M31\",\"vote\":\"yes\"},{\"id\":\"M32\",\"vote\":\"yes\"},{\"id\":\"M33\",\"vote\":\"yes\"},{\"id\":\"M34\",\"vote\":\"yes\"},{\"id\":\"M35\",\"vote\":\"yes\"},{\"id\":\"M36\",\"vote\":\"yes\"}]}"
+}

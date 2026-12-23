@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 777,
+  "output_tokens": 381,
+  "reasoning_tokens": null,
+  "cost_usd": 0.010728,
+  "finish_reason": "stop",
+  "seconds": 11.5,
+  "prompt_sha": "2711b4b8dc5b3d88",
+  "writer": "gemini-4-argon",
+  "writer_level": "low",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge. You climb hard in the trees, soaked in your own sweat, and step out into a gray gale that chills your skin to the bone. Pulling on a waterproof hardshell traps that moisture inside, leaving you clammy and shivering once the trail levels out. Walking in only a base layer invites a deep chill that drains your strength over the miles. A windshell bridges this gap for the hiker counting every ounce. It weighs little more than a handful of dry leaves and occupies the space of a small apple in an outside pocket.\n\nThe tightly woven nylon blocks most of the wind while allowing your rising body heat and vapor to escape slowly through the fabric. You stay warm enough to keep moving along the crest without stewing in your own perspiration. A factory DWR coating sheds a passing mist or brief drizzle, though the thin material fails quickly in sustained rain. Cold water will press right through the shoulders after ten minutes of steady downpour, so your dedicated rain gear remains necessary. The fabric also provides zero insulation of its own when you stop to rest on a frozen stone. Sharp granite and dead branches will tear the gossamer threads if you brush too closely against the canyon wall.\n\nSelecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute. A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra. You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still. Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon. Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack. Pull it on the moment the trees thin out, before the wind steals the warmth you worked all morning to build."
+}

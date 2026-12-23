@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3958,
+  "output_tokens": 1449,
+  "reasoning_tokens": 620,
+  "cost_usd": 0.022406,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "6ea0b0040fe9717f",
+  "piece": "gemini-3.8-flash__low__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"It traps still air in the weave of your base layer while deflecting the relentless draft of your forward motion.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A thin windshell jacket sits between these two failures, acting as an outer barrier over light insulating clothes.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Pack it down into a jersey pocket or pannier corner when the afternoon brings higher temperatures.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"use the front zipper on flat stretches to vent heat before perspiration builds inside the sleeves\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"the light fabric saturates after ten minutes of steady downpour\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Bulky winter coats offer a false shelter because they trap moisture until you soak from within. A thin windshell jacket sits between these two failures\"}], \"tone\": {\"name\": \"somber\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"relying on tight nylon to keep dawn frost from penetrating to your skin\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"}]}"
+}

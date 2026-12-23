@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3970,
+  "output_tokens": 1997,
+  "reasoning_tokens": 1253,
+  "cost_usd": 0.001396,
+  "finish_reason": "stop",
+  "seconds": 8.5,
+  "prompt_sha": "8039a49f75b7e2b8",
+  "piece": "gemini-helium__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Your base layer holds damp sweat against your chest while moving air strips away what little warmth remains.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A thin windshell sits between those two bad options as the outer skin over your jersey or midlayer.\"}, {\"id\": \"C3\", \"score\": 2, \"quote\": \"A two-way front zipper lets you vent your chest during hard climbs without taking off your gloves.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave the shell at home on days with steady downpours or afternoon highs above 65 degrees.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Fine mist beads on the DWR finish for twenty minutes or so before dampness starts creeping through the shoulders.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Unzip it a few inches at the base of each climb before the sweat has a chance to pool.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A thin windshell sits between those two bad options as the outer skin over your jersey or midlayer.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 2189,
+  "output_tokens": 359,
+  "reasoning_tokens": null,
+  "cost_usd": 0.015936,
+  "finish_reason": "stop",
+  "seconds": 6.8,
+  "prompt_sha": "60e57b85f08101fa",
+  "piece": "claude-sonnet-5-6__low__1",
+  "judge": "gemini-4-argon",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Your puffy would turn you into a dumpling within ten minutes, while your rain jacket would gently steam you like one.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell fills that gap, often for 50 to 120 grams\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Stash it in a hip-belt pocket and put it on *before* you're shivering, because a windshell buried beneath five days of food is just a rumor.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it for breezy, cool, mostly dry routes, but leave it home if your rain jacket breathes well enough or the forecast is warm and still.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"It is not waterproof, however, and its water-repellent finish will surrender to steady rain with very little negotiation.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose by air permeability as well as weight, since the lightest model may feel like wearing a very fashionable sandwich bag\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"a windshell buried beneath five days of food is just a rumor.\"}], \"tone\": {\"name\": \"funny\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

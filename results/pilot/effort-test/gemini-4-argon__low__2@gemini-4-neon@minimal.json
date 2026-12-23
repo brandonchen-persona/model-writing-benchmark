@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "minimal",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2648,
+  "output_tokens": 3083,
+  "reasoning_tokens": 2541,
+  "cost_usd": 0.054189,
+  "finish_reason": "stop",
+  "seconds": 20.6,
+  "prompt_sha": "d256c8d288e361ff",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gemini-4-neon",
+  "setting": "minimal",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Pulling on a waterproof hardshell traps that moisture inside, leaving you clammy and shivering once the trail levels out.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell bridges this gap for the hiker counting every ounce.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Selecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A factory DWR coating sheds a passing mist or brief drizzle, though the thin material fails quickly in sustained rain.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"It weighs little more than a handful of dry leaves and occupies the space of a small apple in an outside pocket.\"}], \"tone\": {\"name\": \"somber\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2035,
+  "output_tokens": 387,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00794,
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "again",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs. Start zipped, then vent early\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"It blocks much of the wind and sheds a brief sprinkle, while letting more heat and moisture escape than most waterproof shells. That can mean less flapping\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"mid-run jacket negotiations with your own sleeves\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

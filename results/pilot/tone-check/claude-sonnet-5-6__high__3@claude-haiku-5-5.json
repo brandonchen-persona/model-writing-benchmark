@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5079,
+  "output_tokens": 2162,
+  "reasoning_tokens": 1296,
+  "cost_usd": 0.001589,
+  "finish_reason": "stop",
+  "seconds": 9.1,
+  "prompt_sha": "35e1fd7975325815",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Blowing through the fabric gives a rough comparison, since easier airflow means less trapped sweat but also less wind protection.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell sits in that gap, cutting most of the wind while usually letting far more air and vapor through than your rain jacket.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Over a puffy it adds less, since the puffy's face fabric already resists some wind. Keep it clear of stove flames and sparks, because thin synthetic cloth melts easily.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"I would carry one where cool mornings, long ridges or persistent dry wind could keep it on for hours each day. I would leave it behind for hot, sheltered trails\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"A windshell mostly buys comfort, so judge it by the hours you expect to wear it.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Many windshells weigh somewhere around 50 to 150 grams, a modest but real addition\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Many of us just put up with it until fatigue makes the chill harder to shrug off.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Its water-repellent finish may shrug off light drizzle for a while, but steady rain soaks through.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": true, \"quote\": \"body heat can often push a damp shirt toward dry underneath it.\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

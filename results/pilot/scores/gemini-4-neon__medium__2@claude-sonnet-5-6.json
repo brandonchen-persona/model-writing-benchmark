@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3834,
+  "output_tokens": 1215,
+  "reasoning_tokens": 482,
+  "cost_usd": 0.019818,
+  "finish_reason": "stop",
+  "seconds": 7.7,
+  "prompt_sha": "02e59af200adc19b",
+  "piece": "gemini-4-neon__medium__2",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Because the shell relies on your own body heat, a twisted ankle or an unplanned stop can turn dangerous quickly.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Pack the jacket in your vest whenever the forecast calls for strong gusts or a sharp drop in temperature.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"check the air permeability rather than chasing the lowest possible weight on a scale\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it at home on calm, humid mornings under tree cover, where it will only take up space.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Most windshells shed light mist or brief snow flurries thanks to a DWR coating applied to the face fabric.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A windshell occupies the narrow margin between those two outcomes.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Sweat from the ascent turns against you the moment the trees thin out and the ridge opens.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 379,
+  "output_tokens": 4643,
+  "reasoning_tokens": 4383,
+  "cost_usd": 0.028616,
+  "finish_reason": "stop",
+  "seconds": 23.2,
+  "prompt_sha": "b00b0c8d69bb6df0",
+  "text": "{\n  \"reader\": \"Members of a trail running club reading the monthly newsletter, who run three or four times a week, already own a waterproof jacket, and care about every gram.\",\n  \"must\": [\n    \"Write about windshell jackets for trail running.\",\n    \"Explain what a windshell adds for someone who already has a waterproof jacket.\",\n    \"Cover heat and sweat on climbs, and chill on ridges and descents.\",\n    \"Give a practical way to decide when to wear it, when to stow it, and when to leave it at home.\",\n    \"Weigh weight and packed size honestly against what is gained.\",\n    \"Be understandable on the first reading.\",\n    \"Give these readers something worth their time.\",\n    \"Use words, examples, and assumed knowledge suited to these readers.\",\n    \"Read as written for these readers, not from a formula.\"\n  ],\n  \"avoid\": [\n    \"Explaining general running or layering basics.\",\n    \"Naming brands.\",\n    \"False, invented, or overstated claims.\",\n    \"Padding or parts that do not earn their place.\",\n    \"Sounding generic or formulaic.\"\n  ]\n}"
+}

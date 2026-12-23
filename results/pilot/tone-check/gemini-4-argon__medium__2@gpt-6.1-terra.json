@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2631,
+  "output_tokens": 519,
+  "reasoning_tokens": 97,
+  "cost_usd": 0.005226,
+  "finish_reason": "stop",
+  "seconds": 6.7,
+  "prompt_sha": "f2b8dac51b3baabd",
+  "piece": "gemini-4-argon__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A shell that packs into its own chest pocket can be carried in a cold hand or tucked into the back of your waistband.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A thin nylon windshell occupies the narrow space between a bare long-sleeve shirt and a true hardshell.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"turn onto a wide avenue where the wind comes straight off the river\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"tucked into the back of your waistband\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"sheds mist or twenty minutes of light drizzle\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Winter streets hold their own weather.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Your damp base layer goes cold against your ribs before you reach the next crosswalk.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"sheds mist or twenty minutes of light drizzle\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Winter streets hold their own weather.\"}]}"
+}

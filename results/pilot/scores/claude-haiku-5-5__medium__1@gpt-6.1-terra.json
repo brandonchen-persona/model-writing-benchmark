@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2042,
+  "output_tokens": 408,
+  "reasoning_tokens": 89,
+  "cost_usd": 0.004082,
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "prompt_sha": "55f30f62f8c8b5a8",
+  "piece": "claude-haiku-5-5__medium__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"Pack it unless the forecast is a bluff\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell fills the gap, blocking the gale\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Your waterproof is in the pack\"},\n    {\"id\": \"C4\", \"score\": 3, \"quote\": \"Unzip before you overheat, or it becomes a damp sock by the descent.\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"blocking the gale while breathing well enough that you won't summit looking like you swam up\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one with a hood that fits over a cap\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"or it becomes a damp sock by the descent\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": true, \"quote\": \"Pack it unless the forecast is a bluff, since at that weight it earns its space.\"}\n  ]\n}"
+}

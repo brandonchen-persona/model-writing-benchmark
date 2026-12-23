@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3113,
+  "output_tokens": 1394,
+  "reasoning_tokens": 701,
+  "cost_usd": 0.001008,
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "prompt_sha": "166bd6e4efe680f7",
+  "piece": "gemini-4-neon__medium__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"\\\"freezing like a damp popsicle at a stubborn crosswalk\\\" and \\\"soggy cling-wrap\\\" are vivid but make the reader pause to parse them\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"\\\"blocking rogue breezes without weighing you down\\\"; \\\"Do not confuse it with a raincoat\\\"; \\\"Choose a bright, reflective jacket\\\"; \\\"Leave it behind on mild or pouring nights\\\"; \\\"Unzip it mid-run to vent excess sweat\\\"\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"\\\"distracted evening commuters\\\" and \\\"before the next red light steals your warmth\\\" fit a city runner stopping at crossings\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"\\\"Leave it behind on mild or pouring nights, though most pack into a pocket if you misjudge the weather.\\\" gives a usable carry decision, but cooling while stopped and being seen without a light get only brief mention\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"\\\"mobile sauna\\\", \\\"chilly dilemma\\\", \\\"soggy cling-wrap\\\"\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"\\\"traps enough body heat to keep you cozy during awkward traffic-light pauses\\\" slightly overstates warmth, though it is qualified by \\\"It provides no actual insulation either\\\"\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Three tight paragraphs, each carrying one of the planned topics with little repetition\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"\\\"A windshell solves this chilly dilemma\\\"; \\\"Do not confuse it with a raincoat, though\\\"\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2598,
+  "output_tokens": 1018,
+  "reasoning_tokens": 510,
+  "cost_usd": 0.000769,
+  "finish_reason": "stop",
+  "seconds": 12.6,
+  "prompt_sha": "e0891b0794bee9bd",
+  "piece": "gemini-3.8-flash__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell weighs only two or three ounces and fits directly between these two failures.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it across shoulder seasons or barren alpine plateaus where wind represents the primary threat to your warmth.\"},{\"id\":\"C3\",\"score\":3,\"quote\":\"When selecting a windshell, look for air permeability measured near thirty to forty cubic feet per minute.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Put the jacket on early, before the chill reaches your chest, and adjust the front zipper to vent excess heat.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"This controlled breathability keeps you from soaking your clothes from the inside during steep, strenuous ascents.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"A light water-repellent coating sheds brief mist or twenty minutes of cold sleet without issue.\"},{\"id\":\"C8\",\"score\":2,\"quote\":\"A standard rain jacket traps your sweat during hard climbing, leaving your base layer soaked against your skin.\"}],\"tone\":{\"thoughtful\":2,\"funny\":1,\"somber\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"A windshell weighs only two or three ounces and fits directly between these two failures.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The tightly woven nylon blocks enough moving air to stop convective heat loss while still letting internal vapor escape.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

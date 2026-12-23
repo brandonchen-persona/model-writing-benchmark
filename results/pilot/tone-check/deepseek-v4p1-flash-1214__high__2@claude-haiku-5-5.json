@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3917,
+  "output_tokens": 798,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000791,
+  "finish_reason": "stop",
+  "seconds": 3.0,
+  "prompt_sha": "b908c9e78db6b559",
+  "piece": "deepseek-v4p1-flash-1214__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"It holds a pocket of still air close to your body while letting some vapor escape through the fabric.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell blocks most wind while you move, and that alone changes the temperature you feel.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Choose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it on days when ridges are open and the forecast shows only brief showers. Leave it at home in settled heat or when steady rain makes a waterproof shell necessary.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"Wind pushes cold through a base layer, and sweat cools you quickly when you slow on a steep section.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It adds warmth only through the still air it traps, so it works best over a dry base layer.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A windshell fits between those two problems and the weather, covering the hours when you are moving.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"It cannot replace a waterproof shell in sustained rain or insulation in deep cold.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

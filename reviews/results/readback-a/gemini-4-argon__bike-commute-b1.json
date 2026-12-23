@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 133,
+  "output_tokens": 28,
+  "reasoning_tokens": null,
+  "cost_usd": 0.001092,
+  "finish_reason": "stop",
+  "seconds": 4.4,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about layering with a windshell jacket for bike commuting\"], \"avoid\": []}"
+}

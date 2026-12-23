@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3963,
+  "output_tokens": 1995,
+  "reasoning_tokens": 1154,
+  "cost_usd": 0.001394,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "02f5488e77807c35",
+  "piece": "gemini-3.8-flash__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Put the jacket on early, before the chill reaches your chest, and adjust the front zipper to vent excess heat. Pair it over a thin fleece in freezing gusts to protect the fragile boundary of warmth your body creates.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell weighs only two or three ounces and fits directly between these two failures.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Carry it across shoulder seasons or barren alpine plateaus where wind represents the primary threat to your warmth.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave the garment behind on warm lowland routes where heavy rain gear handles the rare cold blow.\"}, {\"id\": \"C5\", \"score\": 2, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"The tightly woven nylon blocks enough moving air to stop convective heat loss while still letting internal vapor escape.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The delicate fabric also offers little defense against dense brush or sharp granite edges.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell weighs only two or three ounces and fits directly between these two failures. You will become soaked if the weather turns to downpours\"}], \"tone\": {\"name\": \"none\", \"score\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"A light water-repellent coating sheds brief mist or twenty minutes of cold sleet without issue.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2072,
+  "output_tokens": 2801,
+  "reasoning_tokens": 2510,
+  "cost_usd": 0.001991,
+  "finish_reason": "stop",
+  "seconds": 20.0,
+  "prompt_sha": "8414142b4d6322cf",
+  "piece": "gpt-6.3-astra__low__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"The coat that feels just right on the doorstep can turn into a sauna halfway up the first hill.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Try a lightweight windshell over a shirt that wicks sweat, adding a fleece underneath for winter rides.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Choose a windshell with a long back that keeps your waistband covered when you lean over the handlebars.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Tuck it in your bag for a chilly ride home, or leave it behind if the forecast looks warm and calm.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Some shells shrug off drizzle, but in steady rain you\u2019ll want a waterproof jacket\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Unzip it before the big climb and zip up again at the top.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"The coat that feels just right on the doorstep can turn into a sauna halfway up the first hill.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

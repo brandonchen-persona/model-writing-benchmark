@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2607,
+  "output_tokens": 776,
+  "reasoning_tokens": 323,
+  "cost_usd": 0.000649,
+  "finish_reason": "stop",
+  "seconds": 4.6,
+  "prompt_sha": "162275e2a9872fe6",
+  "piece": "gpt-6.2-sol__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell fits there, over the running shirt you would otherwise wear on a calmer day.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell fits there, over the running shirt you would otherwise wear on a calmer day.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If you stop at a crossing with sweat cooling on your back, closing it again can reduce the chill.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"If you plan to stow it midrun, check that it fits in your belt or vest without crowding out your phone.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Some shells shed a brief drizzle, but sustained rain can soak through the fabric or enter at the seams.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on before you reach the open bridge, while you still have shelter to work the zip.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The air can feel still outside your door, then press cold through your shirt as you turn onto an avenue.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 157,
+  "output_tokens": 314,
+  "reasoning_tokens": 249,
+  "cost_usd": 0.000212,
+  "finish_reason": "stop",
+  "seconds": 2.3,
+  "prompt_sha": "c66b3883d670f255",
+  "text": "{\"reader\": \"Monthly newsletter readers of a trail running club: members who run three or four times a week, already own a waterproof jacket, and like to argue about every gram\", \"must\": [\"Write about windshell jackets\", \"Fit the monthly newsletter of a trail running club\"], \"avoid\": []}"
+}

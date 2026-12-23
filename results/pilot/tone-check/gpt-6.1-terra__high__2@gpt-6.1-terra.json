@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2625,
+  "output_tokens": 462,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.004935,
+  "finish_reason": "stop",
+  "seconds": 6.0,
+  "prompt_sha": "3fe875afaa66aa60",
+  "piece": "gpt-6.1-terra__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"During a steep climb, sweat can still collect inside, especially beneath a pack or when the jacket is zipped shut.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Compare packed size and breathability, using measurements or trusted reviews where available\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"They do not provide reliable protection in sustained rain, and their thin material supplies little insulation when you stop.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Put it on before a windy descent, then open or remove it as exertion rises to limit sweat buildup.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

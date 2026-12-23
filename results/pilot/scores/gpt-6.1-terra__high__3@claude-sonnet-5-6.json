@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4876,
+  "output_tokens": 1115,
+  "reasoning_tokens": 439,
+  "cost_usd": 0.020902,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "be06a8b82ddd5cfb",
+  "piece": "gpt-6.1-terra__high__3",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"The fabric slows the wind, so moving air takes less warmth from the layers and skin underneath.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is not a raincoat, and it will not keep you dry in steady rain.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"After the run, put it back on if needed while you walk home or stand outside talking with the group.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If neither option works, keep it on with the zip open, provided you are not getting uncomfortably hot.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Some fabrics shed a brief shower, but water can soak through, and seams or openings can let it in.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Check its packed size before a run, since some jackets are much easier to stow than others.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"For a few miles after work, the decision depends on the conditions and how quickly you warm up.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"For a few miles after work, the decision depends on the conditions and how quickly you warm up.\"}]}"
+}

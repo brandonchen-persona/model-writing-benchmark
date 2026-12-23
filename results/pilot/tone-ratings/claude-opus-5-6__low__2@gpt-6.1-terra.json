@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2676,
+  "output_tokens": 635,
+  "reasoning_tokens": 129,
+  "cost_usd": 0.005851,
+  "finish_reason": "stop",
+  "seconds": 65.1,
+  "prompt_sha": "897a3736486aee20",
+  "piece": "claude-opus-5-6__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Put it on before you step out of the trees, and change to the rain jacket before the fabric is soaked.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell belongs in this gap, as a thin layer of woven nylon or polyester\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Leave the jacket at home when the route stays in sheltered forest on warm nights, or when your rain shell breathes well enough to walk in.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A tighter fabric with a low number suits bitter ridges and slow walking, while a looser one suits steep effort and heavy sweating.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"It has almost no insulation of its own, so it will not keep you warm for long once you stop and your body cools.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"If you carry it, keep it in a hip belt or outer pocket, since a layer buried under your tent tends to stay there while you grow cold.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"A fleece worn alone lets the moving air pass straight through to your skin.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"It has almost no insulation of its own, so it will not keep you warm for long once you stop and your body cools.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

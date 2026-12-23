@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5045,
+  "output_tokens": 2088,
+  "reasoning_tokens": 1175,
+  "cost_usd": 0.001548,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "5f616ffc890753c7",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "shuffled",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Unzipping halfway before a hill stops sweat from building up, which works better than cooling down afterward.\"}, {\"id\": \"C2\", \"score\": 3, \"quote\": \"Most windshells fold into a pocket or compress to apple size, so they fit easily in any commuter bag.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Ordinary tops paired with one thin outer shell handle these shifts well, so you do not need cycling clothing.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"A simple seasonal guide starts with a short-sleeved shirt under the shell on crisp spring or autumn mornings.\"}, {\"id\": \"C5\", \"score\": 2, \"quote\": \"Hang the jacket on a hook at work so trapped moisture dries out before your return trip.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"This modular habit matches your comfort to the forecast without requiring a separate jacket for each season.\"}], \"tone\": {\"name\": \"none\", \"score\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": true, \"quote\": \"Most windshells fold into a pocket or compress to apple size, so they fit easily in any commuter bag.\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Ordinary tops paired with one thin outer shell handle these shifts well, so you do not need cycling clothing.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

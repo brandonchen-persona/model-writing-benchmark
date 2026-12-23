@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "medium",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 800,
+  "output_tokens": 515,
+  "reasoning_tokens": null,
+  "cost_usd": 0.0135,
+  "finish_reason": "stop",
+  "seconds": 11.1,
+  "prompt_sha": "b95cf56d6cae2683",
+  "text": "{\"criteria\": [{\"id\": \"C1\", \"vote\": \"keep\", \"reason\": \"Clarity is fundamental to good writing and this definition captures both sentence-level comprehension and logical flow.\", \"new_wording\": \"\", \"weight\": 15}, {\"id\": \"C2\", \"vote\": \"keep\", \"reason\": \"Substance-level adherence to the prompt must be evaluated distinctly from mechanical rule-following.\", \"new_wording\": \"\", \"weight\": 20}, {\"id\": \"C3\", \"vote\": \"keep\", \"reason\": \"Tailoring technical depth and examples to the specific audience is critical when writing about specialized gear.\", \"new_wording\": \"\", \"weight\": 15}, {\"id\": \"C4\", \"vote\": \"keep\", \"reason\": \"Ensuring the piece provides genuine utility or insight separates truly helpful gear writing from generic filler.\", \"new_wording\": \"\", \"weight\": 15}, {\"id\": \"C5\", \"vote\": \"change\", \"reason\": \"The criterion should apply to any requested or appropriate tone rather than restricting it to three specific examples.\", \"new_wording\": \"**Tone.** The piece achieves the requested or appropriate tone, sustains it, and suits it to the subject and reader. No tone is inherently better than another.\\n1: absent or wrong. 3: present in places, or forced. 5: consistent and natural.\", \"weight\": 10}, {\"id\": \"C6\", \"vote\": \"keep\", \"reason\": \"Factual correctness without overstating capabilities (like confusing wind resistance with waterproofing) is vital for outdoor gear topics.\", \"new_wording\": \"\", \"weight\": 15}, {\"id\": \"C7\", \"vote\": \"keep\", \"reason\": \"Good pacing and the absence of fluff are essential for readable, engaging prose at any length.\", \"new_wording\": \"\", \"weight\": 10}], \"quality_share\": 70, \"share_reason\": \"Writing quality and substantive usefulness are the primary goals of the piece, while mechanical constraints should carry enough weight to enforce discipline without overshadowing the prose.\", \"quality_margin\": 0.2, \"rules_margin\": 3, \"margin_reason\": \"A 0.2 quality margin matches the minimum reliable detection threshold of the test, and a 3% rules margin allows for minor edge-case disputes in rule checking without excusing real negligence.\"}"
+}

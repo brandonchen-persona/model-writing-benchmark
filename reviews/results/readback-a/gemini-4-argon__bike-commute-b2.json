@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 175,
+  "output_tokens": 70,
+  "reasoning_tokens": null,
+  "cost_usd": 0.0021,
+  "finish_reason": "stop",
+  "seconds": 4.6,
+  "prompt_sha": "42a224a603457239",
+  "text": "{\n  \"reader\": \"Office staff reading the company intranet, many of whom are about to try bike commuting for the first time and some who hope to continue through the winter.\",\n  \"must\": [\n    \"Write about layering with a windshell jacket for bike commuting.\"\n  ],\n  \"avoid\": []\n}"
+}

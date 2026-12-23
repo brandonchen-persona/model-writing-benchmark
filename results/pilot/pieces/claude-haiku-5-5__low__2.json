@@ -1,0 +1,20 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 1083,
+  "output_tokens": 2723,
+  "reasoning_tokens": 2121,
+  "cost_usd": 0.00147,
+  "finish_reason": "stop",
+  "seconds": 13.0,
+  "prompt_sha": "b7b122cd8de6577f",
+  "writer": "claude-haiku-5-5",
+  "writer_level": "low",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On a trail run the weather rarely stays where the forecast left it. A ridge that was calm at the trailhead can turn raw and fast within the hour. The runner who has sweated through a shirt, then stops for a rest, feels the cold arrive all at once. A windshell is a thin, unlined jacket built to stop wind while letting heat and moisture escape. It sits between a base layer and a heavier insulated shell, and it is meant to be carried more often than worn. For a runner caught in a gust on an exposed climb, it keeps the body working rather than slowly losing heat.\n\nIts performance comes from a tightly woven or membrane face fabric, often with a light water-repellent finish. Wind passes through the weave slowly, so the chill on a damp shirt drops far less. Most windshells weigh between 80 and 150 grams and pack down to about the size of a fist. The thin fabric breathes well enough that a runner working hard will seldom overheat inside one on moderate days. It is not waterproof, and a steady rain will soak through its face fabric within a short time. It also adds almost no warmth in still air, so a runner who stops for long in cold conditions will still need insulation.\n\nChoose by fit first, since a jacket that flaps or bunches at the arms will rub on every stride. Look for a close hood that fits over a cap, a front zip, and cuffs that can be adjusted or closed. Test it on a training run first, since a jacket that feels right standing still can chafe after an hour of movement. Carry it in a waist pack or pocket on routes where the weather can change, and leave it home only on short runs in settled conditions. When you do need it, zip it before you feel cold, because the body loses heat quickly once it has begun to chill. Dry it promptly after a wet run so the face fabric keeps its water-repellent finish and does not hold moisture against the skin."
+}

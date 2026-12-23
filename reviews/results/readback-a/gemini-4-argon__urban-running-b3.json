@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 371,
+  "output_tokens": 292,
+  "reasoning_tokens": null,
+  "cost_usd": 0.007324,
+  "finish_reason": "stop",
+  "seconds": 5.3,
+  "prompt_sha": "81febdb1edbebf86",
+  "text": "{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets on weekday evenings after work, often in the dark, and stop and start at traffic lights.\",\n  \"must\": [\n    \"Write about windshell jackets for running in the city.\",\n    \"Say when a windshell is worth wearing on a city run and when it is too warm for one.\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road.\",\n    \"Explain what to do with the jacket once warm, for a runner who carries no pack.\",\n    \"Say that reflective details help but do not replace a light or care at crossings.\",\n    \"Say plainly that it will not keep the reader dry in steady rain.\",\n    \"Deliver everything asked in the brief.\",\n    \"Ensure the reader understands it on the first reading.\",\n    \"Give the readers something worth their time.\",\n    \"Ensure every part earns its place.\",\n    \"Use words, examples, and assumed knowledge that suit these readers.\",\n    \"Hold the requested tone naturally.\",\n    \"Read as written for these readers.\"\n  ],\n  \"avoid\": [\n    \"Naming brands.\",\n    \"Assuming specialist knowledge.\",\n    \"Anything false, invented, or overstated.\",\n    \"Padding.\",\n    \"Reading as if written from a formula.\"\n  ]\n}"
+}

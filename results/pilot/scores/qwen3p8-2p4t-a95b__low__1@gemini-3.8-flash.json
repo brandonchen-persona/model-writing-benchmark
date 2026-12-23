@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2100,
+  "output_tokens": 379,
+  "reasoning_tokens": null,
+  "cost_usd": 0.002996,
+  "finish_reason": "stop",
+  "seconds": 2.6,
+  "prompt_sha": "48d91fce395c8ddf",
+  "piece": "qwen3p8-2p4t-a95b__low__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Because on breezy ridges, your fleece breathes too well and your rain jacket turns you into a mobile sauna.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"You already carry a rain jacket and a puffy, so why add a whisper-thin windshell?\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"if you want grams to tremble, or a hood if your neck hates weather.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it when the forecast whispers cold wind; leave it at home if rain and calm are the forecast.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"It is not a rain jacket, not a puffy, and not a magic force field against a proper storm.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"A windshell is the fussy little layer that blocks chill without making your shoulders sweaty.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"Use it with pit zips, discipline, and the smug grin of someone wearing ninety grams of sanity.\"}\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

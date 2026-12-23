@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3992,
+  "output_tokens": 1779,
+  "reasoning_tokens": 1011,
+  "cost_usd": 0.001289,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "3fe875afaa66aa60",
+  "piece": "gpt-6.1-terra__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Choose a fit that covers your hips and leaves room for the layers you expect to wear underneath.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"An ultralight pack leaves little room for clothing that spends most of the day unused, yet conditions can change quickly.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Compare packed size and breathability, using measurements or trusted reviews where available, since fabrics that look alike can perform differently.\"}, {\"id\": \"C5\", \"score\": 4}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"They do not provide reliable protection in sustained rain, and their thin material supplies little insulation when you stop.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Some air and moisture vapor can pass through, though breathability varies widely with the fabric and its weave.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

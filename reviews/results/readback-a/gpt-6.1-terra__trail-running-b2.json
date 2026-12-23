@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 132,
+  "output_tokens": 79,
+  "reasoning_tokens": 31,
+  "cost_usd": 0.000527,
+  "finish_reason": "stop",
+  "seconds": 3.8,
+  "prompt_sha": "c66b3883d670f255",
+  "text": "{\"reader\":\"Members of a trail running club who run three or four times a week, own waterproof jackets, and care about weight.\",\"must\":[\"Write about windshell jackets for trail running.\"],\"avoid\":[]}"
+}

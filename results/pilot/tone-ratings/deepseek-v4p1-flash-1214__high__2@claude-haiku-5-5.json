@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3929,
+  "output_tokens": 807,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000796,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "2a10b67f61115e73",
+  "piece": "deepseek-v4p1-flash-1214__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"It holds a pocket of still air close to your body while letting some vapor escape through the fabric.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It cannot replace a waterproof shell in sustained rain or insulation in deep cold.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Choose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it on days when ridges are open and the forecast shows only brief showers. Leave it at home in settled heat or when steady rain makes a waterproof shell necessary.\"}, {\"id\": \"C5\", \"score\": 0, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A windshell blocks most wind while you move, and that alone changes the temperature you feel.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It belongs with your base layer and midlayer, ready before you reach the summit or turn onto the ridge.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell fits between those two problems and the weather, covering the hours when you are moving.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 0, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"A windshell blocks most wind while you move, and that alone changes the temperature you feel.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

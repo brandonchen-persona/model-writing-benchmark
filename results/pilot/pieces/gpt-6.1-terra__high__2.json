@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "high",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 725,
+  "output_tokens": 1338,
+  "reasoning_tokens": 942,
+  "cost_usd": 0.007415,
+  "finish_reason": "stop",
+  "seconds": 21.4,
+  "prompt_sha": "fa6d9d565d195d15",
+  "writer": "gpt-6.1-terra",
+  "writer_level": "high",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "A mild morning on an exposed ridge can give way to cold air that strips warmth while you keep walking. When your shirt is damp with sweat, even a modest wind can make a short stop feel uncomfortably cold. An ultralight pack leaves little room for clothing that spends most of the day unused, yet conditions can change quickly. A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket. It is a thin, tightly woven layer meant to slow moving air across your body without adding much weight. Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\n\nThe fabric limits heat loss from wind, while its low bulk makes it easy to wear over a base layer. Some air and moisture vapor can pass through, though breathability varies widely with the fabric and its weave. During a steep climb, sweat can still collect inside, especially beneath a pack or when the jacket is zipped shut. Many windshells have a water-repellent finish that sheds light drizzle for a time, but seams and fabric can wet through. They do not provide reliable protection in sustained rain, and their thin material supplies little insulation when you stop. Cold, wet conditions can turn serious quickly, so carry suitable insulation and rain protection when such weather is possible.\n\nChoose a fit that covers your hips and leaves room for the layers you expect to wear underneath. A hood and a front zipper add useful protection and ventilation, though their weight and design vary between jackets. Compare packed size and breathability, using measurements or trusted reviews where available, since fabrics that look alike can perform differently. Carry the shell where you can reach it without emptying your pack, such as in an outer pocket. Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role. Put it on before a windy descent, then open or remove it as exertion rises to limit sweat buildup."
+}

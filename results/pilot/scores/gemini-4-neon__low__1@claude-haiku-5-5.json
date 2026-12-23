@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3100,
+  "output_tokens": 1125,
+  "reasoning_tokens": 583,
+  "cost_usd": 0.000873,
+  "finish_reason": "stop",
+  "seconds": 4.8,
+  "prompt_sha": "4aeada0a582da5ce",
+  "piece": "gemini-4-neon__low__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Yet a tiny windshell bridges that gap, blocking biting gusts while letting your sweat actually escape.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Just remember it is a windshell, not a miracle, so it surrenders to real rain within minutes. It also provides zero static warmth, meaning it never replaces your puffy at camp.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Choose a hooded model around two ounces with decent breathability, unless you enjoy wearing a glorified garbage bag.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Pack it for exposed, windy routes, and leave it home if you are hiking through a humid, tree-choked monsoon.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"You already pack a rain jacket that doubles as a personal sauna and a puffy that cooks you on climbs.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"letting your sweat actually escape\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Keep it stuffed in an outside pocket so you can throw it over a fleece before your fingers go numb.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Yet a tiny windshell bridges that gap\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

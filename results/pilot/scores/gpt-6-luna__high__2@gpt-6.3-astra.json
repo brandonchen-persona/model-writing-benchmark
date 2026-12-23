@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2566,
+  "output_tokens": 553,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.042648,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "68e2eaa61a636eb7",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell is a light outer layer for those unsettled stretches, worn over a running top rather than insulation.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"It suits cool, breezy weather when a fleece feels excessive and a bare shirt leaves you losing warmth at stops.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"A breathable fabric and vents help on hard efforts, while a simple closure is easier to adjust at a red light.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"For a long route with exposed sections, carry it compressed in a waist belt or small running vest. Put it on before you cool at a stop, and unzip it early if heat begins to gather.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Its purpose is to reduce wind exposure while letting enough heat and moisture escape during steady movement.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"For a short sheltered loop, leave it behind if the temperature and pace make it unnecessary. For a long route with exposed sections, carry it compressed in a waist belt or small running vest.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"At crossings, along the river, or on exposed bridges, sweat and gusts can make an ordinary route feel severe.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"For a short sheltered loop, leave it behind if the temperature and pace make it unnecessary.\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2157,
+  "output_tokens": 5370,
+  "reasoning_tokens": 4871,
+  "cost_usd": 0.036534,
+  "finish_reason": "stop",
+  "seconds": 25.4,
+  "prompt_sha": "c8ffb7e6ce9bb928",
+  "piece": "gpt-6.2-sol__high__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"More air-permeable fabrics usually feel less clammy on climbs, though they let more wind through.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Your waterproof blocks wind too, but it can feel like overkill on a dry run. A windshell fills that gap without making your pack much heavier.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"then argue about the grams.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Pack it for exposed ridges or breezy descents, and leave it at home for a warm, sheltered loop.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A water-repellent finish may shrug off a brief sprinkle, but in steady rain, congratulations: you\u2019re wearing a wet shirt with a zipper.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Pull it on before you get chilled, and unzip it on climbs before you turn it into a portable steam room.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"You start in the trees, sweating up the climb, and five minutes later the ridge is trying to repossess your ears.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

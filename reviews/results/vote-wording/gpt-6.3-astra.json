@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "medium",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 303,
+  "output_tokens": 58,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.004744,
+  "finish_reason": "stop",
+  "seconds": 2.5,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\":\"B\",\"reason\":\"B gives raters clearer guidance to judge the overall effect rather than count familiar patterns, protects useful conventional phrasing, and provides more precise scoring anchors. Its focus on subject and point also reduces overlap with audience fit (C3).\"}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5127,
+  "output_tokens": 2083,
+  "reasoning_tokens": 1271,
+  "cost_usd": 0.001554,
+  "finish_reason": "stop",
+  "seconds": 9.1,
+  "prompt_sha": "8e5533c7bc934377",
+  "piece": "gemini-4-neon__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Pulling on a waterproof for wind alone usually turns a climb into a clammy slog.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell fills that narrow gap between a bare base layer and a full rain shell.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"For anyone who weighs their vest before a long run, carrying a second shell can feel like duplication.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Pull it on five minutes before you reach an exposed ridge, while you still carry warmth from the climb.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Most models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Unzipping the front halfway on rolling terrain gives you quick temperature control without removing your pack.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Practising that quick on-and-off habit on a few windy club runs is the surest way to see whether the extra grams earn their place.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Practising that quick on-and-off habit on a few windy club runs is the surest way to see whether the extra grams earn their place.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Most models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

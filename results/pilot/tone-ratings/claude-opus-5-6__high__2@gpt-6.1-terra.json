@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2634,
+  "output_tokens": 557,
+  "reasoning_tokens": 87,
+  "cost_usd": 0.005419,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "db27cbd0a7dba17e",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Its tight weave blocks most wind, so the warm air near your skin stays longer.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Many windshells weigh around 100 grams and pack down to the size of an apple\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"In steady rain the fabric soaks through and clings cold to your arms.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A rolled ankle there can turn a run into a slow walk, far from the road. A body that is barely moving makes little heat, and evening does not wait for it.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Look for a hood that stays put when you turn your head, and a zip you can work with numb fingers.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

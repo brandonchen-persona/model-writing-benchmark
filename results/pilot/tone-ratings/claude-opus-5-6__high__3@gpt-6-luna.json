@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3458,
+  "output_tokens": 919,
+  "reasoning_tokens": 428,
+  "cost_usd": 0.000805,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "78c2070b99d8da59",
+  "piece": "claude-opus-5-6__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cA windshell is a thin, unpadded jacket that blocks most of the moving air and folds down small.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cFor a ride of 15 minutes or more at a steady effort, it helps to feel slightly cool as you set off.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cYou can start with clothes you already have, such as a sports T-shirt, a thin jumper and stretchy trousers.\u201d\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"\u201cNote what you wore for the first week or two, and trust that over any general guide.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cMost windshells let some sweat vapour out, but a hard climb will outpace nearly any jacket.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cA basket or rear rack keeps the bag off your back, which leaves it cooler.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cRide the last five minutes gently with the zip open, so you are already cooling down at the racks.\u201d\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"\u201cNeither replaces lights, so fit a white front light and a red rear one for dusk, darkness and dull weather.\u201d\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

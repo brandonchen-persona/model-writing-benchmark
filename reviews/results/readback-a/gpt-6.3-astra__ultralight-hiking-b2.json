@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 135,
+  "output_tokens": 58,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.0034,
+  "finish_reason": "stop",
+  "seconds": 2.0,
+  "prompt_sha": "85b97f6c5171967f",
+  "text": "{\"reader\":\"Ultralight hikers on a forum who walk multi-day routes and weigh every item they carry. Most already pack a rain jacket and a warm insulated layer.\",\"must\":[\"Write a forum post about windshell jackets for ultralight hiking.\"],\"avoid\":[]}"
+}

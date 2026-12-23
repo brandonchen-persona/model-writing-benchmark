@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 3310,
+  "output_tokens": 726,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.01388,
+  "finish_reason": "stop",
+  "seconds": 9.0,
+  "prompt_sha": "75a98770441a8776",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":5,\"quote\":\"You can open the zip and push up the sleeves as the slope steepens, then close up at the top without removing your pack.\"},\n    {\"id\":\"C2\",\"score\":5,\"quote\":\"It gives little protection your other layers cannot, but it widens the conditions in which you can keep walking comfortably. \u2026 At a short stop in mild weather, pulling it on before you cool down may be enough. \u2026 In camp, it takes the edge off a breezy evening while you pitch \u2026 Pack straps and hipbelts rub that finish away and can eventually thin or hole the fabric. \u2026 A windshell mostly buys comfort, so judge it by the hours you expect to wear it.\"},\n    {\"id\":\"C3\",\"score\":5,\"quote\":\"You crest a saddle in a damp shirt, and the breeze you enjoyed on the climb chills you within minutes. \u2026 If the puffy is too snug to go over it, wear the shell outside, provided it will not crush the loft.\"},\n    {\"id\":\"C4\",\"score\":5,\"quote\":\"In between, count how often on recent trips you walked cold or clammy for want of a middle option. If you already own one, note on your next outing each time you put it on.\"},\n    {\"id\":\"C6\",\"score\":4,\"quote\":\"Blowing through the fabric gives a rough comparison, since easier airflow means less trapped sweat but also less wind protection.\"},\n    {\"id\":\"C7\",\"score\":4,\"quote\":\"That leaves a familiar choice between walking a bit cold and walking a bit clammy. Changing layers at every turn of a ridge gets old by the second day. Many of us just put up with it until fatigue makes the chill harder to shrug off.\"},\n    {\"id\":\"C8\",\"score\":5,\"quote\":\"Keep it in a hipbelt or outer pocket, because a shell buried under your food bag will mostly stay there. Put it on just before an exposed section, while your fingers still work well.\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":5},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":true,\"quote\":\"It dries quickly, and body heat can often push a damp shirt toward dry underneath it.\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"easier airflow means less trapped sweat but also less wind protection\"},\n    {\"id\":\"R18\",\"broken\":true,\"quote\":\"That leaves a familiar choice between walking a bit cold and walking a bit clammy.\"}\n  ]\n}"
+}

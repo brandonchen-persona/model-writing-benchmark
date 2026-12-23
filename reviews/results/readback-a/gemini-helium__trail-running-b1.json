@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 130,
+  "output_tokens": 31,
+  "reasoning_tokens": null,
+  "cost_usd": 0.000427,
+  "finish_reason": "stop",
+  "seconds": 1.0,
+  "prompt_sha": "0db014a99877830f",
+  "text": "```json\n{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for trail running.\"], \"avoid\": []}\n```"
+}

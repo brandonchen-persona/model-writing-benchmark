@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 135,
+  "output_tokens": 123,
+  "reasoning_tokens": 80,
+  "cost_usd": 7.5e-05,
+  "finish_reason": "stop",
+  "seconds": 3.0,
+  "prompt_sha": "85b97f6c5171967f",
+  "text": "{\"reader\":\"Ultralight hikers who walk routes lasting several days and weigh every item they carry\",\"must\":[\"Write about windshell jackets for ultralight hiking\"],\"avoid\":[]}"
+}

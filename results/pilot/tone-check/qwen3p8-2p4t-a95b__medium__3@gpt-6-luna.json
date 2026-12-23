@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3340,
+  "output_tokens": 994,
+  "reasoning_tokens": 465,
+  "cost_usd": 0.000831,
+  "finish_reason": "stop",
+  "seconds": 9.3,
+  "prompt_sha": "63455cf733c5abcc",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A short, easy ride in cold air calls for dressing warmly from the start if you are heading out before sunrise.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting slightly cool helps avoid overheating before you reach the office and sit down damp.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Start with a first layer that can handle sweat, such as a breathable shirt you already own.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If no shower is free, ride gently for the last few minutes and let air cool you before locking the bike.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"In deep cold, it cannot supply the insulation your chest and head need for a full ride.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"steady rain can wet the fabric and your sleeves within minutes.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Keep lights charged at your desk so a late ride home does not catch you in the dark.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The new racks and showers make riding to work feel possible for more of us.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Keep lights charged at your desk so a late ride home does not catch you in the dark.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"when the ride starts, the day warms, and the office keeps its own temperature all year.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"steady rain can wet the fabric and your sleeves within minutes.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Keep lights charged at your desk so a late ride home does not catch you in the dark.\"}]}"
+}

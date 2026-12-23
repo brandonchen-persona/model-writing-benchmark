@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 97,
+  "output_tokens": 44,
+  "reasoning_tokens": null,
+  "cost_usd": 0.000238,
+  "finish_reason": "stop",
+  "seconds": 2.3,
+  "prompt_sha": "0db014a99877830f",
+  "text": "```json\n{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"Write about windshell jackets for trail running\"\n  ],\n  \"avoid\": []\n}\n```"
+}

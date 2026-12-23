@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2093,
+  "output_tokens": 2988,
+  "reasoning_tokens": 2650,
+  "cost_usd": 0.002107,
+  "finish_reason": "stop",
+  "seconds": 22.1,
+  "prompt_sha": "e8e1f410b82feac5",
+  "piece": "gemini-3.8-flash__high__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"It breathes infinitely better than any waterproof membrane, though a ten-minute drizzle turns it into wet tissue paper.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose an unlined, minimalist model with moderate air permeability so sweat vapor escapes freely on steep climbs. Skip it for muggy, tree-covered lowlands, but definitely pack it whenever exposed, high-elevation ridges promise relentless headwinds.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You trimmed your toothbrush, yet you still hike windy ridges alternating between shivering and slow-boiling inside your rain shell.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Skip it for muggy, tree-covered lowlands, but definitely pack it whenever exposed, high-elevation ridges promise relentless headwinds.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"a two-ounce nylon whisper ... sweat vapor escapes freely\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Think of it as active climate control for moving fast, not a storm fortress or armor against thorny briars.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Enter the windshell ... Think of it as active climate control for moving fast, not a storm fortress or armor against thorny briars.\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "level": "medium",
+  "answered_as": "gemini-helium",
+  "input_tokens": 220,
+  "output_tokens": 2448,
+  "reasoning_tokens": 2248,
+  "cost_usd": 0.01869,
+  "finish_reason": "stop",
+  "seconds": 14.3,
+  "prompt_sha": "fd94726ca78ac469",
+  "writer": "gemini-helium",
+  "writer_level": "medium",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Your crinkly waterproof shell is fantastic in a downpour, yet wearing it on dry, breezy climbs turns you into a boiled dumpling. Enter the windshell, the featherweight nylon layer you swore you didn't need until your teeth chattered on a ridge. Weighing barely more than a squashed gel, it fills the gap between a sweaty hardshell and a shivering T-shirt.\n\nA good windshell blocks icy gusts while letting enough steam escape to keep you mostly human. It laughs off a brief drizzle, though that confidence vanishes the second a real storm rolls in. Since it isn't waterproof, a steady rain quickly reduces it to a cold, clingy napkin.\n\nChoose one that packs tiny, stays put in wind, and wins our monthly gram-counting debate. Carry it on exposed shoulder-season loops, or leave it home when mandatory waterproof kit rules apply. Zip it up before hitting the ridge, then ditch it once you drop back into sheltered woods."
+}

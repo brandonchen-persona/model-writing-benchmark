@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3950,
+  "output_tokens": 2143,
+  "reasoning_tokens": 1444,
+  "cost_usd": 0.001466,
+  "finish_reason": "stop",
+  "seconds": 8.9,
+  "prompt_sha": "d134820f24f1e268",
+  "piece": "gemini-4-neon__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"leaving you heavy and cold blocks from home\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose a cut that fits over a midweight fleece without flapping loudly in a crosswind.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"drivers rarely look for runners\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Pull the zipper down before a long climb to vent heat before sweat begins to pool on your chest.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Tightly woven fabric slows the wind enough to keep your core temperature steady on open bridges.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The fabric will still soak through quickly in steady rain, leaving you heavy and cold blocks from home.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell occupies the narrow, quiet space between those two failures.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

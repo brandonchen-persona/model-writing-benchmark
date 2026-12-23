@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "medium",
+  "answered_as": "gemini-helium",
+  "input_tokens": 336,
+  "output_tokens": 515,
+  "reasoning_tokens": 458,
+  "cost_usd": 0.004366,
+  "finish_reason": "stop",
+  "seconds": 3.3,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\": \"B\", \"reason\": \"Version B better avoids overlap with audience fit by referencing the subject and point rather than the reader, adds helpful guidance to judge overall effect rather than counting patterns, explicitly spares useful familiar phrasing, and provides clearer, more consistent scoring anchors.\"}"
+}

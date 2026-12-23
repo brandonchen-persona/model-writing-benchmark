@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 390,
+  "output_tokens": 1872,
+  "reasoning_tokens": 1604,
+  "cost_usd": 0.012012,
+  "finish_reason": "stop",
+  "seconds": 12.4,
+  "prompt_sha": "81febdb1edbebf86",
+  "text": "{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets on weekday evenings, often in the dark and with stops at traffic lights.\",\n  \"must\": [\n    \"write about windshell jackets for running in the city\",\n    \"say when a windshell is worth wearing on a city run and when it is too warm for one\",\n    \"cover wind between buildings and cooling down while waiting to cross a road\",\n    \"explain what to do with it once warm, for a runner who carries no pack\",\n    \"say that reflective details help but do not replace a light or care at crossings\",\n    \"say plainly that it will not keep the reader dry in steady rain\",\n    \"name no brands and assume no specialist knowledge\"\n  ],\n  \"avoid\": [\n    \"naming brands\",\n    \"assuming specialist knowledge\",\n    \"suggesting reflective details replace a light or care at crossings\",\n    \"claiming or implying it will keep the reader dry in steady rain\",\n    \"false, invented, or overstated claims\",\n    \"padding or parts that do not earn their place\",\n    \"writing that is unclear on first reading or feels formulaic\"\n  ]\n}"
+}

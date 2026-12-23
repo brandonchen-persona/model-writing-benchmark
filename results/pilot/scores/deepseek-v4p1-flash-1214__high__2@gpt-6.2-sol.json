@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2522,
+  "output_tokens": 611,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.011154,
+  "finish_reason": "stop",
+  "seconds": 7.7,
+  "prompt_sha": "5452e2cf8f86b23c",
+  "piece": "deepseek-v4p1-flash-1214__high__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell fits between those two problems and the weather, covering the hours when you are moving.\"},\n    {\"id\":\"C2\",\"score\":5,\"quote\":\"It cannot replace a waterproof shell in sustained rain or insulation in deep cold. [\u2026] Choose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling. [\u2026] Carry it on days when ridges are open and the forecast shows only brief showers.\"},\n    {\"id\":\"C3\",\"score\":5,\"quote\":\"It belongs with your base layer and midlayer, ready before you reach the summit or turn onto the ridge.\"},\n    {\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it on days when ridges are open and the forecast shows only brief showers. Leave it at home in settled heat or when steady rain makes a waterproof shell necessary.\"},\n    {\"id\":\"C6\",\"score\":3,\"quote\":\"The fabric breathes best when you open the front on climbs and close it again on descents. Moisture builds under any windshell if you work hard in mild air, and wet fabric loses much of its wind resistance.\"},\n    {\"id\":\"C7\",\"score\":4,\"quote\":\"It holds a pocket of still air close to your body while letting some vapor escape through the fabric. [\u2026] It adds warmth only through the still air it traps, so it works best over a dry base layer.\"},\n    {\"id\":\"C8\",\"score\":5,\"quote\":\"ready before you reach the summit or turn onto the ridge\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":4},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"Moisture builds under any windshell if you work hard in mild air, and wet fabric loses much of its wind resistance.\"},\n    {\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}\n  ]\n}"
+}

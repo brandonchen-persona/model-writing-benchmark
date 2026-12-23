@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 2117,
+  "output_tokens": 337,
+  "reasoning_tokens": null,
+  "cost_usd": 0.015208,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "30c0e76ad70ccb78",
+  "piece": "deepseek-v4p1-flash-1214__high__1",
+  "judge": "gemini-4-argon",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is the thin packable layer you pull over a base layer or light fleece to block wind while letting heat escape.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose one with a zip and room for a light fleece; a sausage-tight windshell invites regret. Roll it into your bag or leave a spare at the office\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Your first bike commute can feel like a climate guessing game... leave a spare at the office\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"pull over a base layer or light fleece... Wear it on the windy first mile, unzip or shed it once warm\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"to block wind while letting heat escape.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Wear it on the windy first mile, unzip or shed it once warm, and rinse off muddy spray.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"It is your torso\u2019s bouncer, not a winter coat.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

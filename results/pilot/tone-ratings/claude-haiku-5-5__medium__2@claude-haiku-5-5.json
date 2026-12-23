@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3955,
+  "output_tokens": 1701,
+  "reasoning_tokens": 926,
+  "cost_usd": 0.001246,
+  "finish_reason": "stop",
+  "seconds": 7.3,
+  "prompt_sha": "62fe59cfcf7572c5",
+  "piece": "claude-haiku-5-5__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Dressing for the start leaves many riders sweating mid-ride, and that sweat turns cold on the last stretch.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Its job is to keep moving air off the body while the layers beneath handle warmth and sweat.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Its job is to keep moving air off the body while the layers beneath handle warmth and sweat.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Some riders keep it on the bike for the return trip, while others leave it at work on mild, dry days.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"The fabric is not waterproof, and a long soak will wet the shell and chill the rider.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

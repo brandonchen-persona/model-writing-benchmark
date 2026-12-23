@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2550,
+  "output_tokens": 939,
+  "reasoning_tokens": 457,
+  "cost_usd": 0.000724,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "dbdcc7afdcd3cd82",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"The tightly woven nylon blocks most of the wind while allowing your rising body heat and vapor to escape slowly through the fabric.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

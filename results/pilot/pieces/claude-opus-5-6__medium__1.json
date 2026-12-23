@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "medium",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 293,
+  "output_tokens": 350,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.008172,
+  "finish_reason": "stop",
+  "seconds": 4.8,
+  "prompt_sha": "ff3c12e366e9d4e9",
+  "writer": "claude-opus-5-6",
+  "writer_level": "medium",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You're climbing at dawn in a cold wind, sweating in your rain jacket like a burrito in foil, or freezing without it. Your puffy is worse, since ten uphill minutes turn it into an expensive damp pillow. A windshell fills that gap: a thin, breathable layer for when you're moving and the weather is merely rude.\n\nWorn over a base layer or light fleece, it blocks most of the wind, traps a surprising amount of warmth and dries fast. Many weigh between 50 and 150 grams, or roughly one snack you'd have eaten by nine anyway. It will shrug off a brief drizzle, but in real rain it becomes a wet napkin with a zipper, so the rain jacket stays.\n\nChoose breathability over total windproofing if you run hot, and get a hood, because ears complain constantly. Carry it for exposed ridges, cool mornings and buggy camps, but leave it home on sheltered, warm or relentlessly wet trips. Keep it in an outside pocket, put it on before you're shivering, and vent it before you're soup."
+}

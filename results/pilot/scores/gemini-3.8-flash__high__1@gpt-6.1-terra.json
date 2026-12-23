@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2055,
+  "output_tokens": 291,
+  "reasoning_tokens": 39,
+  "cost_usd": 0.00351,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "e8e1f410b82feac5",
+  "piece": "gemini-3.8-flash__high__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Keep it in an outer pocket to throw on without dropping your pack\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"not a storm fortress or armor against thorny briars\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"windy ridges alternating between shivering and slow-boiling inside your rain shell\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Skip it for muggy, tree-covered lowlands, but definitely pack it whenever exposed, high-elevation ridges promise relentless headwinds.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"It breathes infinitely better than any waterproof membrane\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose an unlined, minimalist model with moderate air permeability\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Enter the windshell, a two-ounce nylon whisper bridging the thermal chasm\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

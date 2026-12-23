@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "high",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 185,
+  "output_tokens": 942,
+  "reasoning_tokens": 740,
+  "cost_usd": 0.00979,
+  "finish_reason": "stop",
+  "seconds": 15.4,
+  "prompt_sha": "ec83f173b4a2d9c5",
+  "writer": "gpt-6.2-sol",
+  "writer_level": "high",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You start in the trees, sweating up the climb, and five minutes later the ridge is trying to repossess your ears. Your waterproof blocks wind too, but it can feel like overkill on a dry run. A windshell fills that gap without making your pack much heavier.\n\nA thin woven windshell cuts the breeze, slowing heat loss without adding much insulation. More air-permeable fabrics usually feel less clammy on climbs, though they let more wind through. A water-repellent finish may shrug off a brief sprinkle, but in steady rain, congratulations: you\u2019re wearing a wet shirt with a zipper.\n\nChoose one that fits over your usual layers and has a zipper you can work with cold fingers, then argue about the grams. Pack it for exposed ridges or breezy descents, and leave it at home for a warm, sheltered loop. Pull it on before you get chilled, and unzip it on climbs before you turn it into a portable steam room."
+}

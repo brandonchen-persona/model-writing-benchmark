@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2636,
+  "output_tokens": 533,
+  "reasoning_tokens": 79,
+  "cost_usd": 0.005301,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "6fbc4f7db08edcea",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Pull it on the moment the trees thin out, before the wind steals the warmth you worked all morning to build.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Walking in only a base layer invites a deep chill that drains your strength over the miles.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Walking in only a base layer invites a deep chill that drains your strength over the miles.\"}]}"
+}

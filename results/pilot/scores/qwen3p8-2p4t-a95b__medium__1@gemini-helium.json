@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2125,
+  "output_tokens": 1662,
+  "reasoning_tokens": 1342,
+  "cost_usd": 0.015652,
+  "finish_reason": "stop",
+  "seconds": 9.5,
+  "prompt_sha": "bf2b302bffb839f5",
+  "piece": "qwen3p8-2p4t-a95b__medium__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"turns a easy jog into a squinty, sniffly negotiation\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"At every green light you heat up, and at every red light the city air-conditioning kicks in.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"You leave work already late, then the breeze turns a easy jog into a squinty, sniffly negotiation.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Zip it before the first red light, unzip after the second, and keep moving like you planned.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It cuts chill from wind without cooking you under layers of trapped steam.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"A windshell is the tiny jacket for those stop-and-go blocks, not for expedition weather.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"Most pack down smaller than a banana and make less noise than a bag of crisp packets.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}
