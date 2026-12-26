@@ -1,5 +1,13 @@
 # Results
 
+## Best overall
+
+Every setup that ran on the finals prompts. Claude Sonnet 5.6 and Opus 5.6 at high had the highest first-round scores, but the selection rule left them out of the finals. They ran on the same prompts afterwards, at the owner's request.
+
+- Highest score: **claude-sonnet-5-6 high (extra)**, tied with claude-opus-5-6 high (extra): the gap is too small to tell apart.
+- As good as it: claude-sonnet-5-6 high (extra), claude-opus-5-6 high (extra), gpt-6.3-astra low, gpt-6.2-sol low, claude-sonnet-5-6 medium.
+- Cheapest that is as good: **gpt-6.2-sol low**, $0.0065 a piece.
+
 ## Official result
 
 As the protocol set it, from the finalists.
@@ -7,14 +15,6 @@ As the protocol set it, from the finalists.
 - Highest score: **gpt-6.3-astra low**.
 - As good as it: gpt-6.3-astra low, gpt-6.2-sol low, claude-sonnet-5-6 medium, gpt-6.1-terra low.
 - Cheapest that is as good: **gpt-6.1-terra low**, $0.0035 a piece.
-
-## With the two extra setups counted
-
-Claude Sonnet 5.6 and Opus 5.6 at high had the highest first-round scores, but the selection rule left them out of the finals. They ran on the same prompts afterwards, at the owner's request, so this is not the official result.
-
-- Highest score: **claude-sonnet-5-6 high (extra)**, tied with claude-opus-5-6 high (extra): the gap is too small to tell apart.
-- As good as it: claude-sonnet-5-6 high (extra), claude-opus-5-6 high (extra), gpt-6.3-astra low, gpt-6.2-sol low, claude-sonnet-5-6 medium.
-- Cheapest that is as good: **gpt-6.2-sol low**, $0.0065 a piece.
 
 ## Finals and extra
 
