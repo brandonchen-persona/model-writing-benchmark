@@ -6,9 +6,9 @@ Which is the cheapest model that writes as well as the best one? A test of Anthr
 
 ## Result
 
-- **Highest score:** GPT-6.3 Astra at low, 94.1 out of 100, about 2.6 cents a piece. The top four are within 1.4 points and their order is not firm.
-- **Cheapest as good:** GPT-6.1 Terra at low, 89.7, about 0.35 cents a piece. GPT-6.2 Sol at low scores 93.4 for about 0.65 cents and keeps word limits better.
-- **Extra test, added after the results:** Claude Sonnet 5.6 at high, left out of the finals by the selection rule, scored above every finalist (95.0, about 4.4 cents a piece). Counting it, GPT-6.2 Sol at low is the cheapest as good. See [the extra report](results/extra/report.md).
+- **Highest score:** Claude Sonnet 5.6 at high, 95.0 out of 100, about 4.4 cents a piece. Claude Opus 5.6 at high (94.5) is too close to separate from it.
+- **Cheapest as good:** GPT-6.2 Sol at low, 93.4, about 0.65 cents a piece.
+- **Official result, from the finalists only:** GPT-6.3 Astra at low scored highest (94.1), and GPT-6.1 Terra at low was the cheapest within the margins (89.7, about 0.35 cents). The selection rule kept both Claude setups at high out of the finals, so they ran afterwards on the same prompts, after the results had been seen. See [the extra report](results/extra/report.md).
 
 Read [what the results support](results/full/notes.md), then the [full report](results/full/report.md). The test is described in [BENCHMARK.md](BENCHMARK.md).
 

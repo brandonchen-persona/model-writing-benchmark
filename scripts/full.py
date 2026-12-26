@@ -576,14 +576,15 @@ def report(runner):
         groups = by_setup(finals)
         ran, ranked, lines = picks(groups)
         winner = ranked[0]
-        out += ["## Official result", "", "As the protocol set it, from the finalists.", "", *lines]
+        official = ["## Official result", "", "As the protocol set it, from the finalists.", "", *lines]
         if added:
             groups |= by_setup(added)
             ran, ranked, lines = picks(groups)
-            out += ["", "## With the two extra setups counted", "",
-                    "Claude Sonnet 5.6 and Opus 5.6 at high had the highest first-round scores, but the selection rule "
-                    "left them out of the finals. They ran on the same prompts afterwards, at the owner's request, "
-                    "so this is not the official result.", "", *lines]
+            out += ["## Best overall", "",
+                    "Every setup that ran on the finals prompts. Claude Sonnet 5.6 and Opus 5.6 at high had the highest "
+                    "first-round scores, but the selection rule left them out of the finals. They ran on the same prompts "
+                    "afterwards, at the owner's request.", "", *lines, ""]
+        out += official
         out += ["", "## Finals" + (" and extra" if added else ""), "",
                 f"| Setup | Overall | Quality | Rules passed | Gap to {name_of(winner)} (95%) | Cost a piece | Cost per usable piece |",
                 "|---|---|---|---|---|---|---|"]
