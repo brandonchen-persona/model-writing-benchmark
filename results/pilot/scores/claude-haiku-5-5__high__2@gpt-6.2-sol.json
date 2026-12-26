@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2570,
+  "output_tokens": 549,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.01063,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "1332d1b870ba8316",
+  "piece": "claude-haiku-5-5__high__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell sits between a base layer and a rain jacket, for the stretches when the air is cold and the rain has not yet begun.\"},\n    {\"id\":\"C2\",\"score\":5,\"quote\":\"Look for a zipper that runs smoothly and sleeves that stay put when the arms reach overhead. Carry it on any route where wind could turn a mild day cold\"},\n    {\"id\":\"C3\",\"score\":4,\"quote\":\"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"},\n    {\"id\":\"C4\",\"score\":3,\"quote\":\"Leaving it behind is reasonable on a warm, sheltered trail you know well, if the forecast and terrain support that choice.\"},\n    {\"id\":\"C6\",\"score\":3,\"quote\":\"most weigh between 70 and 150 grams\"},\n    {\"id\":\"C7\",\"score\":4,\"quote\":\"since a shell that stays folded in the pack cannot help\"},\n    {\"id\":\"C8\",\"score\":4,\"quote\":\"Choosing one starts with fit, since a hood that cannot be cinched will rarely get worn on a cold ridge.\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":4},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":true,\"quote\":\"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"most weigh between 70 and 150 grams\"},\n    {\"id\":\"R18\",\"broken\":true,\"quote\":\"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"}\n  ]\n}"
+}

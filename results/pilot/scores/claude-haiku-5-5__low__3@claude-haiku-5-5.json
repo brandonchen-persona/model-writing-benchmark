@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4957,
+  "output_tokens": 2070,
+  "reasoning_tokens": 1264,
+  "cost_usd": 0.001531,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "6912147c7d858958",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Standing at the door, you may feel cold, but within ten minutes of pedalling you are working hard enough to sweat.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A few ordinary layers you already own can cover much of the year.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Many people then buy a stack of specialist kit, which is not necessary to start.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry the shell when the forecast is uncertain, because it folds small enough for a bag and costs little space. Leave it at home on dry, mild days when one long-sleeved top would be enough\"}, {\"id\": \"C5\", \"score\": 3, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Moving at about 15 kilometres an hour creates a steady breeze that pulls heat from your chest and arms.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"These features matter more than the jacket's weight, which is usually light whatever you choose.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A shell you never bother to carry does nothing, so decide the night before rather than in the hallway.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3119,
+  "output_tokens": 717,
+  "reasoning_tokens": 233,
+  "cost_usd": 0.013408,
+  "finish_reason": "stop",
+  "seconds": 4.2,
+  "prompt_sha": "eb374975acefce60",
+  "piece": "gemini-4-argon__high__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Leave it home on calm evenings, or choose one that stuffs into a pocket for easy carrying mid-run.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"choose one that stuffs into a pocket for easy carrying mid-run\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Our post-work runs usually involve sweating for four blocks, then freezing while waiting for the walk sign.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Simply zip up while waiting for traffic and yank it open to vent steam once we get moving.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"traps warmth without suffocating you like a wearable trash bag... Buy one in blinding neon with reflective trim so rush-hour drivers do not mistake you for a shadow.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Leave it home on calm evenings, or choose one that stuffs into a pocket for easy carrying mid-run.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A paper-thin windshell solves this dilemma\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

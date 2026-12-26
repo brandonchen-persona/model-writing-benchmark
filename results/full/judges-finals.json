@@ -1,0 +1,5762 @@
+{
+ "gemini-4-neon__low__h3-b3-long-funny-trail-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h2-b3-medium-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h3-b1-long-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h2-b2-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h1-b3-short-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-short-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h3-b1-long-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-short-funny-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b3-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h0-b1-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h1-b2-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h0-b2-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h3-b3-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h1-b3-short-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h0-b1-long-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-medium-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h2-b2-short-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h2-b1-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h2-b1-long-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-short-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h2-b1-long-funny-urban-running": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h0-b2-short-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-short-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-long-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h3-b3-medium-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h2-b2-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h0-b3-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b1-medium-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h1-b2-short-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h0-b1-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-short-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h3-b3-short-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h2-b2-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h2-b3-short-funny-bike-commute": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h2-b1-short-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b2-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h2-b1-short-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b2-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-short-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h0-b1-medium-funny-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-long-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-short-funny-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-long-thoughtful-bike-commute": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b1-long-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b2-medium-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h3-b3-medium-funny-urban-running": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-short-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-medium-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-long-funny-bike-commute": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-medium-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h2-b2-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-long-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-long-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h0-b2-short-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-short-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h2-b3-long-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-medium-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h2-b3-short-funny-urban-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h0-b1-long-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h0-b3-medium-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h0-b2-short-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h2-b3-long-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h0-b1-medium-funny-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b3-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h0-b1-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h1-b1-long-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h1-b3-short-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-medium-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "claude-haiku-5-5",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h2-b3-long-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b2-long-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-short-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h1-b2-long-funny-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-long-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h1-b1-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h0-b1-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h2-b1-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h0-b3-short-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h2-b3-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-short-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-long-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h0-b1-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-medium-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h1-b3-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h0-b3-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b3-medium-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-medium-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b3-long-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-short-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b3-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h3-b3-medium-funny-urban-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h3-b1-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h3-b2-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b3-long-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h2-b3-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h3-b3-long-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h0-b2-medium-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h0-b2-medium-thoughtful-trail-running": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-short-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h3-b1-short-funny-bike-commute": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b2-short-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-long-funny-urban-running": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h0-b1-long-funny-urban-running": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b1-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h1-b1-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-short-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-long-funny-urban-running": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-short-thoughtful-bike-commute": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b3-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-long-thoughtful-bike-commute": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b3-short-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b1-short-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h1-b3-long-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b1-short-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h3-b3-long-funny-trail-running": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h2-b3-medium-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h3-b1-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h2-b1-long-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h0-b2-medium-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b3-short-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b1-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-medium-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b1-long-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h1-b3-long-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h3-b3-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-short-funny-trail-running": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h2-b1-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h3-b2-medium-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-long-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h0-b3-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h2-b3-short-funny-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-long-funny-urban-running": [
+  "gpt-6-luna",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-short-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h0-b3-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h2-b3-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h2-b3-medium-funny-trail-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-long-funny-urban-running": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h1-b2-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h1-b2-medium-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-medium-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-medium-funny-urban-running": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h2-b2-short-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h3-b3-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h1-b1-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h0-b1-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-long-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-short-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-medium-funny-bike-commute": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-short-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-long-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h0-b3-medium-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h0-b1-short-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h3-b2-short-thoughtful-bike-commute": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h2-b2-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h1-b2-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h1-b3-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h2-b1-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h0-b1-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h3-b3-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-short-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h2-b2-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h3-b2-short-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h0-b1-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h3-b2-short-thoughtful-urban-running": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h1-b1-long-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h3-b3-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h1-b2-short-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-long-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b2-long-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h3-b1-long-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h2-b2-short-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-long-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h2-b3-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h1-b2-long-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b2-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-long-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h2-b3-medium-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h2-b3-short-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h3-b1-short-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h1-b1-short-funny-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-short-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h2-b3-short-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-long-funny-trail-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-short-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-medium-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b1-long-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b2-medium-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b2-short-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h2-b3-long-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h0-b2-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h3-b3-short-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h2-b1-long-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-short-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h1-b3-long-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h3-b1-medium-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h2-b2-medium-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h0-b2-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h1-b3-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-short-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h2-b3-short-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-medium-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h2-b2-short-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h2-b2-long-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b1-short-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h1-b1-medium-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-short-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-long-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-medium-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h3-b2-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h2-b1-long-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-long-funny-bike-commute": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h3-b1-short-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h1-b2-medium-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h2-b3-short-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-medium-funny-urban-running": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-long-funny-trail-running": [
+  "gemini-helium",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-long-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h0-b2-long-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b3-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h0-b3-long-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h1-b1-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b2-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-long-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h2-b3-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h1-b3-short-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h2-b2-medium-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h2-b1-long-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h3-b2-medium-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b1-medium-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h1-b1-long-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-long-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b1-medium-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h2-b3-short-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h2-b3-medium-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b1-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-long-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-medium-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-short-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h2-b3-short-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h2-b3-medium-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h2-b2-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h0-b1-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-short-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h3-b2-short-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-short-funny-urban-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h2-b2-long-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h0-b3-short-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h2-b2-medium-funny-trail-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h0-b3-long-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h2-b1-long-funny-trail-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h3-b2-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h0-b2-short-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-long-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h0-b2-long-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h3-b3-long-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h1-b1-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h0-b3-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h1-b2-short-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h2-b1-long-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-medium-funny-urban-running": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h0-b1-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-short-funny-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-short-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-medium-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h3-b3-medium-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b2-short-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-short-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h3-b1-long-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h2-b2-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-long-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-medium-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h2-b2-long-funny-trail-running": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-short-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b2-long-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-short-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h0-b3-short-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h0-b3-long-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h1-b1-short-funny-trail-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h3-b3-medium-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h2-b1-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-long-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-long-funny-trail-running": [
+  "gemini-4-neon",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-short-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-short-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h0-b1-medium-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h1-b1-medium-thoughtful-trail-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h1-b3-medium-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-long-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b3-long-funny-trail-running": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b1-short-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h3-b2-long-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-medium-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h1-b3-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-short-thoughtful-bike-commute": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-medium-funny-urban-running": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-long-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h2-b1-short-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h3-b1-long-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-medium-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h0-b3-medium-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h3-b1-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-short-funny-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-medium-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-long-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b2-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h2-b3-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h0-b3-medium-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h0-b2-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-long-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h1-b1-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h0-b1-short-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h3-b1-long-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h1-b3-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h0-b2-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h1-b3-medium-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-short-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h2-b3-short-funny-urban-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h1-b1-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h3-b1-short-funny-urban-running": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-short-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h2-b3-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-long-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-long-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h3-b1-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b1-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h2-b2-medium-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-long-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h0-b1-long-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h1-b1-short-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h1-b1-long-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h2-b2-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-long-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h0-b3-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-medium-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h1-b1-short-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h0-b2-short-thoughtful-trail-running": [
+  "gemini-helium",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h0-b1-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b2-short-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h1-b1-short-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b3-medium-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-long-funny-urban-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h2-b3-short-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h3-b3-medium-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h1-b2-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-short-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h0-b1-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-medium-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-short-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b3-short-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h0-b2-short-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h2-b2-long-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-medium-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h2-b3-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-short-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h1-b3-short-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h0-b3-medium-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-short-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h3-b1-medium-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h3-b3-medium-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-short-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h0-b1-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-short-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-short-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b2-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-medium-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-short-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h2-b2-medium-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h3-b2-long-funny-urban-running": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-long-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h1-b3-long-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h1-b3-medium-funny-urban-running": [
+  "gemini-4-neon",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-medium-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-long-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h0-b3-short-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h2-b1-medium-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h3-b3-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-long-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h2-b2-long-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h1-b2-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b3-medium-funny-trail-running": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-long-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b3-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-long-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h3-b3-short-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-medium-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b2-long-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h1-b3-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h2-b3-medium-funny-trail-running": [
+  "gpt-6-luna",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h0-b2-medium-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h2-b1-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h1-b2-long-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h3-b2-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-long-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-short-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h1-b2-long-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h2-b1-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h1-b2-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h0-b1-long-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h1-b2-medium-thoughtful-trail-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-medium-funny-trail-running": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b1-short-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-short-funny-urban-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-short-funny-urban-running": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-medium-funny-trail-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-medium-funny-bike-commute": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h0-b3-short-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h3-b2-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h3-b1-short-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h1-b1-long-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h3-b1-medium-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b3-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-short-funny-urban-running": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h3-b1-medium-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h1-b3-long-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-short-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b2-long-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h3-b2-long-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h2-b2-long-funny-urban-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h2-b1-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b3-long-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h2-b3-medium-funny-ultralight-hiking": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h1-b1-medium-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h3-b1-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b1-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h0-b1-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b3-long-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b1-short-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h2-b1-short-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h1-b3-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h1-b3-long-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b1-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b1-long-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-long-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-short-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h0-b3-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h3-b2-medium-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-medium-funny-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-long-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b3-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h1-b1-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b1-short-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b2-short-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-long-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-short-funny-urban-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-short-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b2-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-short-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b3-short-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h3-b3-short-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-long-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-short-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h2-b2-long-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h3-b1-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-long-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h0-b2-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h1-b1-medium-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h1-b3-long-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b2-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h3-b1-long-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h1-b3-medium-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h1-b3-long-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b1-medium-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-long-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h2-b2-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h3-b2-medium-funny-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h2-b3-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-medium-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h0-b1-short-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h2-b2-short-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-long-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h0-b2-medium-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h3-b3-long-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h3-b2-medium-funny-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h3-b3-short-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-short-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-long-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h2-b2-medium-funny-bike-commute": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h2-b3-long-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-long-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-short-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-long-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-short-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b2-short-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-medium-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h3-b2-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h2-b2-long-funny-trail-running": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h0-b1-medium-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-short-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-short-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h3-b3-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h1-b2-short-funny-trail-running": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-short-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-long-funny-trail-running": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h3-b2-short-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h0-b3-short-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-short-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h2-b2-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b1-medium-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h3-b2-medium-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h3-b3-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h0-b1-short-funny-bike-commute": [
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b2-short-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-short-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h2-b3-short-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h3-b3-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h1-b3-long-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h1-b3-short-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-long-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h1-b2-long-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-short-funny-trail-running": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h0-b2-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-short-funny-urban-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h3-b3-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h1-b2-short-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h0-b1-short-funny-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h3-b2-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h3-b2-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h1-b2-long-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h1-b3-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-medium-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b3-long-thoughtful-bike-commute": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-medium-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b1-long-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h2-b2-long-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-medium-funny-urban-running": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b2-long-funny-trail-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h3-b2-long-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b2-short-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h0-b1-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-long-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h3-b1-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-long-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h2-b1-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h1-b2-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h0-b1-long-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h1-b2-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h1-b2-long-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b2-long-funny-urban-running": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h1-b2-long-funny-trail-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b2-short-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-short-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h2-b2-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-long-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h1-b1-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h1-b2-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h1-b3-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h2-b2-medium-funny-bike-commute": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h1-b3-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h0-b2-long-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h0-b3-short-funny-trail-running": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h0-b1-medium-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h1-b3-short-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-long-funny-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h3-b1-long-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h3-b2-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h2-b1-short-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b1-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h0-b3-short-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b1-medium-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b1-long-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-long-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h3-b2-long-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b2-long-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h1-b1-medium-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h0-b3-long-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-short-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h3-b1-medium-thoughtful-trail-running": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-short-funny-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h1-b3-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h1-b1-medium-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h3-b2-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h0-b2-medium-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h3-b2-long-funny-trail-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h2-b2-long-funny-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h1-b2-long-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h1-b1-short-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-long-funny-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b1-medium-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-medium-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-long-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-short-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h1-b3-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-long-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-medium-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-short-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h1-b3-medium-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b3-short-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h3-b1-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b3-medium-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h0-b2-long-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h3-b3-medium-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h1-b1-medium-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h2-b3-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-short-funny-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b3-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h2-b3-long-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h3-b2-medium-funny-bike-commute": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h0-b3-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h2-b2-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-long-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-medium-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b1-short-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-long-funny-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h0-b2-short-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h1-b1-short-funny-bike-commute": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h2-b1-medium-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b1-medium-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-long-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h0-b3-short-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h2-b2-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-short-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-medium-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h0-b1-medium-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b2-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-long-funny-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h2-b1-long-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h0-b1-long-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h0-b1-short-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h0-b1-medium-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-long-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h2-b2-medium-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h1-b3-short-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-medium-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b2-long-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h1-b2-medium-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b1-long-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h2-b1-medium-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h2-b2-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b2-medium-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h2-b3-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b3-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h2-b2-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h1-b1-short-funny-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b1-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h1-b1-short-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h1-b1-medium-thoughtful-trail-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h2-b3-medium-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-medium-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h0-b3-short-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h1-b2-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h1-b1-short-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-short-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h3-b1-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h2-b1-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h0-b1-long-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b2-long-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-short-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h3-b3-long-funny-bike-commute": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-short-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h2-b2-long-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h0-b3-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h3-b2-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h2-b3-long-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h1-b2-medium-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b2-short-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-long-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b2-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h2-b1-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h3-b3-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h3-b1-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-short-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-medium-funny-urban-running": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h1-b2-short-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h0-b1-long-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h0-b1-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-medium-funny-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-medium-funny-trail-running": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h0-b3-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h2-b1-long-funny-trail-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h2-b3-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-medium-funny-trail-running": [
+  "gpt-6-luna",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-short-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b1-short-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-medium-funny-trail-running": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h1-b1-long-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h3-b1-medium-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.3-astra__low__h0-b2-long-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-long-thoughtful-bike-commute": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h3-b1-medium-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h3-b3-medium-funny-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b2-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-long-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h1-b2-long-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b2-long-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-long-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h3-b2-medium-funny-ultralight-hiking": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h2-b3-medium-funny-bike-commute": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-short-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-medium-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h2-b2-long-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-medium-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h0-b2-medium-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h0-b3-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-short-funny-bike-commute": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h0-b3-medium-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h0-b2-medium-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-long-funny-trail-running": [
+  "gpt-6-luna",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h2-b1-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h2-b3-short-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h3-b3-long-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-short-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-short-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h2-b3-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h2-b3-long-thoughtful-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-short-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h2-b1-medium-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b2-medium-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b2-long-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h3-b3-medium-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h0-b2-medium-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h2-b1-short-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h3-b3-long-funny-bike-commute": [
+  "claude-opus-5-6",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-long-funny-trail-running": [
+  "gpt-6-luna",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h1-b2-short-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h0-b1-short-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-medium-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h3-b3-medium-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h1-b2-short-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-long-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b1-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-long-funny-trail-running": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-long-funny-trail-running": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h0-b3-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h0-b2-short-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-short-funny-bike-commute": [
+  "gpt-6-luna",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-short-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h3-b2-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b3-short-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h2-b1-short-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h2-b1-long-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-short-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-medium-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h2-b3-long-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h3-b1-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h2-b2-long-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b1-short-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-medium-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gemini-4-neon__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.3-astra__low__h3-b3-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h3-b1-long-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "claude-sonnet-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h2-b1-long-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h3-b2-short-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h1-b2-medium-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h0-b1-short-funny-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-long-funny-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-long-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h2-b2-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b3-long-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-long-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h0-b2-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h3-b2-short-thoughtful-urban-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h1-b3-short-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-haiku-5-5",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h1-b3-medium-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h3-b3-long-funny-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-short-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b2-short-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h0-b1-long-funny-trail-running": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-medium-funny-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-short-funny-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-long-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h1-b2-short-funny-trail-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h0-b3-short-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b2-short-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h0-b3-long-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.1-terra__low__h3-b3-long-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-medium-thoughtful-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.2-sol__low__h2-b1-long-funny-trail-running": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h2-b2-short-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h2-b2-long-funny-bike-commute": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b3-medium-funny-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b2-short-thoughtful-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h2-b1-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h2-b2-short-thoughtful-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-medium-funny-bike-commute": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "claude-opus-5-6__low__h2-b2-medium-funny-urban-running": [
+  "gemini-4-argon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-medium-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-short-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gemini-4-argon",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h0-b3-long-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h2-b1-medium-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h2-b2-short-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-long-thoughtful-bike-commute": [
+  "gemini-4-neon",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b1-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b1-medium-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b2-long-funny-trail-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b3-long-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h3-b1-medium-thoughtful-urban-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-medium-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h1-b2-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-medium-funny-trail-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "gemini-4-neon__low__h1-b2-long-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b3-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-medium-funny-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h1-b2-short-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-long-thoughtful-trail-running": [
+  "gemini-helium",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.2-sol__low__h0-b3-long-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b3-long-thoughtful-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h1-b3-medium-funny-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h3-b1-short-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-medium-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h2-b3-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gpt-6.3-astra__low__h3-b3-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b3-medium-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h0-b1-short-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b2-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h2-b1-short-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h0-b3-short-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-long-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-short-thoughtful-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "gpt-6.3-astra__low__h0-b1-long-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h1-b3-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-short-funny-bike-commute": [
+  "gemini-4-argon",
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-short-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h0-b2-long-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-short-funny-trail-running": [
+  "gpt-6.1-terra",
+  "claude-haiku-5-5",
+  "gpt-6-luna"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-long-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h3-b2-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "gemini-4-neon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-medium-funny-urban-running": [
+  "gemini-helium",
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-long-funny-urban-running": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "gpt-6.1-terra"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-medium-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h3-b1-long-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h0-b1-long-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h1-b3-medium-funny-urban-running": [
+  "gemini-4-argon",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-short-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h3-b3-short-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gpt-6.3-astra__low__h1-b3-short-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h2-b1-short-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h3-b2-short-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h1-b2-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "claude-opus-5-6__low__h1-b3-medium-funny-trail-running": [
+  "gemini-helium",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h3-b1-long-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-short-thoughtful-trail-running": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h2-b3-long-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h3-b2-medium-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h1-b2-short-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h0-b2-medium-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-long-funny-urban-running": [
+  "gemini-4-argon",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.1-terra__low__h1-b2-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h2-b1-long-funny-bike-commute": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h1-b3-long-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-short-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b3-long-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.1-terra__low__h3-b2-long-funny-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b2-long-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6-luna",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h3-b2-long-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-medium-funny-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h1-b1-medium-thoughtful-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h0-b2-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h2-b1-long-funny-urban-running": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h0-b3-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.2-sol__low__h0-b3-short-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "claude-sonnet-5-6__medium__h2-b1-medium-thoughtful-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h2-b1-short-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-argon"
+ ],
+ "gemini-4-neon__low__h2-b1-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h0-b1-medium-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-opus-5-6"
+ ],
+ "qwen3p8-2p4t-a95b__low__h1-b1-medium-thoughtful-trail-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.1-terra__low__h3-b2-short-thoughtful-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "claude-sonnet-5-6"
+ ],
+ "gemini-4-neon__low__h1-b3-short-thoughtful-urban-running": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "claude-sonnet-5-6__medium__h2-b3-long-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-short-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "claude-opus-5-6__low__h2-b2-short-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h1-b3-long-thoughtful-urban-running": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h0-b2-medium-thoughtful-ultralight-hiking": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h1-b2-long-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b3-medium-thoughtful-trail-running": [
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "gpt-6.2-sol__low__h3-b3-medium-funny-trail-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h1-b1-long-thoughtful-trail-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-helium"
+ ],
+ "gpt-6.2-sol__low__h2-b3-short-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.2-sol__low__h0-b2-long-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h1-b1-short-funny-ultralight-hiking": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-neon"
+ ],
+ "gemini-4-neon__low__h2-b2-short-thoughtful-bike-commute": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h3-b1-short-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b1-long-funny-bike-commute": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gpt-6.1-terra"
+ ],
+ "gpt-6.3-astra__low__h2-b3-medium-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "gpt-6.3-astra__low__h3-b2-long-funny-trail-running": [
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-medium-funny-ultralight-hiking": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h1-b3-short-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h3-b2-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h1-b2-long-funny-ultralight-hiking": [
+  "gemini-helium",
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h0-b1-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.1-terra__low__h1-b2-short-funny-ultralight-hiking": [
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h3-b3-long-funny-urban-running": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h3-b1-short-funny-bike-commute": [
+  "gemini-helium",
+  "claude-opus-5-6",
+  "claude-haiku-5-5"
+ ],
+ "claude-opus-5-6__low__h0-b1-medium-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.1-terra__low__h1-b1-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium"
+ ],
+ "gpt-6.1-terra__low__h2-b3-medium-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "claude-opus-5-6__low__h3-b3-long-funny-trail-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h3-b1-long-thoughtful-bike-commute": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b1-short-funny-ultralight-hiking": [
+  "gemini-4-neon",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b1-long-thoughtful-urban-running": [
+  "gemini-4-argon",
+  "claude-opus-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h3-b2-short-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h0-b2-medium-thoughtful-urban-running": [
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h1-b1-short-funny-bike-commute": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.1-terra__low__h0-b3-short-funny-urban-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h1-b3-medium-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b2-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "gpt-6.1-terra",
+  "gpt-6-luna"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b2-short-thoughtful-urban-running": [
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-long-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b1-short-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "gpt-6.1-terra__low__h1-b3-medium-funny-ultralight-hiking": [
+  "claude-opus-5-6",
+  "claude-haiku-5-5",
+  "gemini-4-neon"
+ ],
+ "gpt-6.1-terra__low__h0-b2-medium-thoughtful-bike-commute": [
+  "gemini-4-argon",
+  "deepseek-v4p1-flash-1214",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-medium-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "gemini-helium",
+  "claude-haiku-5-5"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b2-long-funny-urban-running": [
+  "claude-opus-5-6",
+  "claude-sonnet-5-6",
+  "gpt-6-luna"
+ ],
+ "gemini-4-neon__low__h0-b1-short-funny-trail-running": [
+  "claude-sonnet-5-6",
+  "gpt-6-luna",
+  "claude-opus-5-6"
+ ],
+ "deepseek-v4p1-flash-1214__low__h3-b3-short-thoughtful-bike-commute": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "claude-opus-5-6__low__h0-b1-short-funny-ultralight-hiking": [
+  "deepseek-v4p1-flash-1214",
+  "gemini-helium",
+  "gemini-4-neon"
+ ],
+ "claude-opus-5-6__low__h0-b1-long-funny-urban-running": [
+  "gpt-6.1-terra",
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b2-medium-funny-ultralight-hiking": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h3-b1-medium-thoughtful-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "gpt-6.3-astra__low__h1-b1-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "gemini-4-neon"
+ ],
+ "claude-sonnet-5-6__medium__h3-b3-short-thoughtful-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-helium",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h0-b1-long-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h1-b1-long-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.2-sol__low__h2-b1-medium-thoughtful-trail-running": [
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5",
+  "gemini-helium"
+ ],
+ "deepseek-v4p1-flash-1214__low__h2-b2-long-funny-bike-commute": [
+  "gemini-4-neon",
+  "claude-sonnet-5-6",
+  "claude-haiku-5-5"
+ ],
+ "gemini-4-neon__low__h3-b3-short-thoughtful-bike-commute": [
+  "deepseek-v4p1-flash-1214",
+  "gpt-6.1-terra",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h3-b1-medium-thoughtful-urban-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-argon",
+  "gemini-helium"
+ ],
+ "gemini-4-neon__low__h0-b1-short-funny-urban-running": [
+  "gpt-6-luna",
+  "deepseek-v4p1-flash-1214",
+  "claude-sonnet-5-6"
+ ],
+ "claude-opus-5-6__low__h0-b3-long-thoughtful-ultralight-hiking": [
+  "gemini-4-neon",
+  "gpt-6-luna",
+  "gpt-6.1-terra"
+ ],
+ "qwen3p8-2p4t-a95b__low__h3-b3-medium-funny-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h1-b3-medium-funny-bike-commute": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-4-argon"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b3-short-funny-trail-running": [
+  "claude-opus-5-6",
+  "gemini-helium",
+  "gpt-6-luna"
+ ],
+ "gpt-6.2-sol__low__h1-b2-short-funny-urban-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h2-b1-long-funny-bike-commute": [
+  "claude-haiku-5-5",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gpt-6.3-astra__low__h2-b3-long-thoughtful-bike-commute": [
+  "gemini-helium",
+  "gemini-4-argon",
+  "claude-opus-5-6"
+ ],
+ "gpt-6.2-sol__low__h1-b1-medium-thoughtful-trail-running": [
+  "gemini-4-neon",
+  "claude-sonnet-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-sonnet-5-6__medium__h2-b2-long-funny-urban-running": [
+  "gpt-6.1-terra",
+  "gpt-6-luna",
+  "gemini-4-argon"
+ ],
+ "deepseek-v4p1-flash-1214__low__h0-b3-short-funny-trail-running": [
+  "qwen3p8-2p4t-a95b",
+  "gemini-4-neon",
+  "gemini-helium"
+ ],
+ "claude-opus-5-6__low__h2-b3-short-funny-ultralight-hiking": [
+  "gpt-6-luna",
+  "gpt-6.1-terra",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "gemini-4-neon__low__h2-b1-medium-thoughtful-ultralight-hiking": [
+  "claude-haiku-5-5",
+  "claude-sonnet-5-6",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gpt-6.3-astra__low__h2-b2-medium-funny-trail-running": [
+  "claude-haiku-5-5",
+  "claude-opus-5-6",
+  "deepseek-v4p1-flash-1214"
+ ],
+ "claude-opus-5-6__low__h1-b2-short-funny-urban-running": [
+  "gemini-helium",
+  "gemini-4-neon",
+  "gpt-6-luna"
+ ],
+ "qwen3p8-2p4t-a95b__low__h2-b1-medium-thoughtful-trail-running": [
+  "gemini-4-argon",
+  "gpt-6.1-terra",
+  "claude-sonnet-5-6"
+ ],
+ "gpt-6.2-sol__low__h0-b2-long-thoughtful-ultralight-hiking": [
+  "claude-opus-5-6",
+  "gemini-4-argon",
+  "qwen3p8-2p4t-a95b"
+ ],
+ "gemini-4-neon__low__h2-b2-medium-funny-urban-running": [
+  "gpt-6-luna",
+  "claude-opus-5-6",
+  "claude-sonnet-5-6"
+ ]
+}

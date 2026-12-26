@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 98,
+  "output_tokens": 36,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000556,
+  "finish_reason": "stop",
+  "seconds": 1.3,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\n  \"reader\": \"not stated\",\n  \"must\": [\"Write about windshell jackets for ultralight hiking.\"],\n  \"avoid\": []\n}"
+}

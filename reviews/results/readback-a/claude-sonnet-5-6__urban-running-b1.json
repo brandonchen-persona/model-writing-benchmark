@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 139,
+  "output_tokens": 46,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000738,
+  "finish_reason": "stop",
+  "seconds": 1.1,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Be about windshell jackets for running in the city\"], \"avoid\": [\"not stated\"]}"
+}

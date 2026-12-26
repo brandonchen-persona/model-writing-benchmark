@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4005,
+  "output_tokens": 1758,
+  "reasoning_tokens": 942,
+  "cost_usd": 0.00128,
+  "finish_reason": "stop",
+  "seconds": 7.4,
+  "prompt_sha": "24dbce00c042f39b",
+  "piece": "gemini-helium__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Slightly air-permeable nylon lets warm vapor escape slowly instead of pooling cold condensation along your arms and back.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"The shell holds almost no warmth alone, so resting long on an exposed pass still leaves you cold.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Tighter calendered fabrics block most wind, yet they turn clammy fast when you hike up a sheltered switchback.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it home for short walks in windless timber or trips where constant rain demands a hard shell. Carry it on high alpine traverses and windy shoulder-season routes where dry cold outlasts the brief storms.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Weighing roughly 40 to 110 grams, this thin nylon layer folds into a side pocket until the air turns sharp.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Low branches tear fragile 7-denier panels easily, leaving ragged rips that demand careful tape repairs in camp.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Pull it on early, before your baselayer cools, because keeping existing warmth works better than waiting until you shiver.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

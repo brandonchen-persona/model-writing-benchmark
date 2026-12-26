@@ -1,0 +1,20 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 296,
+  "output_tokens": 373,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000216,
+  "finish_reason": "stop",
+  "seconds": 3.8,
+  "prompt_sha": "16a076f273a54383",
+  "writer": "claude-haiku-5-5",
+  "writer_level": "low",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Your after-work run starts in daylight, dies at the first red light, and ends in the dark with a wind chill that seems personal. You need something that blocks the breeze without turning you into a sauna by the second mile. A windshell, the thin nylon jacket that weighs about as much as a good opinion, sits between a singlet and a full winter shell and handles most of that middle ground.\n\nIt does one job well: it stops wind cold, sheds light drizzle, and packs down small enough to vanish into a hip pocket. Its breathability is modest, so it works best when the temperature sits in the forties and fifties and you are moving steadily. It cannot keep you dry in a real downpour, and it will not warm you while you stand waiting for the walk signal, so keep the stops short or your core will remind you about it.\n\nChoose one with a hem you can cinch, reflective panels that catch headlights, and a zip pocket big enough for a key and a card. Carry it tied around your waist once the temperature climbs, and wear it when the wind picks up, since a jacket you left at home is only a very light rucksack. Unzip it at the first hill, and take it off before you get cold, not after."
+}

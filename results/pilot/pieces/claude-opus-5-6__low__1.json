@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 291,
+  "output_tokens": 347,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.008104,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "112a6bbb01c343ec",
+  "writer": "claude-opus-5-6",
+  "writer_level": "low",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "The first cold morning you ride in, you will dress for the front doorstep, and by the second set of lights you will be a boil-in-the-bag dinner. Dress for ten minutes into the ride instead, which means setting off slightly chilly and slightly resentful. A windshell, a thin unpadded jacket, goes over a wicking base layer, with a light fleece between them once winter gets serious.\n\nIt blocks the wind you create by moving, yet lets out more sweat than most rain jackets. It adds little warmth by itself, and though many shrug off drizzle, steady rain will win before you reach the bike racks. For proper downpours, pack a waterproof, or arrive pre-showered.\n\nChoose one with a long back, a full zip, reflective details and room for a fleece, but not enough spare fabric to qualify as a spinnaker. Most squash to roughly the size of an apple, so carry it unless the whole day, including the ride home, looks warm. Unzip before climbs, zip up before descents, and hang it to dry at work, ideally not on a colleague's chair."
+}

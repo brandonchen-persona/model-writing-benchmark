@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 5025,
+  "output_tokens": 1172,
+  "reasoning_tokens": 421,
+  "cost_usd": 0.02177,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "62223eb0ae75639e",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is a thin jacket that cuts the wind without adding much warmth of its own.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"If you run without a pack, decide where the jacket will go once you\u2019re warm enough to take it off.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"For the months when we run after dark, reflective details on the jacket can help drivers spot you in their headlights.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"It\u2019s worth wearing on evenings when you\u2019d be happy running in a shirt if only the wind would drop.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A windshell may shed a little drizzle, but it won\u2019t keep you dry in steady rain.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Those swings make it hard to judge what to wear for even a few miles around the neighborhood.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A shell you carried for most of the run can feel particularly welcome on that walk.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Those swings make it hard to judge what to wear for even a few miles around the neighborhood.\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2599,
+  "output_tokens": 517,
+  "reasoning_tokens": 85,
+  "cost_usd": 0.005184,
+  "finish_reason": "stop",
+  "seconds": 6.7,
+  "prompt_sha": "d134820f24f1e268",
+  "piece": "gemini-4-neon__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Pull the zipper down before a long climb to vent heat\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Running through a city in the colder months\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"long red lights force you to stand still in damp clothes\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"fold the shell into its own chest pocket and carry it in your hand\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"slows the wind enough to keep your core temperature steady\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Running through a city in the colder months exposes you to sudden, unforgiving shifts in the air.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell occupies the narrow, quiet space between those two failures.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"slows the wind enough to keep your core temperature steady on open bridges\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Running through a city in the colder months exposes you to sudden, unforgiving shifts in the air.\"}]}"
+}

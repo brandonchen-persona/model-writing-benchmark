@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 203,
+  "output_tokens": 108,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.001486,
+  "finish_reason": "stop",
+  "seconds": 1.1,
+  "prompt_sha": "3ba7e58e4edd9cbc",
+  "text": "{\"reader\": \"Members of a neighborhood running group (and visitors to its website) who mostly run a few miles on city streets on weekday evenings after work, often in the dark for half the year, stopping and starting at traffic lights\", \"must\": [\"Be about windshell jackets for running in the city\"], \"avoid\": [\"not stated\"]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2035,
+  "output_tokens": 791,
+  "reasoning_tokens": 510,
+  "cost_usd": 0.000599,
+  "finish_reason": "stop",
+  "seconds": 5.5,
+  "prompt_sha": "bba98585db94617a",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "gpt-6-luna",
+  "variant": "shuffled",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cPut it on before you shiver, unzip before you steam\u201d\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"\u201cA windshell fills that gap\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cdebate the hood among yourselves\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cSkip it on warm, sheltered loops, but pack it for ridges and chilly starts\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cusually breathes better than your waterproof\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cYou climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cthree fossilised emergency gels\u201d\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":true,\"quote\":\"\u201cSkip it on warm, sheltered loops, but pack it for ridges and chilly starts\u201d\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":true,\"quote\":\"\u201cYou climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\u201d\"}]}"
+}

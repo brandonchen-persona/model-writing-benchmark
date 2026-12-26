@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3307,
+  "output_tokens": 970,
+  "reasoning_tokens": 499,
+  "cost_usd": 0.000816,
+  "finish_reason": "stop",
+  "seconds": 10.4,
+  "prompt_sha": "7019e2a446dff3de",
+  "piece": "claude-opus-5-6__low__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin, unlined jacket made to block most of the wind while adding very little warmth of its own.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"If you carry no pack, the simplest fix is to tie the jacket around your waist by the sleeves, with a double knot.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Do this on the sidewalk, well back from the curb, rather than while crossing or weaving past people.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If you are comfortable standing outside in your running shirt beforehand, you can probably leave the jacket at home.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"As a rough guide, it earns its place on a breezy evening between about 40 and 55 degrees Fahrenheit, particularly if your route crosses a bridge.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A full zipper makes it easier to take off on the move, while a half zipper saves a little bulk.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A minute's wait in a damp shirt can undo the comfort of the previous half mile.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

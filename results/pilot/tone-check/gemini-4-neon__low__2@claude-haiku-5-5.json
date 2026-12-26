@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3938,
+  "output_tokens": 1830,
+  "reasoning_tokens": 1110,
+  "cost_usd": 0.001309,
+  "finish_reason": "stop",
+  "seconds": 7.7,
+  "prompt_sha": "c437277dd0960113",
+  "piece": "gemini-4-neon__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"The fabric will still soak through quickly in steady rain, leaving you heavy and cold blocks from home.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"On dry, uncertain mornings, you can fold the shell into its own chest pocket and carry it in your hand.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A factory DWR coating sheds light mist and passing splashes from wet asphalt for a short time.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If the forecast threatens rain, leave the windshell on its hook and accept the weight of a true rain jacket.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"In freezing temperatures, it slows the chill rather than stopping it completely.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A windshell occupies the narrow, quiet space between those two failures.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell occupies the narrow, quiet space between those two failures.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

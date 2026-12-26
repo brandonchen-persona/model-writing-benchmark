@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2610,
+  "output_tokens": 2583,
+  "reasoning_tokens": 1766,
+  "cost_usd": 0.046575,
+  "finish_reason": "stop",
+  "seconds": 24.7,
+  "prompt_sha": "8a49052023d4e715",
+  "piece": "gpt-6-luna__low__2",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Pedaling raises your temperature, while waiting at lights lets damp clothing cool against your skin.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell sits over your insulating layer, cutting much of the airflow without adding much bulk.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Choose a shell that fits over your usual layers without pulling across your shoulders when you reach for the bars.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 3,\n      \"quote\": \"Stow it in a bag or jersey pocket if your route shifts between sheltered streets and open roads.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"Most windshells resist a brief sprinkle, yet prolonged rain can soak through and chill your clothes.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Put it on before you feel chilled, then vent early as your effort rises.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"Treat it as a controllable outer layer, not a substitute for insulation or dependable rain protection.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"none\",\n    \"score\": 1\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

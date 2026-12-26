@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 144,
+  "output_tokens": 45,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000738,
+  "finish_reason": "stop",
+  "seconds": 1.0,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about layering with a windshell jacket for bike commuting\"], \"avoid\": []}"
+}

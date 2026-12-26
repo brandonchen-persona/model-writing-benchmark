@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3970,
+  "output_tokens": 2009,
+  "reasoning_tokens": 1228,
+  "cost_usd": 0.001401,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "ffe76236c1f0a24e",
+  "piece": "gemini-3.8-flash__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"relying on tight nylon to keep dawn frost from penetrating to your skin\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose a shell with an unlined collar that seals against the neck without chafing raw skin.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Pack it down into a jersey pocket or pannier corner when the afternoon brings higher temperatures.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"On cold rides, use the front zipper on flat stretches to vent heat before perspiration builds inside the sleeves.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"the light fabric saturates after ten minutes of steady downpour\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Morning air cuts through knitted sweaters and fleece, chilling sweat against your ribs while traffic presses close.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A thin windshell jacket sits between these two failures\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"relying on tight nylon to keep dawn frost from penetrating to your skin\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

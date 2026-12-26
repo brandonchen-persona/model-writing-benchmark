@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "medium",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 740,
+  "output_tokens": 3749,
+  "reasoning_tokens": 3402,
+  "cost_usd": 0.014614,
+  "finish_reason": "stop",
+  "seconds": 23.4,
+  "prompt_sha": "d62e82f9940c607b",
+  "writer": "gemini-3.8-flash",
+  "writer_level": "medium",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "High exposed passes subject the body to freezing air moving faster than your legs can generate heat. A standard rain jacket traps your sweat during hard climbing, leaving your base layer soaked against your skin. Hiking without protection strips your core warmth away within minutes of leaving the shelter of the forest. A windshell weighs only two or three ounces and fits directly between these two failures. It packs down small enough to rest in an exterior pocket for quick deployment when the trees thin out. You pull it over your damp shirt before the shivering sets in.\n\nThe tightly woven nylon blocks enough moving air to stop convective heat loss while still letting internal vapor escape. This controlled breathability keeps you from soaking your clothes from the inside during steep, strenuous ascents. A light water-repellent coating sheds brief mist or twenty minutes of cold sleet without issue. It cannot keep out steady rain, and continuous precipitation will soak through the weave within a short time. The delicate fabric also offers little defense against dense brush or sharp granite edges. You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\n\nWhen selecting a windshell, look for air permeability measured near thirty to forty cubic feet per minute. Fabrics with lower ratings trap excessive humidity, functioning almost like non-breathable plastic sheets during hard exertion. Leave the garment behind on warm lowland routes where heavy rain gear handles the rare cold blow. Carry it across shoulder seasons or barren alpine plateaus where wind represents the primary threat to your warmth. Put the jacket on early, before the chill reaches your chest, and adjust the front zipper to vent excess heat. Pair it over a thin fleece in freezing gusts to protect the fragile boundary of warmth your body creates."
+}

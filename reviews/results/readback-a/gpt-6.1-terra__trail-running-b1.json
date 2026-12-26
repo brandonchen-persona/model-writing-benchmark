@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 96,
+  "output_tokens": 163,
+  "reasoning_tokens": 129,
+  "cost_usd": 0.000911,
+  "finish_reason": "stop",
+  "seconds": 4.3,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\"reader\":\"People interested in windshell jackets for trail running\",\"must\":[\"Write about windshell jackets for trail running.\"],\"avoid\":[]}"
+}

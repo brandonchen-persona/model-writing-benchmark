@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2133,
+  "output_tokens": 1977,
+  "reasoning_tokens": 1481,
+  "cost_usd": 0.036054,
+  "finish_reason": "stop",
+  "seconds": 19.3,
+  "prompt_sha": "fc0f58349484865b",
+  "piece": "gpt-6.1-terra__high__1",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a lightweight outer layer that blocks wind without turning your commute into a full expedition.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Wear it over a moisture-wicking base layer, adding a warm midlayer when winter shows up uninvited.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Breathability varies, though, so hard pedaling can still leave you damp enough to appreciate those new showers.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Start slightly cool, then adjust the zip or take the shell off before you become your own personal sauna.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A windshell adds little insulation and may shrug off a brief sprinkle, but it is not a substitute for a warm layer or a waterproof rain jacket.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Choose one with room for layers, sleeves long enough in your riding position, and reflective details for dark commutes.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"Your first ride to work can start chilly and end with you steaming gently beside the new bike racks.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

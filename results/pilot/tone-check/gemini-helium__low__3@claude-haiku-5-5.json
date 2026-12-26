@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5087,
+  "output_tokens": 2409,
+  "reasoning_tokens": 1545,
+  "cost_usd": 0.001713,
+  "finish_reason": "stop",
+  "seconds": 9.9,
+  "prompt_sha": "60d57151f18561a8",
+  "piece": "gemini-helium__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Think of a windshell as an unlined outer layer that cuts the chill over whatever you wear underneath.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Starting out slightly cool for the first five minutes helps prevent overheating halfway to the office.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You can wear ordinary work trousers underneath, or ride in sports clothes and use the office showers.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Unzipping the shell partway, easing off on the last mile, and changing damp layers on arrival keeps you comfortable.\"}, {\"id\": \"C5\", \"score\": 3, \"quote\": \"Knowing the limits of a windshell helps you avoid an uncomfortable surprise on a rough morning.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"In deep cold, a thin shell adds no real warmth and relies on insulating layers underneath.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Building your commute around adaptable layers saves money and keeps your wardrobe simple all year.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"A simple windshell gives you room to adjust along the way.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"In deep cold, a thin shell adds no real warmth and relies on insulating layers underneath.\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Everyday layers you already own work well when combined with a little planning.\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2112,
+  "output_tokens": 2550,
+  "reasoning_tokens": 2130,
+  "cost_usd": 0.001847,
+  "finish_reason": "stop",
+  "seconds": 10.2,
+  "prompt_sha": "73ff3b41fcabcfb6",
+  "piece": "gpt-6.1-terra__low__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a lightweight outer layer that takes the edge off moving air without turning you into a portable sauna.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Most resist a little drizzle, but they aren\u2019t waterproof rain jackets and won\u2019t keep you dry in a downpour.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"After work, a few miles through the city can feel colder than the forecast promised, especially when every traffic light insists on a meeting.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Pack the jacket if conditions might change, or leave it home on a warm, calm evening.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"They also add little insulation, so standing at a long red light can still get chilly.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Zip it up when the wind bites and open it as you warm up\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"a winter coat feels like an apology to your laundry basket\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

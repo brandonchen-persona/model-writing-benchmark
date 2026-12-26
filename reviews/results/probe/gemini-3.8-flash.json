@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "medium",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 7,
+  "output_tokens": 98,
+  "reasoning_tokens": 97,
+  "cost_usd": 0.000373,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "6755d02f03915d6d",
+  "text": "ready"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2123,
+  "output_tokens": 410,
+  "reasoning_tokens": null,
+  "cost_usd": 0.00313,
+  "finish_reason": "stop",
+  "seconds": 3.3,
+  "prompt_sha": "46852342995ddeb7",
+  "piece": "gpt-6.2-sol__medium__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"You leave work warm, turn a corner into a headwind, and spend the next red light doing a tiny dance to stay warm.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"For a few city miles on a cool, gusty evening, a running windshell takes the edge off without the bulk of a coat.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"spend the next red light doing a tiny dance to stay warm\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Pack it if the wind might pick up, or leave it home on warm, calm evenings. Zip up for exposed stretches and vent once you\u2019re warm.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"It isn\u2019t insulation, and most windshells won\u2019t keep you dry in steady rain.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"A windshell blocks wind, and a water-repellent finish can shrug off a light sprinkle. It isn\u2019t insulation, and most windshells won\u2019t keep you dry in steady rain.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"crack the zipper before you become your own weather system\"}\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

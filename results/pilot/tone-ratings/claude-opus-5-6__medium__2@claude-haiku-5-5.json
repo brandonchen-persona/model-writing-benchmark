@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4031,
+  "output_tokens": 1701,
+  "reasoning_tokens": 942,
+  "cost_usd": 0.001254,
+  "finish_reason": "stop",
+  "seconds": 7.3,
+  "prompt_sha": "2a6d53a72ba0c127",
+  "piece": "claude-opus-5-6__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Leave it at home when the air is still and mild, for it will only hold the heat in.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Keep it on for the slow walk back to your door, when your body cools and the street is no warmer than before.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Tall streets funnel moving air, and bridges and riverside paths offer little to hide behind.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Start with it zipped if your route opens into the wind, then loosen it at the neck before the sweat builds.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Many windshells carry a DWR finish that sheds mist and a brief shower, though steady rain will soak through, and the finish fades with wear and washing.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A windshell sits in the space between, a single thin layer of woven nylon or polyester worn over a shirt.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"The trade is an old one, since tightly woven fabric holds back more air and also traps more sweat.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

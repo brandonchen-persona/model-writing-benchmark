@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4005,
+  "output_tokens": 762,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000781,
+  "finish_reason": "stop",
+  "seconds": 2.7,
+  "prompt_sha": "ba3f3e4a1863b2b8",
+  "piece": "claude-sonnet-5-6__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"It slows the wind at your chest and arms while adding little bulk or warmth of its own.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A thin windshell belongs in that uneasy space, worn over a jersey, a T-shirt or a light wool base layer.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Reach forward as if for the handlebars when you try it on, and check that it still covers your wrists and lower back.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Carry it when morning and evening differ sharply, and leave it behind when the day is warm and still.\"}, {\"id\": \"C5\", \"score\": 1, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"In steady rain the cloth will soak or leak, and you will need a true rain jacket.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It cannot keep you warm through a bitter dawn on its own, least of all while you wait at a long red light.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"The ride to work often begins in the cold, before the streets have given up the night.\"}], \"tone\": {\"thoughtful\": 3, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

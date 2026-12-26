@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3934,
+  "output_tokens": 1335,
+  "reasoning_tokens": 598,
+  "cost_usd": 0.021218,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "dfd5e6bb2a0e3cf1",
+  "piece": "gpt-6.1-terra__medium__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Wear it over a jersey or a thin wool layer, with warmer insulation underneath on colder days.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Wear it over a jersey or a thin wool layer, with warmer insulation underneath on colder days.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Wear it over a jersey or a thin wool layer\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"look for reflective details if you ride in darkness\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some fabrics shed light drizzle, but sustained rain will eventually pass through without a waterproof membrane.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The layers beneath it hold warmth, while the shell reduces the cooling effect of wind.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A thick coat may feel reassuring at the door, then become oppressive as your effort builds.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"The layers beneath it hold warmth, while the shell reduces the cooling effect of wind.\"}]}"
+}

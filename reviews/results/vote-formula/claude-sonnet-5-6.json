@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "medium",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 1571,
+  "output_tokens": 706,
+  "reasoning_tokens": 377,
+  "cost_usd": 0.010202,
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\": \"yes\", \"reason\": \"Formulaic writing noticeably weakens a piece even when it is clear, accurate and on brief, and pieces written with no style guide currently have little to catch it, which outweighs some double counting at a modest weight.\", \"new_wording\": \"**Not formulaic.** The wording and moves are chosen for this subject and point rather than filled in from stock patterns, such as generic openings, announcing what comes next, automatic closing lines, contrasts set up only to be knocked down, or phrases that would fit almost any product. Judge how much the patterns affect the reading, not whether a single one appears, and do not penalize a conventional move that does real work. Do not score audience fit (C3), usefulness to the reader (C4), tone (C5) or padding and order (C7) again.\\n1: formula dominates the piece. 3: several stock patterns that a reader would notice, among otherwise specific writing. 5: no noticeable formula.\", \"weight\": 8, \"brief_line\": \"yes\"}"
+}

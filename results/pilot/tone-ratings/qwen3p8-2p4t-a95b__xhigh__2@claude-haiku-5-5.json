@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3924,
+  "output_tokens": 2080,
+  "reasoning_tokens": 1343,
+  "cost_usd": 0.001432,
+  "finish_reason": "stop",
+  "seconds": 7.7,
+  "prompt_sha": "0a02af7c952fb122",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell is meant to sit over your layers and slow that moving air without adding much weight.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose a windshell with enough room to move over a midlayer without tearing seams at the shoulders.\"}, {\"id\": \"C3\", \"score\": 2, \"quote\": \"Choose a windshell with enough room to move over a midlayer without tearing seams at the shoulders.\"}, {\"id\": \"C4\", \"score\": 2, \"quote\": \"If your commute is short and dry, a small stuff pocket may be enough to keep it folded out of the way.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent face sheds light spray, but it will not carry you through heavy rain or sustained wet conditions.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It remains a thin piece of the layering plan, not a substitute for wet or bitter days.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"It offers little once rain reaches seams or spray rises from a passing wheel.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

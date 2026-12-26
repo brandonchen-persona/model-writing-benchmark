@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 3355,
+  "output_tokens": 675,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.01346,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "6912147c7d858958",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\":\"C1\",\"score\":4,\"quote\":\"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"},\n    {\"id\":\"C2\",\"score\":4,\"quote\":\"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"},\n    {\"id\":\"C3\",\"score\":4,\"quote\":\"A middle layer, such as a sweatshirt or a fleece, adds warmth when the air is cold.\"},\n    {\"id\":\"C4\",\"score\":5,\"quote\":\"Leave it at home on dry, mild days when one long-sleeved top would be enough, and on days of steady rain, when you will need something else. Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"},\n    {\"id\":\"C6\",\"score\":3,\"quote\":\"A base layer sits against your skin and moves sweat away from it. ... The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},\n    {\"id\":\"C7\",\"score\":3,\"quote\":\"Riding to work for the first time raises a simple problem. ... A shell you never bother to carry does nothing, so decide the night before rather than in the hallway.\"},\n    {\"id\":\"C8\",\"score\":4,\"quote\":\"Riding to work for the first time raises a simple problem. ... Test it in the riding position and check that the hem does not ride up.\"}\n  ],\n  \"tone\":{\"name\":\"thoughtful\",\"score\":4},\n  \"checks\":[\n    {\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},\n    {\"id\":\"R17\",\"broken\":true,\"quote\":\"a light jacket that stops wind and sheds light rain. ... A base layer sits against your skin and moves sweat away from it. ... The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},\n    {\"id\":\"R18\",\"broken\":true,\"quote\":\"Riding to work for the first time raises a simple problem. ... It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"}\n  ]\n}"
+}

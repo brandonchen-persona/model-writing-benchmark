@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2678,
+  "output_tokens": 516,
+  "reasoning_tokens": 77,
+  "cost_usd": 0.005258,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "f98634e273b3c9ff",
+  "piece": "claude-opus-5-6__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Start with it zipped if your route opens into the wind, then loosen it at the neck before the sweat builds.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell sits in the space between, a single thin layer of woven nylon or polyester worn over a shirt.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"when you stop at a long red light\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Most fold small enough for a pocket or a waist belt, so carrying one costs little on a day when the forecast is uncertain.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Leave it at home when the air is still and mild, for it will only hold the heat in.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The trade is an old one\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"turn a corner and meet the wind coming hard between the buildings\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"you will probably end up wet inside whichever fabric you chose\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"The trade is an old one\"}]}"
+}

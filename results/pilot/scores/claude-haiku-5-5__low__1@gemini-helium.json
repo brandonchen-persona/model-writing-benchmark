@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2201,
+  "output_tokens": 1795,
+  "reasoning_tokens": 1451,
+  "cost_usd": 0.016764,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "c5ee8a8db4f5d303",
+  "piece": "claude-haiku-5-5__low__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Unzip it at the first hill, and take it off before you get cold, not after.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Your after-work run starts in daylight, dies at the first red light, and ends in the dark with a wind chill that seems personal.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Choose one with a hem you can cinch, reflective panels that catch headlights, and a zip pocket big enough for a key and a card.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it tied around your waist once the temperature climbs, and wear it when the wind picks up\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"take it off before you get cold, not after.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"It does one job well: it stops wind cold, sheds light drizzle, and packs down small enough to vanish into a hip pocket.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"A windshell, the thin nylon jacket that weighs about as much as a good opinion\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

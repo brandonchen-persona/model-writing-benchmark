@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3642,
+  "output_tokens": 567,
+  "reasoning_tokens": 50,
+  "cost_usd": 0.006477,
+  "finish_reason": "stop",
+  "seconds": 85.1,
+  "prompt_sha": "cbe434578891985e",
+  "piece": "gemini-4-argon__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"When you reach a long red light on a windy corner, zip it up to your chin to hold onto your heat until the traffic clears.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"If a jacket has no stow pocket, you can tie the sleeves around your waist\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"waiting for the walk sign at a wide avenue\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If you feel a real chill standing still on the sidewalk, put the shell on for the walk to the meeting spot and the first mile.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"This stop-and-start rhythm makes dressing for a four-mile loop on city streets harder than dressing for an open road where your effort stays even.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The windshell earns its place on those breezier nights when the air feels sharp on the avenues and you know you will hit six red lights.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"This stop-and-start rhythm makes dressing for a four-mile loop on city streets harder than dressing for an open road where your effort stays even.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Evening runs through the neighborhood bring a specific set of temperature problems.\"}]}"
+}

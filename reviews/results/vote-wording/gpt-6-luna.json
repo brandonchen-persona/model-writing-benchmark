@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "medium",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 303,
+  "output_tokens": 73,
+  "reasoning_tokens": 31,
+  "cost_usd": 6.7e-05,
+  "finish_reason": "stop",
+  "seconds": 3.1,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\":\"B\",\"reason\":\"It judges the overall reader-facing effect rather than encouraging a tally of patterns, and clarifies that a familiar phrase is not automatically a flaw.\"}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3382,
+  "output_tokens": 949,
+  "reasoning_tokens": 481,
+  "cost_usd": 0.000813,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "ed453773f18faa14",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cA windshell is a thin jacket that blocks wind\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cThose details only work when light reaches them, so pair them with a small clip-on light and your own care at every crossing.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cPut it back on at the next long light if the wait leaves you cool.\u201d\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"\u201cIf you still feel too warm, take it off and tie it around your waist by the sleeves.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cThat matters at traffic lights, when you stop sweating but still stand in moving air.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cA windshell handles those moments without the bulk of a warmer jacket, and it leaves your arms free to swing.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cFor city running, the useful job of a windshell is to keep the breeze from carrying heat away when your effort drops.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cIf the forecast says a warm evening with little wind, leave the windshell at home.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

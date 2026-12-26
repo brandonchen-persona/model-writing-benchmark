@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2512,
+  "output_tokens": 1017,
+  "reasoning_tokens": 514,
+  "cost_usd": 0.00076,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "6b27758486d8b49a",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A heavy thermal jacket traps moisture against your chest until the chill penetrates deeper than before.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell offers a thin barrier of tightly woven nylon to blunt the draft without holding sweat.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Choose a model cut close enough to your torso to prevent constant flapping against your ribs.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"When city skies clear and the air stills, pack the jacket down and carry it in your palm or waist belt.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"Prolonged rain will soak through the seams within minutes, as water-repellent coatings quickly surrender to steady downpours.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Winter dusk turns city streets into cold corridors where wind gathers force between high walls.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Winter dusk turns city streets into cold corridors where wind gathers force between high walls.\"}],\"tone\":{\"name\":\"somber\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A windshell offers a thin barrier of tightly woven nylon to blunt the draft without holding sweat. Prolonged rain will soak through the seams within minutes, as water-repellent coatings quickly surrender to steady downpours.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A heavy thermal jacket traps moisture against your chest until the chill penetrates deeper than before.\"}]}"
+}

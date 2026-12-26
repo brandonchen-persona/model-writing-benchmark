@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4007,
+  "output_tokens": 1208,
+  "reasoning_tokens": 430,
+  "cost_usd": 0.020094,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "3a4accb3520e1240",
+  "piece": "gpt-6.1-terra__low__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Your pace may fall on uneven ground, and the warmth you counted on can disappear before you reach the descent.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"On a mild, sheltered route close to home, you may choose to leave the jacket behind.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A front zip lets you release heat before your clothing becomes too wet\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"A hood, secure cuffs and a hem adjustment can reduce drafts, though each feature adds some weight or bulk. Check the forecast and consider the exposure, distance and consequences of an unexpected stop before deciding what to carry.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some jackets shed light drizzle for a short time, but they are not substitutes for waterproof shells in sustained rain.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It also has limits that matter when the forecast turns severe or help is far away.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"add warmer or waterproof layers when conditions demand them\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"It also has limits that matter when the forecast turns severe or help is far away.\"}]}"
+}

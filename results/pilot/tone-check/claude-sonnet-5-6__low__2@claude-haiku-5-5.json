@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3931,
+  "output_tokens": 1538,
+  "reasoning_tokens": 782,
+  "cost_usd": 0.001162,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "6f6d2500bc6ac62f",
+  "piece": "claude-sonnet-5-6__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell is a thin woven layer made for this narrow trouble. It sits over a running top and slows the moving air before it can strip away the warmth you have made.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it when the route ends somewhere exposed or the evening is turning colder, folded into its pocket or tied at your waist.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"At the long red light, you stand with sweat cooling on your back and little to do but wait.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"On a climb up the bridge ramp, the inside may turn clammy against your forearms.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A water-repellent finish can shed light drizzle for a while, but steady rain will eventually soak through.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Loose fabric will snap and rustle in every gust, a small sound that grows wearing over several miles.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"The cold in a city often arrives from one side, at the corner where the buildings stop sheltering you.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

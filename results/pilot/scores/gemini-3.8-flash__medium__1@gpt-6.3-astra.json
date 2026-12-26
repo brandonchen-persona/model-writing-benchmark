@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2038,
+  "output_tokens": 299,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.028264,
+  "finish_reason": "stop",
+  "seconds": 4.6,
+  "prompt_sha": "d8fe500110aaf723",
+  "piece": "gemini-3.8-flash__medium__1",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"The secret to skipping sweat-soaked misery in our new showers is the humble, tissue-thin windshell jacket.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Worn over a light sweater, it acts as a personal windshield without boiling you alive.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"You pedal into the brisk morning feeling like an arctic explorer, only to arrive at work looking like a boiled lobster.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"It also lacks insulation, meaning a subzero January commute definitely requires a fleece layer underneath.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"However, it is purely windproof rather than waterproof, so sudden downpours will still turn you into a sponge.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It punches freezing headwinds in the nose, turning a brutal crosswind into a cozy personal microclimate.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"The secret to skipping sweat-soaked misery in our new showers is the humble, tissue-thin windshell jacket.\"}],\"tone\":{\"name\":\"funny\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

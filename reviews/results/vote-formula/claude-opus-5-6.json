@@ -1,0 +1,13 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "medium",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 1571,
+  "output_tokens": 623,
+  "reasoning_tokens": 247,
+  "cost_usd": 0.018744,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\": \"yes\", \"reason\": \"Stock phrasing is a real quality fault that C1 to C7 do not capture, and without this criterion it goes largely unscored in pieces written with no style guide, so a modest weight is worth some double counting.\", \"new_wording\": \"C8. Not formulaic. The wording and shape of the piece seem chosen for this subject, not assembled from stock patterns such as generic openings, announcing what comes next, tidy closing lines, contrasts set up to be knocked down, or phrases that could describe any product. Judge the effect on a reader across the whole piece, not a count of patterns: one familiar phrase that does useful work is not a fault. Do not lower the score for a structure the brief required, or only because a style guide rule was broken. Do not count audience fit (C3), tone (C5) or padding (C7) again. 1: stock patterns shape most of the piece, and much of it could be about any product. 3: several stock patterns are noticeable, but much of the writing is specific to the subject. 5: no stock pattern distracts the reader, and the writing is specific throughout.\", \"weight\": 8, \"brief_line\": \"yes\"}"
+}

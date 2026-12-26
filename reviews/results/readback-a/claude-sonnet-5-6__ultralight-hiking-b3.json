@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 478,
+  "output_tokens": 402,
+  "reasoning_tokens": 27,
+  "cost_usd": 0.004976,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "cf98d9b6116bf77b",
+  "text": "{\"reader\": \"Members of an ultralight hiking forum who walk multi-day routes, weigh every item they carry, and mostly already pack a rain jacket and a warm insulated layer.\", \"must\": [\"Be a forum post about windshell jackets for ultralight hiking\", \"Compare a windshell with the rain jacket and insulated layer already carried, and say what advantage it offers, if any\", \"Set its weight against the use it gets over several days\", \"Cover wearing it while moving, at rest stops and in camp\", \"Be honest about its limits, including rain, little warmth on its own and wear under a pack\", \"Help the reader decide whether to carry one or leave it at home\", \"Deliver everything the brief asks for\", \"Be understandable on the first reading\", \"Give these readers something worth their time\", \"Make every part earn its place\", \"Use words, examples and assumed knowledge that suit these readers\", \"Hold the requested tone naturally\", \"Read as written for these readers\"], \"avoid\": [\"Inventing figures\", \"Explaining ultralight basics\", \"Naming brands\", \"False, invented or overstated claims\", \"Padding\", \"Reading as if written from a formula\"]}"
+}

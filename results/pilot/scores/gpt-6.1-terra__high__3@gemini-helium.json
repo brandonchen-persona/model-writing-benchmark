@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 3414,
+  "output_tokens": 1890,
+  "reasoning_tokens": 1348,
+  "cost_usd": 0.019296,
+  "finish_reason": "stop",
+  "seconds": 10.6,
+  "prompt_sha": "be06a8b82ddd5cfb",
+  "piece": "gpt-6.1-terra__high__3",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"The fabric slows the wind, so moving air takes less warmth from the layers and skin underneath.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is not a raincoat, and it will not keep you dry in steady rain.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"After the run, put it back on if needed while you walk home or stand outside talking with the group.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"You can tie the sleeves around your waist, making the knot snug enough to keep the jacket clear of your legs.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some fabrics shed a brief shower, but water can soak through, and seams or openings can let it in.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"For a few miles after work, the decision depends on the conditions and how quickly you warm up.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"If you do not carry a pack, look for a secure way to hold it that will not distract you.\"}], \"tone\": {\"name\": \"none\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

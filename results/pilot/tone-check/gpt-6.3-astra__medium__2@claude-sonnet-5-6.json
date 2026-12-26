@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3907,
+  "output_tokens": 984,
+  "reasoning_tokens": 353,
+  "cost_usd": 0.017654,
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "prompt_sha": "3221a56a2fc0d835",
+  "piece": "gpt-6.3-astra__medium__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"The tightly woven fabric slows the passage of air, so the wind carries less heat away from your skin.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A thin windshell fits over your usual running shirt and cuts the wind on exposed stretches.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"A heavier top might leave you too warm on the sheltered streets that make up most of your route.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"On colder nights, put it on just before you leave the shelter of the buildings, while you still have some warmth to keep.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"steady rain will work its way through most windshells\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The thin fabric provides little insulation if an injury leaves you walking the last few miles home.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"It earns its place on routes where you have little choice\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

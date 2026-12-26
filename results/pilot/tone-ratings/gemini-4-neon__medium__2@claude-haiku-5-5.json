@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3977,
+  "output_tokens": 1736,
+  "reasoning_tokens": 962,
+  "cost_usd": 0.001266,
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "prompt_sha": "f0f530ec7a50b5be",
+  "piece": "gemini-4-neon__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Cold air hitting a damp shirt at the top of a climb drains body heat quickly.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A full rain shell often traps too much moisture during steady movement, leaving you soaked from the inside.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Pack the jacket in your vest whenever the forecast calls for strong gusts or a sharp drop in temperature.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"check the air permeability rather than chasing the lowest possible weight on a scale.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Most windshells shed light mist or brief snow flurries thanks to a DWR coating applied to the face fabric.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Tear resistance is another real limit, since sharp brush and granite scrapes can split ultralight nylon without warning.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell occupies the narrow margin between those two outcomes.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"the moment the trees thin out and the ridge opens\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Sustained rain will soak through the weave within minutes\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

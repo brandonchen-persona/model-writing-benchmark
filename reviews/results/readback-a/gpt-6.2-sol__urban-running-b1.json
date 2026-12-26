@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 98,
+  "output_tokens": 36,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000556,
+  "finish_reason": "stop",
+  "seconds": 1.1,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\n  \"reader\": \"not stated\",\n  \"must\": [\"Write about windshell jackets for running in the city.\"],\n  \"avoid\": []\n}"
+}

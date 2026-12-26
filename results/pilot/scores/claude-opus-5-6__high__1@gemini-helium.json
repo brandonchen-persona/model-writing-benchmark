@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2142,
+  "output_tokens": 1396,
+  "reasoning_tokens": 1023,
+  "cost_usd": 0.013683,
+  "finish_reason": "stop",
+  "seconds": 8.5,
+  "prompt_sha": "994094a0fe24094f",
+  "piece": "claude-opus-5-6__high__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"You dress for the first cold mile, regret it by the second, then meet a red light on a windy corner and reconsider.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Choose a breathable one with a long zip, reflective details and no flapping, then add a light, because drivers can't admire what they can't see.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Run hard on a mild night and you'll still get clammy, because no fabric can reason with someone chasing a green light.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"Stuff it in a pocket on breezy evenings, and leave it home when it's warm or properly pouring. Unzip before you boil, then zip up at red lights with whatever dignity remains.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"It shrugs off drizzle, but real rain gets through with little argument, and it has no insulation.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Every stop turns a human furnace into a damp person standing in a draft.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"A windshell, the uninsulated jacket that resembles an ambitious sandwich bag, was made for this indecision.\"}], \"tone\": {\"name\": \"funny\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

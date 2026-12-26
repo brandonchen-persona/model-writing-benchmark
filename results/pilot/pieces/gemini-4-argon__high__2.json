@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-argon",
+  "level": "high",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 776,
+  "output_tokens": 5751,
+  "reasoning_tokens": 5381,
+  "cost_usd": 0.118124,
+  "finish_reason": "stop",
+  "seconds": 69.7,
+  "prompt_sha": "b843eabe262153e5",
+  "writer": "gemini-4-argon",
+  "writer_level": "high",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Sweat cools rapidly when you climb out of the trees onto an exposed ridgeline. That sudden chill drains your body heat and stiffens your muscles before the descent even begins. Pulling on a waterproof hardshell traps your own sweat inside, leaving you just as cold and wet from within. Staying in a damp base layer leaves your core exposed to the steady bite of the wind. A windshell occupies the narrow space between overheating in a rain jacket and shivering in a shirt. The garment is a thin layer of tightly woven nylon or polyester that slows heat loss while letting vapor escape.\n\nThe fabric blocks most of the wind, preserving a quiet microclimate of warm air against your skin. A slight draft still passes through the weave, which prevents you from overheating on the next incline. Its DWR finish will shed light mist or dry snow for ten to fifteen minutes before failing. Sustained rain pushes easily through the unsealed seams and wets out the fabric completely. Once saturated, the thin material clings to your arms and loses its ability to keep you warm. The shell also provides no insulation of its own if an injury forces you to stop moving in the cold.\n\nChoose a model with a fitted hood and fabric that offers slight resistance when you press it to your mouth and blow. A single chest snap over the zipper lets you vent the front without the loose fabric whipping against your throat. Carry it in your vest on dry days with cold gusts, since it packs down to the size of a clenched fist. Leave it behind when heavy rain threatens the high country, as only a taped waterproof shell will keep you safe then. Put the layer on before you leave the shelter of the valley, while your body still holds enough warmth to trap. Stow it in a front pocket once you drop back into the quiet timber, before fresh sweat builds up again."
+}

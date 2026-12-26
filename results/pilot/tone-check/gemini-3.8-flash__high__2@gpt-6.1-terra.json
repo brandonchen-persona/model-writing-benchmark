@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2586,
+  "output_tokens": 532,
+  "reasoning_tokens": 105,
+  "cost_usd": 0.005246,
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "prompt_sha": "249e0e1bdff9ebf5",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"When city skies clear and the air stills, pack the jacket down and carry it in your palm or waist belt.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell offers a thin barrier of tightly woven nylon to blunt the draft\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"traffic lights force sudden stops that leave you shivering in damp fabric\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"pack the jacket down and carry it in your palm or waist belt\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"without holding sweat\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"traffic lights force sudden stops that leave you shivering in damp fabric\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Prolonged rain will soak through the seams within minutes\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}]}"
+}

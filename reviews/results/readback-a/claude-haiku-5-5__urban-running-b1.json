@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 139,
+  "output_tokens": 46,
+  "reasoning_tokens": 0,
+  "cost_usd": 3.7e-05,
+  "finish_reason": "stop",
+  "seconds": 0.6,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for running in the city\"], \"avoid\": [\"not stated\"]}"
+}

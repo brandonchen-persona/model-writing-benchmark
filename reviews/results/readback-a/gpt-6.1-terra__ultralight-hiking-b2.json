@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 135,
+  "output_tokens": 97,
+  "reasoning_tokens": 44,
+  "cost_usd": 0.00062,
+  "finish_reason": "stop",
+  "seconds": 20.5,
+  "prompt_sha": "85b97f6c5171967f",
+  "text": "{\"reader\":\"Ultralight hikers who walk multi-day routes and weigh every item they carry; most already pack a rain jacket and an insulated layer.\",\"must\":[\"Write about windshell jackets for ultralight hiking.\"],\"avoid\":[]}"
+}

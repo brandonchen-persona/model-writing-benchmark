@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-neon",
+  "level": "high",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 779,
+  "output_tokens": 6124,
+  "reasoning_tokens": 5766,
+  "cost_usd": 0.094197,
+  "finish_reason": "stop",
+  "seconds": 48.2,
+  "prompt_sha": "2ada3a4df5edc658",
+  "writer": "gemini-4-neon",
+  "writer_level": "high",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Cold air strikes hard when you roll onto damp asphalt before sunrise. A heavy coat holds warmth at the first red light, yet traps thick sweat by the second mile. Once your base layer turns wet, a shaded descent chills your ribs quickly. A windshell addresses this narrow margin between freezing early and overheating on climbs. Worn over wool or synthetic knit, the thin layer keeps cold drafts from stripping heat off your chest. Steady pedaling supplies the warmth while the fabric holds a quiet pocket of still air near your skin.\n\nTightly woven nylon blocks most wind at commuting speeds, shielding your core under gray skies. Without a waterproof membrane, body vapor escapes more readily than it does inside a sealed rain jacket. That breathability carries a clear cost once mist turns into steady rain along the route. A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves. The cloth offers almost no warmth on its own, leaving you cold if a flat tire halts you beside the curb. Dampness also gathers beneath backpack straps where compressed fabric loses its ability to vent.\n\nChoose a cut with a dropped hem and sleeves long enough to cover your wrists on the handlebars. A two-way zipper lets you vent the lower torso on climbs while keeping cold air off your throat. Leave the shell behind on mild afternoons above sixty degrees, and carry a waterproof jacket when radar shows sustained rain. On uncertain mornings between forty and fifty-five degrees, the folded garment weighs roughly four ounces and fits inside a side pocket. Start your ride feeling slightly cold at the doorway, since ten minutes of pedaling brings your temperature up inside the fabric. Open the front zipper before sweat forms on a hill, then close it again near the crest before the cold drop begins."
+}

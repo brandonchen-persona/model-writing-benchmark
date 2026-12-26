@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2652,
+  "output_tokens": 584,
+  "reasoning_tokens": 86,
+  "cost_usd": 0.005572,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "d612a674076cfd1c",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"For a short sheltered loop, leave it behind if the temperature and pace make it unnecessary.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a light outer layer for those unsettled stretches\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"wind moves through streets between buildings\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"carry it compressed in a waist belt or small running vest. Put it on before you cool at a stop, and unzip it early if heat begins to gather.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"letting enough heat and moisture escape during steady movement\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"A noisy hood or damp cuffs can matter more than the shell\u2019s small packed size on a long urban outing.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"At crossings, along the river, or on exposed bridges\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"letting enough heat and moisture escape during steady movement\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}]}"
+}

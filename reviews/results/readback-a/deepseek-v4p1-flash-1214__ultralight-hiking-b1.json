@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 123,
+  "output_tokens": 93,
+  "reasoning_tokens": 64,
+  "cost_usd": 7.4e-05,
+  "finish_reason": "stop",
+  "seconds": 1.2,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for ultralight hiking\"], \"avoid\": []}"
+}

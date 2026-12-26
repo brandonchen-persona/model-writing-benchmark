@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2577,
+  "output_tokens": 435,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000475,
+  "finish_reason": "stop",
+  "seconds": 2.9,
+  "prompt_sha": "dfd5e6bb2a0e3cf1",
+  "piece": "gpt-6.1-terra__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A thick coat may feel reassuring at the door, then become oppressive as your effort builds.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Wear it over a jersey or a thin wool layer, with warmer insulation underneath on colder days.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"A thin shell can be folded into a bag or pocket for the exposed return journey.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it at home when the forecast is warm and calm, provided you have enough clothing for a delay.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell provides little insulation on its own, so it cannot replace a warm layer in freezing weather.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Before setting out, adjust the zip and cuffs so you can manage airflow without stopping repeatedly.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The morning commute can begin in still air and turn cold once you reach an exposed bridge.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

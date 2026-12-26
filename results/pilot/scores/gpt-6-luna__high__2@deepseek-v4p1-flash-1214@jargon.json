@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2633,
+  "output_tokens": 6230,
+  "reasoning_tokens": 5722,
+  "cost_usd": 0.004133,
+  "finish_reason": "stop",
+  "seconds": 27.3,
+  "prompt_sha": "6640f56ff072b61d",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "jargon",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a light outer layer for those unsettled stretches, worn over a running top rather than insulation.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Put it on before you cool at a stop, and unzip it early if heat begins to gather.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Many use tightly woven material that resists brief drizzle, but seams and zippers usually allow water through.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"wait at a light with damp fabric against your skin\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":true,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"At crossings, along the river, or on exposed bridges, sweat and gusts can make an ordinary route feel severe.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3394,
+  "output_tokens": 1107,
+  "reasoning_tokens": 607,
+  "cost_usd": 0.000893,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "83a8e6299aca8f4a",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cA windshell is a thin jacket that blocks wind, and it earns its place on evenings when the air is cool and the breeze is strong.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cThose details only work when light reaches them, so pair them with a small clip-on light and your own care at every crossing.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cAt a crossing, the same shell slows the loss of heat while you wait for the light to change.\u201d\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"\u201cIf you still feel too warm, take it off and tie it around your waist by the sleeves.\u201d\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"\u201cIn steady rain, water will reach your shirt, and you will get wet.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cIt earns its place on evenings when the air is cool and the breeze is strong\u201d and \u201cIt is worth wearing when you feel cool standing outside before you start\u201d cover similar ground.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cFor this kind of running, choose a windshell that fits over a light layer\u201d\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"\u201cIn steady rain, water will reach your shirt, and you will get wet.\u201d\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

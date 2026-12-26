@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3298,
+  "output_tokens": 1071,
+  "reasoning_tokens": 578,
+  "cost_usd": 0.000865,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "d3f1f1c838188f9e",
+  "piece": "claude-opus-5-6__medium__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cA windshell is made for this dry, breezy gap\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cMore than about twenty minutes of open, breezy running in cool weather is a reasonable trigger for packing one.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cIf the waterproof has to come anyway, those grams are pure addition\u201d\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"\u201cAfter a month, count the runs on which you wore it, and let that number settle the argument about the grams.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cThe weave slows the wind enough to protect the warm air close to your skin. Many versions still let a little air through, and that leak carries heat and moisture out while you work.\u201d\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"\u201cOn the run, put it on just before the ridge, while you are still warm and have some shelter from the wind.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cThe waterproof in your pack is good in rain and less good at much of what happens between showers.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cA windshell is made for this dry, breezy gap, and what needs weighing is whether your runs contain enough of it.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

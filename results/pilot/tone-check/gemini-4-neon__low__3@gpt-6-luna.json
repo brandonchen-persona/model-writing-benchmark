@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3357,
+  "output_tokens": 1224,
+  "reasoning_tokens": 726,
+  "cost_usd": 0.000948,
+  "finish_reason": "stop",
+  "seconds": 10.5,
+  "prompt_sha": "8e5533c7bc934377",
+  "piece": "gemini-4-neon__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"\u201cUnzipping the front halfway on rolling terrain gives you quick temperature control without removing your pack.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell fills that narrow gap between a bare base layer and a full rain shell.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cFor anyone who weighs their vest before a long run, carrying a second shell can feel like duplication.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cPull it on five minutes before you reach an exposed ridge, while you still carry warmth from the climb.\u201d\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"\u201cMost models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cThat small adjustment keeps your effort steady instead of alternating between overheating and shivering.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cLeaving the jacket packed solves overheating, right until you reach an exposed ridge in a sweat-soaked shirt.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cThat small adjustment keeps your effort steady instead of alternating between overheating and shivering.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"\u201cThe fabric is also fragile around rough gritstone, brambles, and sharp pack buckles.\u201d\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"\u201cMost models carry a light DWR finish that sheds brief drizzle for ten to twenty minutes.\u201d\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

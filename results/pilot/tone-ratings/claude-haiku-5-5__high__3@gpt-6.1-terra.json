@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3393,
+  "output_tokens": 585,
+  "reasoning_tokens": 108,
+  "cost_usd": 0.006318,
+  "finish_reason": "stop",
+  "seconds": 7.3,
+  "prompt_sha": "24ae573f3611d173",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"tie the sleeves around your waist\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Traffic lights make it harder, because sweat cools fast once you stop generating heat.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Bright color and reflective trim both help drivers see you on a dark street.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Between those, judge by feel, since the shell is for the range between chilly and comfortable.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"the next open junction can feel as if someone has switched on a fan\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A wrong guess is easy to put right, so judge the air honestly before you head out.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Bright color and reflective trim both help drivers see you on a dark street.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Evening runs on city streets ask for something different from runs in a park.\"}]}"
+}

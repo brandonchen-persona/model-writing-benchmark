@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 335,
+  "output_tokens": 359,
+  "reasoning_tokens": 173,
+  "cost_usd": 0.000213,
+  "finish_reason": "stop",
+  "seconds": 3.2,
+  "prompt_sha": "81febdb1edbebf86",
+  "text": "{\"reader\":\"Members of a neighborhood running group who run a few miles on city streets after work, often in the dark for half the year, and stop and start at traffic lights.\",\"must\":[\"Say when a windshell is worth wearing on a city run and when it is too warm.\",\"Cover wind between buildings and cooling down while waiting to cross a road.\",\"Explain what to do with the windshell once warm for a runner carrying no pack.\",\"Say reflective details help but do not replace a light or care at crossings.\",\"Say plainly that a windshell will not keep the reader dry in steady rain.\",\"Use no brand names and assume no specialist knowledge.\",\"Be accurate, clear on first reading, useful to these readers, concise, and written naturally for them rather than from a formula.\"],\"avoid\":[\"Brand names.\",\"Assuming specialist knowledge.\",\"False, invented, or overstated claims.\",\"Padding.\"]}"
+}

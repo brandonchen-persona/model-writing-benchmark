@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "level": "high",
+  "answered_as": "gemini-helium",
+  "input_tokens": 228,
+  "output_tokens": 5273,
+  "reasoning_tokens": 5082,
+  "cost_usd": 0.03989,
+  "finish_reason": "stop",
+  "seconds": 31.0,
+  "prompt_sha": "17d612e66c0ea165",
+  "writer": "gemini-helium",
+  "writer_level": "high",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Bundling up in a heavy coat guarantees you will reach our new bike racks steamed like a dumpling before seeing the showers. Instead, throw a featherlight windshell over a breathable base layer, adding a fleece underneath once winter hits. It takes the edge off cold starts without slow-cooking you by mile three.\n\nThis crinkly wonder cuts windchill sharply, trapping just enough body heat to downgrade a brutal headwind to a mild annoyance. Still, it cannot replace a real raincoat during a downpour, since water-resistant mostly means soaking through five minutes later. It offers zero insulation alone and will still fog you up if you race buses uphill.\n\nPick a bright, snug shell that packs down small instead of flapping behind you like a runaway sail. Tuck it in a pocket for shifting weather, or leave a spare at your desk for surprise evening gusts. Zip up when rolling out cold, then unzip halfway as soon as you warm up."
+}

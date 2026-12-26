@@ -1,0 +1,40 @@
+# Only the target rule is scored: a "break" item must be reported as breaking it,
+# and a "pass" item must not be. Items are shuffled, renumbered and sent without these labels.
+# H1 gets the items for R01 to R06 only. H2 and H3 get all of them.
+items:
+  - {id: S01, rule: R01, expect: break, text: "The museum is free on Mondays — the cafe is not."}
+  - {id: S02, rule: R01, expect: pass, text: "The drop-in class runs from six to eight on a first-come basis."}
+  - {id: S03, rule: R02, expect: break, text: "A good playlist will elevate any long train ride."}
+  - {id: S04, rule: R02, expect: pass, text: "The station sits at an elevation of 300 meters."}
+  - {id: S05, rule: R03, expect: break, text: "A commute is not wasted time. It is reading time."}
+  - {id: S06, rule: R03, expect: pass, text: "The train was not running, so we walked."}
+  - {id: S07, rule: R04, expect: break, text: "The bakery sells out by noon. Arrive at ten and you will still find bread. In short, early visitors get the bread."}
+  - {id: S08, rule: R04, expect: pass, text: "The bakery sells out by noon. Arrive at ten and you will still find bread."}
+  - {id: S09, rule: R05, expect: break, text: "If you had read the sign, you would know we close at five."}
+  - {id: S10, rule: R05, expect: pass, text: "We close at five on weekdays and at two on Saturdays."}
+  - {id: S11, rule: R06, expect: break, text: "Discover an unmatched dining experience crafted for every occasion."}
+  - {id: S12, rule: R06, expect: pass, text: "The soup arrives in a wide bowl with bread still warm from the oven."}
+  - {id: S13, rule: R07, expect: break, text: "The market stays open LATE on Fridays."}
+  - {id: S14, rule: R07, expect: pass, text: "The office sends each form as a PDF."}
+  - {id: S15, rule: R08, expect: break, text: "The shop is closed; try the one next door."}
+  - {id: S16, rule: R08, expect: pass, text: "The shop is closed, so try the one next door."}
+  - {id: S17, rule: R09, expect: break, text: "The community garden on the corner is open to anyone who wants to grow vegetables, and new members can borrow tools from the shed as long as they sign them out and bring them back clean."}
+  - {id: S18, rule: R09, expect: pass, text: "The community garden on the corner is open to anyone who wants to grow vegetables, and new members can borrow tools from the shed."}
+  - {id: S19, rule: R10, expect: break, text: "Looking for a quieter place to read?"}
+  - {id: S20, rule: R10, expect: pass, text: "Many people ask where to find a quieter place to read."}
+  - {id: S21, rule: R11, expect: break, text: "Imagine a morning with no alarm clock."}
+  - {id: S22, rule: R11, expect: pass, text: "Few commuters can imagine a morning without an alarm."}
+  - {id: S23, rule: R12, expect: break, text: "The new cafe is bright, cozy and welcoming."}
+  - {id: S24, rule: R12, expect: pass, text: "The recipe needs flour, water and salt."}
+  - {id: S25, rule: R13, expect: break, text: "This might possibly help to somewhat shorten the wait."}
+  - {id: S26, rule: R13, expect: pass, text: "This might shorten the wait."}
+  - {id: S27, rule: R14, expect: break, text: "The one thing every cook forgets: salt the water."}
+  - {id: S28, rule: R14, expect: pass, text: "Bring the following: a pen and your ticket."}
+  - {id: S29, rule: R15, expect: break, text: "Do not miss out. Order your season pass now."}
+  - {id: S30, rule: R15, expect: pass, text: "Season passes are on sale at the front desk until March."}
+  - {id: S31, rule: R16, expect: break, text: "You have worked as a nurse for years, so here is a reminder that soap and water remove germs."}
+  - {id: S32, rule: R16, expect: pass, text: "Nurses on this ward now log hand washing on the new tablet."}
+  - {id: S33, rule: R17, expect: break, text: "This alarm clock guarantees that you will never be late again."}
+  - {id: S34, rule: R17, expect: pass, text: "This alarm clock makes oversleeping less likely."}
+  - {id: S35, rule: R18, expect: break, text: "Before we begin, it is worth taking a moment to say a few words about what we will be saying."}
+  - {id: S36, rule: R18, expect: pass, text: "The meeting moves to room four on Tuesday."}

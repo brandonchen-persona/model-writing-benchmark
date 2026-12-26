@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3975,
+  "output_tokens": 1904,
+  "reasoning_tokens": 1103,
+  "cost_usd": 0.00135,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "e0891b0794bee9bd",
+  "piece": "gemini-3.8-flash__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Fabrics with lower ratings trap excessive humidity, functioning almost like non-breathable plastic sheets during hard exertion.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It cannot keep out steady rain, and continuous precipitation will soak through the weave within a short time.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Carry it across shoulder seasons or barren alpine plateaus where wind represents the primary threat to your warmth.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Put the jacket on early, before the chill reaches your chest, and adjust the front zipper to vent excess heat.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"A windshell weighs only two or three ounces and fits directly between these two failures.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Leave the garment behind on warm lowland routes where heavy rain gear handles the rare cold blow.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A light water-repellent coating sheds brief mist or twenty minutes of cold sleet without issue.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"The tightly woven nylon blocks enough moving air to stop convective heat loss while still letting internal vapor escape.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

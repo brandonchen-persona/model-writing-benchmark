@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2082,
+  "output_tokens": 370,
+  "reasoning_tokens": null,
+  "cost_usd": 0.002949,
+  "finish_reason": "stop",
+  "seconds": 3.3,
+  "prompt_sha": "a04a83ee311c9e12",
+  "piece": "gpt-6-luna__high__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell plugs that awkward gap: it cuts wind and takes the edge off without posing as another raincoat.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"On a multi-day hike, a rain jacket can feel like a portable greenhouse in a breeze, while your puffy is too warm for climbing and too precious for sweat.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"while your puffy is too warm for climbing and too precious for sweat.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it behind in calm weather if your rain shell covers the gap.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"But it is not waterproof: prolonged rain soaks through, and thin fabric adds little insulation when you stop.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Brief-mist resistance is a bonus, not a forecast.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"Think trail comfort, not emergency shelter with excellent marketing.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

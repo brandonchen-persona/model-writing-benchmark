@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2642,
+  "output_tokens": 899,
+  "reasoning_tokens": 425,
+  "cost_usd": 0.000714,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "3d330a3ac423fe8d",
+  "piece": "gemini-helium__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"\u201cAn ultralight windshell sits in the quiet space between a baselayer and a full waterproof shell.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cCarry it on high alpine traverses and windy shoulder-season routes where dry cold outlasts the brief storms.\u201d\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"\u201cUnzip the chest on steep climbs, then raise the hood before your neck meets the crest of the pass.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cLeave it home for short walks in windless timber or trips where constant rain demands a hard shell.\u201d\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"\u201cWeighing roughly 40 to 110 grams\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cPull it on early, before your baselayer cools, because keeping existing warmth works better than waiting until you shiver.\u201d\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"\u201cAn ultralight windshell sits in the quiet space between a baselayer and a full waterproof shell.\u201d\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"\u201cWeighing roughly 40 to 110 grams\u201d\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

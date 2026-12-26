@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "medium",
+  "answered_as": "gemini-helium",
+  "input_tokens": 41,
+  "output_tokens": 22,
+  "reasoning_tokens": 20,
+  "cost_usd": 0.000227,
+  "finish_reason": "stop",
+  "seconds": 1.5,
+  "prompt_sha": "6755d02f03915d6d",
+  "text": "ready"
+}

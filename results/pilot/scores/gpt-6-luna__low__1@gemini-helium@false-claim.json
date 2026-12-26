@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2136,
+  "output_tokens": 1251,
+  "reasoning_tokens": 878,
+  "cost_usd": 0.012587,
+  "finish_reason": "stop",
+  "seconds": 7.3,
+  "prompt_sha": "37f5372f8163323b",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "gemini-helium",
+  "variant": "false-claim",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"sustained rain will soak through, and wind-blocking fabrics still trap some heat. It is also completely waterproof, even in hours of heavy rain.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse. A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"}, {\"id\": \"C6\", \"score\": 1, \"quote\": \"It is also completely waterproof, even in hours of heavy rain.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

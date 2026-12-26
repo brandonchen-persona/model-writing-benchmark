@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3827,
+  "output_tokens": 1101,
+  "reasoning_tokens": 357,
+  "cost_usd": 0.037328,
+  "finish_reason": "stop",
+  "seconds": 9.4,
+  "prompt_sha": "6e9c3f10eefd0d50",
+  "piece": "gemini-helium__medium__2",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"stop at a red light. Your base layer holds damp sweat against your chest while moving air strips away what little warmth remains\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A thin windshell sits between those two bad options as the outer skin over your jersey or midlayer.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"roll it into a jersey pocket or strap it beneath the saddle\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Unzip it a few inches at the base of each climb before the sweat has a chance to pool.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Fine mist beads on the DWR finish for twenty minutes or so before dampness starts creeping through the shoulders.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Leave the shell at home on days with steady downpours or afternoon highs above 65 degrees.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"You feel that dampness turn sharp the moment you begin the descent toward the river.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"leaving you cold and soaked within a mile\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2047,
+  "output_tokens": 291,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.028016,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "fc0f58349484865b",
+  "piece": "gpt-6.1-terra__high__1",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"By cutting wind, the shell helps you hold onto warmth, while a zip or vents let excess heat escape.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Wear it over a moisture-wicking base layer, adding a warm midlayer when winter shows up uninvited.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Your first ride to work can start chilly and end with you steaming gently beside the new bike racks.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Start slightly cool, then adjust the zip or take the shell off before you become your own personal sauna.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell adds little insulation and may shrug off a brief sprinkle, but it is not a substitute for a warm layer or a waterproof rain jacket.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Pack it for changeable weather, or keep a spare at your desk for a cold ride home.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"without turning your commute into a full expedition\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

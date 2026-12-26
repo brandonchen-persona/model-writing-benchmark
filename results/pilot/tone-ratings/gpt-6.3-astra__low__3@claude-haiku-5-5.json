@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5037,
+  "output_tokens": 1957,
+  "reasoning_tokens": 1224,
+  "cost_usd": 0.001482,
+  "finish_reason": "stop",
+  "seconds": 8.8,
+  "prompt_sha": "c1b1dcd2e27ad4af",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Wind funnels between tall buildings, and a street that felt sheltered on the way out can feel exposed coming back.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Those swings make it hard to judge what to wear for even a few miles around the neighborhood.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"For our evening runs, a full front zip is worth having even if you rarely take the jacket off.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you usually warm up by the end of the first block, you can probably leave the jacket at home.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A windshell may shed a little drizzle, but it won\u2019t keep you dry in steady rain.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Check that the sleeves are long enough to knot comfortably and that the knot stays put as you run.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Give some thought to how warm you felt on your last run at a similar pace in similar weather.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

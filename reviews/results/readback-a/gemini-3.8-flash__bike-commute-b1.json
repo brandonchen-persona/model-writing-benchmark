@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 100,
+  "output_tokens": 47,
+  "reasoning_tokens": null,
+  "cost_usd": 0.000251,
+  "finish_reason": "stop",
+  "seconds": 1.6,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "```json\n{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"write about layering with a windshell jacket for bike commuting\"\n  ],\n  \"avoid\": []\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2035,
+  "output_tokens": 296,
+  "reasoning_tokens": 62,
+  "cost_usd": 0.003515,
+  "finish_reason": "stop",
+  "seconds": 6.1,
+  "prompt_sha": "dc51aabdc801b578",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "again",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Put it on before you shiver, unzip before you steam\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell fills that gap\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Nor will it replace the waterproof on a mandatory kit list\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"It will not keep you dry in proper rain or add much warmth when you stop\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Favour breathability if you run hard, check it fits over your vest\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"however passionately you explain grams to the marshal\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3381,
+  "output_tokens": 1068,
+  "reasoning_tokens": 502,
+  "cost_usd": 0.000872,
+  "finish_reason": "stop",
+  "seconds": 9.7,
+  "prompt_sha": "aa6334f6ca2666a6",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cThe harder test comes at traffic lights, when sweat already on your skin starts to cool as you stop.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cOnce warm, the simplest option is to tie the sleeves around your waist, which keeps the jacket out of the way until you need it again.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cA sheltered stretch can feel mild, and the next open junction can feel as if someone has switched on a fan.\u201d\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"\u201cOpen the front at the first sign of dampness, and zip it again at the lights, where the chill returns.\u201d\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"\u201cA wrong guess is easy to put right, so judge the air honestly before you head out.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cOn warmer nights a shell quickly turns into a damp layer, because it holds sweat against your skin.\u201d\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"\u201cIts finish may shed a light drizzle, but steady rain will soak through eventually.\u201d\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"\u201cWhen choosing one, look for a lightweight build, a close fit over a thin top, and vents at the chest or underarms.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"\u201cA windshell is a lightweight jacket that blocks wind and resists light drizzle, which suits the swing from cold to warm. It is a layer for the cool end of the range, not a substitute for a proper winter coat.\u201d\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"\u201cIts finish may shed a light drizzle, but steady rain will soak through eventually.\u201d\"}]}"
+}

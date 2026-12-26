@@ -1,0 +1,20 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "medium",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 799,
+  "output_tokens": 6583,
+  "reasoning_tokens": 6222,
+  "cost_usd": 0.041096,
+  "finish_reason": "stop",
+  "seconds": 31.9,
+  "prompt_sha": "5ac976f61b3e9c13",
+  "writer": "qwen3p8-2p4t-a95b",
+  "writer_level": "medium",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On an exposed trail, a steady wind can take warmth from the body faster than running can make it. The runner may not notice the loss until hands grow clumsy and the pace begins to drift. A windshell belongs in that early stage, when moving air is the main danger and rain is not. It is lighter than an insulation layer and less sealed than a rain shell, so it suits effort. The garment works by letting the runner keep moving without giving the wind full access to wet skin. With the chest shielded, the runner can pause at a saddle without the wind taking over.\n\nMost windshells use a thin woven face that blocks much of the moving air while letting some vapor pass. This helps during hard effort, because sweat can escape before it gathers and cools against the body. The fabric cannot create warmth, and once the runner stops, the cold will find its way through. In steady rain the shell will wet out, and in heavy sweat it may feel clammy inside. A hood and a higher collar can reduce drafts, but the thin fabric still sets the limit. It buys time to reach lower ground, but it does not replace dry layers or judgment.\n\nChoosing one means weighing breathability and packed size without expecting much protection from rough use. A trim cut will keep fabric from flapping, while a little room allows a base layer underneath. If the day promises sheltered low ground and mild air, leaving it behind may be the calmer choice. If the route stays exposed as evening approaches, carrying it is a quiet way to respect the forecast. Put it on before the chill settles, and take it off before sweat soaks the layers below. In cold wind, a runner can use it to protect the chest while hands stay free for poles."
+}

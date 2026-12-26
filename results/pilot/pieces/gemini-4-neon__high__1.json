@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-neon",
+  "level": "high",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 220,
+  "output_tokens": 4915,
+  "reasoning_tokens": 4721,
+  "cost_usd": 0.074385,
+  "finish_reason": "stop",
+  "seconds": 51.5,
+  "prompt_sha": "ec83f173b4a2d9c5",
+  "writer": "gemini-4-neon",
+  "writer_level": "high",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You already own a waterproof jacket, yet wearing it on a dry, blustery ridge turns you into a boiled dumpling in ten minutes. Running bare-armed means losing feeling in your fingers before reaching the summit selfie spot. That shivering middle ground is where an ultralight windshell earns its place in your vest.\n\nWeighing about as much as two gels, a good windshell blocks biting gusts while letting your sweat actually escape. It even shrugs off brief drizzle long enough for you to debate turning back. However, it is not waterproof, so wearing one into a real downpour just creates a very stylish cling-wrap situation.\n\nWhen choosing one, prioritize breathable fabric and a fitted hood over shaving three grams to win post-run arguments. Pack it for exposed ridges and crisp mornings, but leave it home when the forecast promises sideways rain. Pull it on before cresting the climb, and stuff it away once you drop back into the trees."
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2627,
+  "output_tokens": 534,
+  "reasoning_tokens": 71,
+  "cost_usd": 0.005297,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "daa9503eec05c98a",
+  "piece": "gpt-6.3-astra__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell gives you a thin layer over your hiking shirt that cuts the wind while you keep moving.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You still have enough climbing ahead to make a fleece uncomfortably warm under your pack.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"If you carry it, keep it in an outside pocket where you can reach it before leaving the trees.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Even in a breathable windshell, sweat can collect under your shoulder straps and along your back.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

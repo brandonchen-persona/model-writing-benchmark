@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3111,
+  "output_tokens": 622,
+  "reasoning_tokens": 208,
+  "cost_usd": 0.024884,
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "prompt_sha": "ad9ef3032e1c439e",
+  "piece": "gemini-helium__low__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"without trapping your sanity\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It cuts the chill during those awkward red-light pauses and breathes decently while you dodge impatient delivery bikes.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"so distracted commuters spot you during our dark, midwinter loops\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"simply unzip halfway on long climbs and zip back up at the lights\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Pick one with reflective details so distracted commuters spot you\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"If the forecast looks calm and balmy, leave it at home instead of awkwardly knotting it around your waist.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"This is where a featherweight windshell jacket saves the day\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

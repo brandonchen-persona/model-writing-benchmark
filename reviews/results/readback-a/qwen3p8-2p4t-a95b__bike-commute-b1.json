@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 152,
+  "output_tokens": 459,
+  "reasoning_tokens": 413,
+  "cost_usd": 0.003058,
+  "finish_reason": "stop",
+  "seconds": 4.8,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"Write about layering with a windshell jacket for bike commuting\"\n  ],\n  \"avoid\": []\n}"
+}

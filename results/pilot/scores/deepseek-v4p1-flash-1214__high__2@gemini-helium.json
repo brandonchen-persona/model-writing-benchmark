@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2627,
+  "output_tokens": 2070,
+  "reasoning_tokens": 1529,
+  "cost_usd": 0.019466,
+  "finish_reason": "stop",
+  "seconds": 12.8,
+  "prompt_sha": "5452e2cf8f86b23c",
+  "piece": "deepseek-v4p1-flash-1214__high__2",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"On an exposed ridge, a thin layer can decide how long you keep moving before the cold starts to drain you.\"}, {\"id\": \"C2\", \"score\": 3, \"quote\": \"Carry it on days when ridges are open and the forecast shows only brief showers.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"It belongs with your base layer and midlayer, ready before you reach the summit or turn onto the ridge.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave it at home in settled heat or when steady rain makes a waterproof shell necessary.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Moisture builds under any windshell if you work hard in mild air, and wet fabric loses much of its wind resistance.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Choose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"In wind, pull the hem down, close the cuffs, and adjust the hood before you start to chill.\"}], \"tone\": {\"name\": \"none\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

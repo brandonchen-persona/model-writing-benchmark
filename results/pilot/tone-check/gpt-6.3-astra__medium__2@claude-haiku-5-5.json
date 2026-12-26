@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3907,
+  "output_tokens": 1695,
+  "reasoning_tokens": 911,
+  "cost_usd": 0.001238,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "3221a56a2fc0d835",
+  "piece": "gpt-6.3-astra__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"The thin fabric provides little insulation if an injury leaves you walking the last few miles home.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It earns its place on routes where you have little choice but to cross open ground or follow the river home.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"On a cold evening run through the city, the wind can feel distant until you turn the corner of a tall building.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Take it along if the wind is due to rise before you head back across the bridge. On a mild evening with a sheltered route home, you can leave it behind.\"}, {\"id\": \"C5\", \"score\": 4}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"In a jacket that blocks nearly all the wind, sweat can collect along your back even on a cold night.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The thin fabric provides little insulation if an injury leaves you walking the last few miles home.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A thin windshell fits over your usual running shirt and cuts the wind on exposed stretches.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"The thin fabric provides little insulation if an injury leaves you walking the last few miles home.\"}]}"
+}

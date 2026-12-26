@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5177,
+  "output_tokens": 2708,
+  "reasoning_tokens": 1799,
+  "cost_usd": 0.001872,
+  "finish_reason": "stop",
+  "seconds": 10.7,
+  "prompt_sha": "b2616e9515950bb2",
+  "piece": "gemini-3.8-flash__low__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Its performance depends entirely on how accurately you anticipate your metabolic heat output through the day.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Deciding to pack a windshell comes down to the forecast, your planned route, and how much time you will spend above tree line.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Sitting on an exposed summit through a twenty-minute lunch break, you will feel the surrounding cold seep through as soon as your heart rate drops.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you linger by a tarn for more than a few minutes, you need to pull your puffy layer out of the pack.\"}, {\"id\": \"C5\", \"score\": 3, \"quote\": \"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Because it lacks a waterproof coating, it breathes at rates an ordinary hard shell cannot match while you work up a steep pass.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Its performance depends entirely on how accurately you anticipate your metabolic heat output through the day.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Because it lacks a waterproof coating, it breathes at rates an ordinary hard shell cannot match while you work up a steep pass.\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

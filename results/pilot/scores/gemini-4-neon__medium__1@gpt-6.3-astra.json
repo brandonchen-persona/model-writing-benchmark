@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2045,
+  "output_tokens": 470,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.03516,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "166bd6e4efe680f7",
+  "piece": "gemini-4-neon__medium__1",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Unzip it mid-run to vent excess sweat, then zip up before the next red light steals your warmth.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Running city streets after work means sweating for two blocks, then freezing like a damp popsicle at a stubborn crosswalk.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"A heavy coat turns you into a mobile sauna, while a normal shirt surrenders instantly to gusts between buildings.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Leave it behind on mild or pouring nights, though most pack into a pocket if you misjudge the weather. Unzip it mid-run to vent excess sweat, then zip up before the next red light steals your warmth.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 3,\n      \"quote\": \"It provides no actual insulation either, meaning you still need a warm base layer on genuinely frigid nights.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Choose a bright, reflective jacket so distracted evening commuters actually spot you in the dark. Leave it behind on mild or pouring nights, though most pack into a pocket if you misjudge the weather.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"A windshell solves this chilly dilemma by blocking rogue breezes without weighing you down.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

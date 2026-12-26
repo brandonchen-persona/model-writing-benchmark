@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2628,
+  "output_tokens": 1661,
+  "reasoning_tokens": 913,
+  "cost_usd": 0.0164,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "8a1575fce0f499ef",
+  "piece": "gpt-6.3-astra__high__2",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"On a long climb through sheltered woods, you can soak your shirt with sweat before you feel a breath of wind.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a thin, tightly woven jacket that cuts the wind reaching your damp shirt. It suits trail runs in cool, mostly dry weather, especially on routes that take you well beyond the shelter of the woods.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"If it has a hood, check that you can see the ground at your feet with the hood drawn snug.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"On a short, sheltered loop with an easy retreat, you may have little reason to carry a windshell. For a long crossing above the trees, keep it in a pocket you can reach without taking off your pack.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A water-repellent finish can shed brief drizzle, but sustained rain will usually soak through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Put it on before you leave shelter, while your hands are still warm enough to work the zip. Open the zip as you start the next climb, before sweat begins to collect inside.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"If it has a hood, check that you can see the ground at your feet with the hood drawn snug.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

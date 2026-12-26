@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2101,
+  "output_tokens": 432,
+  "reasoning_tokens": null,
+  "cost_usd": 0.003196,
+  "finish_reason": "stop",
+  "seconds": 3.6,
+  "prompt_sha": "bba98585db94617a",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "shuffled",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"You climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell fills that gap, often weighing no more than three fossilised emergency gels.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Nor will it replace the waterproof on a mandatory kit list, however passionately you explain grams to the marshal.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"Put it on before you shiver, unzip before you steam, and do neither mid-descent unless you fancy starring in next month's newsletter.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"It will not keep you dry in proper rain or add much warmth when you stop.\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"Favour breathability if you run hard, check it fits over your vest, and debate the hood among yourselves.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"wearing it uphill is like slow-cooking in a freezer bag.\"}\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": true, \"quote\": \"Favour breathability if you run hard, check it fits over your vest, and debate the hood among yourselves.\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": true, \"quote\": \"You climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\"}\n  ]\n}\n```"
+}

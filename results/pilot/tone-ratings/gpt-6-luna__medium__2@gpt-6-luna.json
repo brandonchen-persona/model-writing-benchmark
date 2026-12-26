@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2697,
+  "output_tokens": 737,
+  "reasoning_tokens": 244,
+  "cost_usd": 0.000638,
+  "finish_reason": "stop",
+  "seconds": 5.5,
+  "prompt_sha": "c3cf143506763412",
+  "piece": "gpt-6-luna__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin outer layer meant to reduce wind exposure without the weight and bulk of a rain jacket.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it when forecasts or route exposure make wind likely, and keep it reachable instead of buried beneath food and spare clothes.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Check whether the fabric tolerates pack straps and repeated use, since ultralight materials vary in durability.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Put it on before you cool at a ridge, open the zip during hard climbing, and remove it before trapped sweat chills you.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Most windshells block much of the moving air, and their thin fabric lets body heat and some moisture escape.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It can reduce abrupt cooling without becoming the main defense against cold or weather.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Put it on before you cool at a ridge, open the zip during hard climbing, and remove it before trapped sweat chills you.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can reduce abrupt cooling without becoming the main defense against cold or weather.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Ventilation still varies by fabric, fit, and openings\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

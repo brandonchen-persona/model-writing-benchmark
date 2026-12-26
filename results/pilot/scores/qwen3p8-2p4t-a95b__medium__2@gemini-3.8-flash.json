@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2617,
+  "output_tokens": 622,
+  "reasoning_tokens": null,
+  "cost_usd": 0.004295,
+  "finish_reason": "stop",
+  "seconds": 5.2,
+  "prompt_sha": "f15c26c8f0dd1b44",
+  "piece": "qwen3p8-2p4t-a95b__medium__2",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"On an exposed trail, a steady wind can take warmth from the body faster than running can make it.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell belongs in that early stage, when moving air is the main danger and rain is not.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"With the chest shielded, the runner can pause at a saddle without the wind taking over.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"It is lighter than an insulation layer and less sealed than a rain shell, so it suits effort.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"In steady rain the shell will wet out, and in heavy sweat it may feel clammy inside.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Put it on before the chill settles, and take it off before sweat soaks the layers below.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"If the route stays exposed as evening approaches, carrying it is a quiet way to respect the forecast.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

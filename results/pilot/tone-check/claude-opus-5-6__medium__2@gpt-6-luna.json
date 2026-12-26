@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2678,
+  "output_tokens": 981,
+  "reasoning_tokens": 476,
+  "cost_usd": 0.000758,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "f98634e273b3c9ff",
+  "piece": "claude-opus-5-6__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"It slows the wind before it reaches damp skin, which is where much of the chill on a run begins.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell sits in the space between, a single thin layer of woven nylon or polyester worn over a shirt.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"When you stop at a long red light, the cold returns quickly.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Most fold small enough for a pocket or a waist belt, so carrying one costs little on a day when the forecast is uncertain.\"},{\"id\":\"C5\",\"score\":5,\"quote\":\"The trade is an old one, since tightly woven fabric holds back more air and also traps more sweat.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Hold the fabric to your mouth and breathe out, because a little air passing through suggests it will vent better at running pace.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Start with it zipped if your route opens into the wind, then loosen it at the neck before the sweat builds.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell sits in the space between\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Look for a close fit that does not flap, a zip you can work with cold fingers, and reflective details for unlit crossings.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

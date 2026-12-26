@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 5021,
+  "output_tokens": 1562,
+  "reasoning_tokens": 775,
+  "cost_usd": 0.025662,
+  "finish_reason": "stop",
+  "seconds": 10.0,
+  "prompt_sha": "2c9be71f1140ccbe",
+  "piece": "gemini-helium__high__3",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Moving again reverses the trade-off because fabric that blocks incoming wind also slows warm vapor from escaping.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Once you want it off and carry no pack, tying the sleeves around your waist is the simplest fix.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Many carry a light water-repellent coating called DWR, which lets mist or brief drizzle bead up for a while.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"It earns its spot on dry, breezy evenings between roughly 40 and 55 degrees Fahrenheit, especially along open avenues.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Above 55 or 60 degrees, or on fast intervals, it usually feels too warm within half a mile.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"The shell rustles softly with each arm swing, hidden by traffic on main roads but audible down quiet alleys.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Knowing where a windshell falls short saves you from miserable evenings after work.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Knowing where a windshell falls short saves you from miserable evenings after work.\"}]}"
+}

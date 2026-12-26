@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2028,
+  "output_tokens": 449,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.034184,
+  "finish_reason": "stop",
+  "seconds": 6.2,
+  "prompt_sha": "b61c44a6ca9c305d",
+  "piece": "gemini-4-neon__high__1",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Pack it for exposed ridges and crisp mornings, but leave it home when the forecast promises sideways rain.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"That shivering middle ground is where an ultralight windshell earns its place in your vest.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"When choosing one, prioritize breathable fabric and a fitted hood over shaving three grams to win post-run arguments.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Pull it on before cresting the climb, and stuff it away once you drop back into the trees.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 3,\n      \"quote\": \"Weighing about as much as two gels, a good windshell blocks biting gusts while letting your sweat actually escape.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Pack it for exposed ridges and crisp mornings, but leave it home when the forecast promises sideways rain. Pull it on before cresting the climb, and stuff it away once you drop back into the trees.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"That shivering middle ground is where an ultralight windshell earns its place in your vest.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

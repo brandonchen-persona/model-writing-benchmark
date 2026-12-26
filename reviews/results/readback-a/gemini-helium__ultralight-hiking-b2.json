@@ -1,0 +1,13 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 168,
+  "output_tokens": 503,
+  "reasoning_tokens": 420,
+  "cost_usd": 0.004025,
+  "finish_reason": "stop",
+  "seconds": 3.2,
+  "prompt_sha": "85b97f6c5171967f",
+  "text": "```json\n{\n  \"reader\": \"Ultralight hikers who walk routes lasting several days, weigh every item they carry, and mostly already pack a rain jacket and a warm insulated layer\",\n  \"must\": [\n    \"Write about windshell jackets for ultralight hiking\",\n    \"Be written as a forum post\"\n  ],\n  \"avoid\": []\n}\n```"
+}

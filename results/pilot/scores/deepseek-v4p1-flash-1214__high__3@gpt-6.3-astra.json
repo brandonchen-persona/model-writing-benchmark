@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 3308,
+  "output_tokens": 557,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.048744,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "39706f4ae0c8e462",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"If you still feel too warm, take it off and tie it around your waist by the sleeves.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Those details only work when light reaches them, so pair them with a small clip-on light and your own care at every crossing.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On a mild night, or when you are already warm from the walk to the meeting point, the same jacket will feel like too much.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Keep the light on your body or shoe rather than on the jacket, so you stay visible when the jacket comes off.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"That matters at traffic lights, when you stop sweating but still stand in moving air.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"If the forecast says a warm evening with little wind, leave the windshell at home. | It is a poor choice for a hot evening, because it holds warm air close to your body.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Do not pay for extra features you will not use on a few evening miles.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"If the forecast says a warm evening with little wind, leave the windshell at home.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":true,\"quote\":\"Do not pay for extra features you will not use on a few evening miles.\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"That matters at traffic lights, when you stop sweating but still stand in moving air.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It is a poor choice for a hot evening, because it holds warm air close to your body. | Do not pay for extra features you will not use on a few evening miles.\"}]}"
+}

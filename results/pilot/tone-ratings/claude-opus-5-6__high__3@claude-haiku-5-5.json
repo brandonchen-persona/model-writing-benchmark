@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5153,
+  "output_tokens": 2036,
+  "reasoning_tokens": 1292,
+  "cost_usd": 0.001533,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "78c2070b99d8da59",
+  "piece": "claude-opus-5-6__high__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"On a bike you make your own breeze, so a morning that feels mild at your front door can feel cold by the second street.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"For a ride of 15 minutes or more at a steady effort, it helps to feel slightly cool as you set off.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You can start with clothes you already have, such as a sports T-shirt, a thin jumper and stretchy trousers.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Note what you wore for the first week or two, and trust that over any general guide.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Many have a water-repellent finish that sheds a light shower for a while, but steady rain soaks through the fabric or seams.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A basket or rear rack keeps the bag off your back, which leaves it cooler.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A thick coat handles the first part of that ride and makes the second part sweaty.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

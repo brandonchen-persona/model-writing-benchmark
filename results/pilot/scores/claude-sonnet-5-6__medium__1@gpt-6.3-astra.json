@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2088,
+  "output_tokens": 495,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.036504,
+  "finish_reason": "stop",
+  "seconds": 6.8,
+  "prompt_sha": "377a561b2fd01b57",
+  "piece": "claude-sonnet-5-6__medium__1",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell, a whisper-thin jacket that blocks wind without much bulk, is built for exactly this indignity.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"You leave work feeling warm, jog two blocks, and meet the crosswind that lives between those two tall buildings. Then the light turns red, and you stand there in a damp shirt\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Start zipped if you're chilly, open up once you're cooking, and zip back up before the walk to the train turns you into a popsicle.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"If it is mild and still, leave it home; if you are unsure, stuff it into its pocket or tie it around your waist like it's 1996.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It takes the bite out of gusts and holds a little warmth at long red lights, though it will not replace real layers on a bitter night. Many shrug off drizzle, but in steady rain most eventually surrender and cling to you like a produce bag.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Sweat can also get trapped inside, so unzip before your torso becomes a private rainforest.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"Then the light turns red, and you stand there in a damp shirt, bouncing like you urgently need a restroom.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 121,
+  "output_tokens": 143,
+  "reasoning_tokens": 116,
+  "cost_usd": 0.000104,
+  "finish_reason": "stop",
+  "seconds": 1.3,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"write about windshell jackets for trail running\"], \"avoid\": []}"
+}

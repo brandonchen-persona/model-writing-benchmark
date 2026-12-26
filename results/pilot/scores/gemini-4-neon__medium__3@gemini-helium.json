@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 3405,
+  "output_tokens": 1739,
+  "reasoning_tokens": 1051,
+  "cost_usd": 0.01815,
+  "finish_reason": "stop",
+  "seconds": 10.0,
+  "prompt_sha": "e5612a1f48862905",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A coat that feels right at your front door can feel stifling ten minutes later on a slight uphill.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Bright fabric and reflective trim help drivers spot you in headlights, yet they do not replace front and rear lights.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"The new bike racks and showers at the office make commuting easier to try, though dressing for the ride often surprises beginners.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Try the jacket while leaning forward with arms extended, checking that sleeves cover your wrists and the hem covers your waist.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"In steady rain, water soon pushes through fabric and seams, so a waterproof jacket with taped seams is needed instead.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Hang the jacket on a hook at work so trapped moisture dries out before your return trip.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"Once riding, treat the zipper as an active control rather than setting it at home and forgetting it.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3266,
+  "output_tokens": 1192,
+  "reasoning_tokens": 668,
+  "cost_usd": 0.000923,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "176a4e187c859271",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A short, easy ride in cold air calls for dressing warmly from the start if you are heading out before sunrise.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting slightly cool helps avoid overheating before you reach the office and sit down damp.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Add a middle layer when mornings are cold, and leave it in your bag or at your desk once spring arrives.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If no shower is free, ride gently for the last few minutes and let air cool you before locking the bike.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Steady rain can wet the fabric and your sleeves within minutes.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"On dark mornings, wear the shell with bright clothing and use charged lights so others can see you.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"As seasons change, keep the shell as a backup and swap only the layers beneath it instead of replacing your work clothes.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"when the ride starts, the day warms, and the office keeps its own temperature all year\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"steady rain can wet the fabric and your sleeves within minutes\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"On dark mornings, wear the shell with bright clothing and use charged lights so others can see you. ... Keep lights charged at your desk so a late ride home does not catch you in the dark.\"}]}"
+}

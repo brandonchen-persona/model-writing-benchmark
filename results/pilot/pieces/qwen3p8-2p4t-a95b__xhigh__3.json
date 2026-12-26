@@ -1,0 +1,20 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "xhigh",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 1775,
+  "output_tokens": 23587,
+  "reasoning_tokens": 22790,
+  "cost_usd": 0.145072,
+  "finish_reason": "stop",
+  "seconds": 116.4,
+  "prompt_sha": "07ebcdf11852ba0b",
+  "writer": "qwen3p8-2p4t-a95b",
+  "writer_level": "xhigh",
+  "reader": "ultralight-hiking",
+  "style": "h3",
+  "brief": "b3",
+  "length": "long",
+  "tone": "thoughtful",
+  "text": "Your rain jacket and insulated layer already cover two large needs on a multi-day route.\nA windshell sits between them as a thin barrier against moving air.\nIt trades weather protection for breathability and ease of access.\nOn a cool ridge, it can stay on while you climb without trapping as much sweat as a rain shell.\nIn a breeze at a pass, it reduces the chill that strips warmth from a damp base layer.\nThat effect is small in still air and large when wind meets moisture.\nThe question is whether that small margin appears often enough on your route to justify another garment.\n\nCompared with a rain jacket, a windshell is usually lighter and more breathable.\nCompared with an insulated layer, it adds little warmth by itself.\nIts value comes from managing the air next to your clothes while you move.\nA rain jacket may block wind, but it often does so at the cost of sweat.\nAn insulated layer holds warmth, yet it can become too warm for a sustained climb.\nThe windshell lets you shed air movement without shedding the insulation you still need.\nOver several days, it earns its carried weight only in windy moving hours, not while it stays in the pack.\n\nWhile moving, the jacket works best as a buffer against steady wind.\nIt keeps a damp shirt from feeling cold when your pace creates airflow.\nIt also lets you leave the rain shell packed away on exposed ridges during dry spells.\nUnder a pack, thin fabric can drag at the shoulders and wear over long carries.\nIn a hard shower, it wets out and your rain jacket takes over.\nOnce you stop moving, it adds little warmth without another layer beneath it.\nIts comfort depends on pairing it with the right base or mid layer for the conditions.\n\nAt a short rest stop, it can hold some warmth while you eat or check the map.\nThe benefit fades if your clothes are soaked or if the air is cold enough to need insulation.\nIn camp, it works as a light outer over a dry layer when wind makes evening chores uncomfortable.\nFor real warmth, you will still reach for the insulated layer you already carry.\nIn rain, the windshell belongs under the rain jacket only if the combination does not trap sweat.\nIn wet brush or mist, it may shed light moisture for a short time, but it will not stay dry.\nIt can keep camp insulation cleaner while you cook outside in dusty or sandy air.\n\nCarry one when your route has long exposed sections and cool, windy mornings.\nLeave it at home when the route is sheltered and your rain shell breathes well enough for you.\nIf you take it, treat it as a moving layer more than a camp layer.\nPut it on before you get chilled, then vent early if you start to overheat.\nTake it off before heavy rain and before you stop long enough to need real insulation.\nStow it in an outside pocket so you can use it without stopping for the pack.\nReach for it before a ridgeline, while your base layer is still mostly dry.\n\nIf you are deciding between a windshell and a slightly warmer mid layer, think about wind more than temperature.\nA thin active layer can make a mild but windy day comfortable without forcing you to stop and add insulation.\nIf your pack straps and hip belt rub hard, choose a cut and fabric that tolerate some abrasion.\nIf you seldom stop for long in wind, a hooded insulation piece may serve you better.\nIf you often hike in wind and adjust layers frequently, the windshell may become one of your most used items.\nA hood or high collar adds comfort in cool wind, but it also adds grams and heat.\nFor a multi-day route, base the choice on how often wind, damp clothes and small chills overlap."
+}

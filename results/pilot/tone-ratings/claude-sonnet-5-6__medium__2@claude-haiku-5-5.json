@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3979,
+  "output_tokens": 830,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000813,
+  "finish_reason": "stop",
+  "seconds": 2.9,
+  "prompt_sha": "5a59ba29e421e703",
+  "piece": "claude-sonnet-5-6__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"It slows the moving air that strips warmth from wet skin, and it weighs little enough to be forgotten until needed.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Its place is between a bare shirt and a true waterproof shell, on days that are cold or exposed but mostly dry.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Try it over your running pack if you hope to pull it on without stopping to unpack.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it at home on warm, sheltered routes, but carry it when the trail climbs high or the day may end later than planned.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"Its place is between a bare shirt and a true waterproof shell, on days that are cold or exposed but mostly dry.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Steady rain will soak through. A windshell also adds very little warmth when you are standing still, so it cannot carry an injured runner through a long wait.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Put it on just before you reach the exposed ground, while warmth remains.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A heavy rain jacket can stop that wind, but it often traps enough sweat to leave you damp and clammy underneath.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 0, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

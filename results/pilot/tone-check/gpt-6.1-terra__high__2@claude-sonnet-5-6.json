@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3992,
+  "output_tokens": 1327,
+  "reasoning_tokens": 502,
+  "cost_usd": 0.021254,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "3fe875afaa66aa60",
+  "piece": "gpt-6.1-terra__high__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry the shell where you can reach it without emptying your pack, such as in an outer pocket.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"It is a thin, tightly woven layer meant to slow moving air across your body without adding much weight.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Choose a fit that covers your hips and leaves room for the layers you expect to wear underneath.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"A hood and a front zipper add useful protection and ventilation, though their weight and design vary between jackets.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"yet conditions can change quickly\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": true, \"quote\": \"A hood and a front zipper add useful protection and ventilation, though their weight and design vary between jackets.\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": true, \"quote\": \"It is a thin, tightly woven layer meant to slow moving air across your body without adding much weight.\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"though their weight and design vary between jackets\"}]}"
+}

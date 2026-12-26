@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2600,
+  "output_tokens": 617,
+  "reasoning_tokens": 49,
+  "cost_usd": 0.005685,
+  "finish_reason": "stop",
+  "seconds": 87.0,
+  "prompt_sha": "8edf138adfcc561d",
+  "piece": "gemini-4-neon__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Open the front zipper before sweat forms on a hill, then close it again near the crest\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell addresses this narrow margin between freezing early and overheating on climbs.\"},\n    {\"id\": \"C3\", \"score\": 4, \"quote\": \"Choose a cut with a dropped hem and sleeves long enough to cover your wrists on the handlebars.\"},\n    {\"id\": \"C4\", \"score\": 3, \"quote\": \"Start your ride feeling slightly cold at the doorway\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Open the front zipper before sweat forms on a hill, then close it again near the crest\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"a flat tire halts you beside the curb\"}\n  ],\n  \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"A DWR finish sheds light spray for ten to fifteen minutes before water soaks through the shoulders and sleeves.\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

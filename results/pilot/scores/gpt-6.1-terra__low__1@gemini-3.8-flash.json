@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2143,
+  "output_tokens": 413,
+  "reasoning_tokens": null,
+  "cost_usd": 0.003156,
+  "finish_reason": "stop",
+  "seconds": 3.6,
+  "prompt_sha": "73ff3b41fcabcfb6",
+  "piece": "gpt-6.1-terra__low__1",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is a lightweight outer layer that takes the edge off moving air without turning you into a portable sauna.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"After work, a few miles through the city can feel colder than the forecast promised, especially when every traffic light insists on a meeting.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"standing at a long red light can still get chilly.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"wear a light, too, so drivers can see you. Pack the jacket if conditions might change, or leave it home on a warm, calm evening.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"Most resist a little drizzle, but they aren\u2019t waterproof rain jackets and won\u2019t keep you dry in a downpour.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"A good windshell blocks much of the wind while letting some heat and moisture escape, though you may still get sweaty on a hard run.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"It\u2019s handy for those evenings when a T-shirt feels optimistic but a winter coat feels like an apology to your laundry basket.\"}\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

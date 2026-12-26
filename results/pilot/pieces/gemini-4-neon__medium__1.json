@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-neon",
+  "level": "medium",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 231,
+  "output_tokens": 2775,
+  "reasoning_tokens": 2587,
+  "cost_usd": 0.042318,
+  "finish_reason": "stop",
+  "seconds": 28.5,
+  "prompt_sha": "437c0e55d73c77eb",
+  "writer": "gemini-4-neon",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Running city streets after work means sweating for two blocks, then freezing like a damp popsicle at a stubborn crosswalk. A heavy coat turns you into a mobile sauna, while a normal shirt surrenders instantly to gusts between buildings. A windshell solves this chilly dilemma by blocking rogue breezes without weighing you down.\n\nThis featherweight layer traps enough body heat to keep you cozy during awkward traffic-light pauses. Do not confuse it with a raincoat, though, because a real downpour will quickly turn it into soggy cling-wrap. It provides no actual insulation either, meaning you still need a warm base layer on genuinely frigid nights.\n\nChoose a bright, reflective jacket so distracted evening commuters actually spot you in the dark. Leave it behind on mild or pouring nights, though most pack into a pocket if you misjudge the weather. Unzip it mid-run to vent excess sweat, then zip up before the next red light steals your warmth."
+}

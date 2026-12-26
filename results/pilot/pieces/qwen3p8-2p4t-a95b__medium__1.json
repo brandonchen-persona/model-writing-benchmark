@@ -1,0 +1,20 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "medium",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 250,
+  "output_tokens": 2696,
+  "reasoning_tokens": 2508,
+  "cost_usd": 0.016676,
+  "finish_reason": "stop",
+  "seconds": 13.3,
+  "prompt_sha": "437c0e55d73c77eb",
+  "writer": "qwen3p8-2p4t-a95b",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You leave work already late, then the breeze turns a easy jog into a squinty, sniffly negotiation. At every green light you heat up, and at every red light the city air-conditioning kicks in. A windshell is the tiny jacket for those stop-and-go blocks, not for expedition weather.\n\nIt cuts chill from wind without cooking you under layers of trapped steam. Most pack down smaller than a banana and make less noise than a bag of crisp packets. But it is not a raincoat, not insulation, and not a substitute for visible kit after dark.\n\nChoose one with reflective details, a hood that behaves, and enough room for a long-sleeve shirt. If the forecast is uncertain, stash it in your pocket, and if it is mild and clear, leave it at home. Zip it before the first red light, unzip after the second, and keep moving like you planned."
+}

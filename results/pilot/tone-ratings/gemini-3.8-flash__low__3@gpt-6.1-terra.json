@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3483,
+  "output_tokens": 649,
+  "reasoning_tokens": 114,
+  "cost_usd": 0.006728,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "35a81686060d9f86",
+  "piece": "gemini-3.8-flash__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"You pull on the rain shell, start walking uphill, and find yourself damp with sweat within twenty minutes.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"A wooded valley route with modest elevation change rarely justifies bringing an extra layer alongside your rain shell.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If your rain jacket features pit zips and a supple fabric, you can sometimes vent well enough to manage without it.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"In open country where ridges catch steady weather, you might wear it from dawn until dusk.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"Around camp, it works well as a defensive skin over your insulation, protecting fragile down fabrics from cooking sparks or dirt.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"You are carrying a specialized tool for regulating convective heat loss, not an impenetrable shield.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A windshell will not keep you dry in a storm, but on breezy miles, it keeps you moving comfortably.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"You gain the thermal efficiency of a light fleece without the bulk\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"For trips across exposed terrain, that narrow function can reshape how you spend your waking hours on trail.\"}]}"
+}

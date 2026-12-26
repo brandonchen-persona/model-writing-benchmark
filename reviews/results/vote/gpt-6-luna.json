@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "medium",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 754,
+  "output_tokens": 1173,
+  "reasoning_tokens": 707,
+  "cost_usd": 0.000662,
+  "finish_reason": "stop",
+  "seconds": 11.9,
+  "prompt_sha": "b95cf56d6cae2683",
+  "text": "{\"criteria\":[{\"id\":\"C1\",\"vote\":\"keep\",\"reason\":\"First-read understanding is a distinct and important quality dimension.\",\"new_wording\":\"\",\"weight\":15},{\"id\":\"C2\",\"vote\":\"keep\",\"reason\":\"It checks whether the piece fulfills the requested substance while leaving length, format and style to the separate rule score.\",\"new_wording\":\"\",\"weight\":20},{\"id\":\"C3\",\"vote\":\"keep\",\"reason\":\"Audience fit matters independently of whether the piece is generally useful.\",\"new_wording\":\"\",\"weight\":10},{\"id\":\"C4\",\"vote\":\"change\",\"reason\":\"A reader-outcome focus makes this less likely to duplicate meeting the brief or fitting its stated audience.\",\"new_wording\":\"Reader value. The piece leaves its likely reader better able to make a relevant decision or understand something useful, whether or not the brief explicitly requests this. 1: no useful outcome. 3: some useful help, but limited or generic. 5: a clear, relevant decision aid or insight.\",\"weight\":15},{\"id\":\"C5\",\"vote\":\"change\",\"reason\":\"The criterion should work even when the brief does not specify a tone.\",\"new_wording\":\"Tone. The piece uses a tone that suits the subject and reader, and achieves and sustains any tone the brief requests. No tone is better than another. 1: absent when requested, or wrong for the brief or subject. 3: present in places, or forced. 5: appropriate, consistent and natural.\",\"weight\":10},{\"id\":\"C6\",\"vote\":\"keep\",\"reason\":\"Factual accuracy and honest qualification are essential in writing that may inform product choices.\",\"new_wording\":\"\",\"weight\":20},{\"id\":\"C7\",\"vote\":\"keep\",\"reason\":\"Economy and organization assess whether the piece uses its space effectively, distinct from meeting a required length.\",\"new_wording\":\"\",\"weight\":10}],\"quality_share\":70,\"share_reason\":\"Judged quality should carry most of the score, while the separately checked rules still receive substantial weight for compliance.\",\"quality_margin\":0.2,\"rules_margin\":5,\"margin_reason\":\"A 0.2-point quality margin matches the smallest gap the test can reliably detect, while a 5-percentage-point rules margin allows only a modest compliance difference.\"}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2607,
+  "output_tokens": 598,
+  "reasoning_tokens": 33,
+  "cost_usd": 0.005597,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "162275e2a9872fe6",
+  "piece": "gpt-6.2-sol__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Opening the front zip can vent heat before your base layer grows clammy.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell fits there, over the running shirt you would otherwise wear on a calmer day.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"If you stop at a crossing with sweat cooling on your back, closing it again can reduce the chill.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it behind for a short loop on a mild, still day if you can get indoors quickly.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some shells shed a brief drizzle, but sustained rain can soak through the fabric or enter at the seams.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Carry it on routes with long exposed stretches or a slow walk home, even if you start in sheltered streets.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"Put it on before you reach the open bridge, while you still have shelter to work the zip.\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

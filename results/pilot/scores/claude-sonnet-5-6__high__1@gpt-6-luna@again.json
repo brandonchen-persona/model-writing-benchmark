@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2035,
+  "output_tokens": 408,
+  "reasoning_tokens": 164,
+  "cost_usd": 0.000407,
+  "finish_reason": "stop",
+  "seconds": 2.7,
+  "prompt_sha": "dc51aabdc801b578",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "gpt-6-luna",
+  "variant": "again",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell fills that gap, often weighing no more than three fossilised emergency gels.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell fills that gap\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"however passionately you explain grams to the marshal\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts, alongside your waterproof when conditions demand.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"usually breathes better than your waterproof\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on before you shiver, unzip before you steam\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Your waterproof would help, but wearing it uphill is like slow-cooking in a freezer bag.\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

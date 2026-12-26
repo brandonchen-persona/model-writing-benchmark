@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2125,
+  "output_tokens": 2408,
+  "reasoning_tokens": 1906,
+  "cost_usd": 0.042495,
+  "finish_reason": "stop",
+  "seconds": 23.7,
+  "prompt_sha": "0d84d31d8a504088",
+  "piece": "claude-haiku-5-5__high__1",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"You generate heat on the bike, yet the wind steals it just as fast, so you swing from sweating to shivering.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 4,\n      \"quote\": \"A windshell fits into that gap as a thin outer layer that blocks wind and sits over whatever you are already wearing.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Cycling to work is a splendid plan until you reach the car park looking like you swam here in your work shirt.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 3,\n      \"quote\": \"Choose one with pit zips and a hem that stays put, and try it over your usual layers first.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It will not stop rain, and it will not warm you on its own, because it blocks wind rather than insulating.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Its real talent is adjusting easily: unzip on the climb, zip up on the fast descent, and leave your jumper alone.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"Cycling to work is a splendid plan until you reach the car park looking like you swam here in your work shirt.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 3\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

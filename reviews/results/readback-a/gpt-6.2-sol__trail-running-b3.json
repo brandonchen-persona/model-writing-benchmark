@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 323,
+  "output_tokens": 204,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.002686,
+  "finish_reason": "stop",
+  "seconds": 3.0,
+  "prompt_sha": "b00b0c8d69bb6df0",
+  "text": "{\n  \"reader\": \"Trail running club members who read the monthly newsletter. Most run three or four times a week, already own a waterproof jacket, and debate every gram of gear.\",\n  \"must\": [\n    \"Explain what a windshell adds for runners who already own a waterproof jacket.\",\n    \"Cover heat and sweat on climbs and chill on ridges and descents.\",\n    \"Give a practical way to decide when to wear a windshell, when to stow it, and when to leave it at home.\",\n    \"Weigh its weight and packed size honestly against its benefits.\",\n    \"Be clear on first reading and give these readers information worth their time.\",\n    \"Use words, examples, and assumptions that suit these readers, and keep the tone natural.\"\n  ],\n  \"avoid\": [\n    \"General running or layering basics.\",\n    \"Brand names.\",\n    \"False, invented, or overstated claims.\",\n    \"Padding.\",\n    \"Formulaic writing.\"\n  ]\n}"
+}

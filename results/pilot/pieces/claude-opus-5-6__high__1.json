@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "high",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 296,
+  "output_tokens": 1848,
+  "reasoning_tokens": 1547,
+  "cost_usd": 0.038144,
+  "finish_reason": "stop",
+  "seconds": 17.3,
+  "prompt_sha": "a8495f3be19a78a2",
+  "writer": "claude-opus-5-6",
+  "writer_level": "high",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You dress for the first cold mile, regret it by the second, then meet a red light on a windy corner and reconsider. Every stop turns a human furnace into a damp person standing in a draft. A windshell, the uninsulated jacket that resembles an ambitious sandwich bag, was made for this indecision.\n\nIt blocks most of the wind while letting out more sweat than a typical rain jacket. It shrugs off drizzle, but real rain gets through with little argument, and it has no insulation. Run hard on a mild night and you'll still get clammy, because no fabric can reason with someone chasing a green light.\n\nChoose a breathable one with a long zip, reflective details and no flapping, then add a light, because drivers can't admire what they can't see. Stuff it in a pocket on breezy evenings, and leave it home when it's warm or properly pouring. Unzip before you boil, then zip up at red lights with whatever dignity remains."
+}

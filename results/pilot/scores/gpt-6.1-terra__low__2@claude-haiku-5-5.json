@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3876,
+  "output_tokens": 1759,
+  "reasoning_tokens": 1008,
+  "cost_usd": 0.001267,
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "prompt_sha": "cc251533e58533db",
+  "piece": "gpt-6.1-terra__low__2",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell gives you a thin layer to put between your damp clothing and moving air.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"It suits runs where conditions change quickly but a heavier jacket would spend most of the day in your pack.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"On a long descent, it can slow the chill that follows when you stop working as hard.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"On a remote ridge, pack it where you can reach it without emptying your bag, and add warmer or waterproof layers when conditions demand them.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some jackets shed light drizzle for a short time, but they are not substitutes for waterproof shells in sustained rain.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Your pace may fall on uneven ground, and the warmth you counted on can disappear before you reach the descent.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"That reduced airflow helps preserve the warm air near your body, especially when your shirt is damp with sweat.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

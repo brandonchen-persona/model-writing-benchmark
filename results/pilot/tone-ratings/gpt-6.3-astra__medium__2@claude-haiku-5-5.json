@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3919,
+  "output_tokens": 1809,
+  "reasoning_tokens": 1016,
+  "cost_usd": 0.001296,
+  "finish_reason": "stop",
+  "seconds": 7.3,
+  "prompt_sha": "70e38e60d68933c6",
+  "piece": "gpt-6.3-astra__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Take it along if the wind is due to rise before you head back across the bridge.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A thin windshell fits over your usual running shirt and cuts the wind on exposed stretches.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"For the next six blocks, you face it head on, with sweat already soaking through the front of your shirt.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"On colder nights, put it on just before you leave the shelter of the buildings, while you still have some warmth to keep.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"A heavier top might leave you too warm on the sheltered streets that make up most of your route.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"In a jacket that blocks nearly all the wind, sweat can collect along your back even on a cold night.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The thin fabric provides little insulation if an injury leaves you walking the last few miles home.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Try the jacket over the thickest shirt you expect to wear, then swing your arms to check for pulling across the shoulders.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

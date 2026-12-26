@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-argon",
+  "level": "medium",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 221,
+  "output_tokens": 240,
+  "reasoning_tokens": null,
+  "cost_usd": 0.005684,
+  "finish_reason": "stop",
+  "seconds": 10.1,
+  "prompt_sha": "ff3c12e366e9d4e9",
+  "writer": "gemini-4-argon",
+  "writer_level": "medium",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You have already cut your toothbrush in half, yet you are still sweating in your rain shell or freezing in your base layer. Your puffy jacket is purely for camp, and hiking uphill in a waterproof jacket turns you into a human sous-vide pouch. A two-ounce windshell bridges that frustrating gap, keeping chilly ridgeline gusts off your torso without trapping a liter of your own sweat. \n\nThink of it as a featherweight forcefield that blocks the wind while breathing infinitely better than any waterproof membrane on the market. It handles brisk mornings and breezy passes like a champ, though it will fail miserably in a sustained downpour. Expect it to wet out in five minutes of real rain, because physics does not care how much money you spent on ultralight nylon. \n\nWhen buying one, look for a CFM rating around thirty-five so you are not just purchasing an expensive plastic garbage bag. Leave it at home for humid summer green-tunnel hikes, but definitely pack it for exposed alpine trips where those sixty grams earn their keep. Throw it on before you get cold, stuff it into your hipbelt pocket when the sun hits, and enjoy smugly checking your lighterpack."
+}

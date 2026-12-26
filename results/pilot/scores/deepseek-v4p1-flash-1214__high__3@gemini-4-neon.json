@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 3418,
+  "output_tokens": 3170,
+  "reasoning_tokens": 2472,
+  "cost_usd": 0.057804,
+  "finish_reason": "stop",
+  "seconds": 30.4,
+  "prompt_sha": "39706f4ae0c8e462",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Skip it when you would be comfortable standing still in a T-shirt and shorts. Wear it when that same test makes you fold your arms or look for shelter.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"If you still feel too warm, take it off and tie it around your waist by the sleeves.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"On a mild night, or when you are already warm from the walk to the meeting point, the same jacket will feel like too much.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Keep the light on your body or shoe rather than on the jacket, so you stay visible when the jacket comes off.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 4,\n      \"quote\": \"That matters at traffic lights, when you stop sweating but still stand in moving air.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"If the forecast says a warm evening with little wind, leave the windshell at home.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"Tuck the loose ends away from your legs so they do not catch your arm swing or a passing handlebar.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"none\",\n    \"score\": 1\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

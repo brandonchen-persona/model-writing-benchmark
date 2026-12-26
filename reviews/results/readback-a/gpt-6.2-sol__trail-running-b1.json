@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 96,
+  "output_tokens": 34,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000532,
+  "finish_reason": "stop",
+  "seconds": 2.9,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\n  \"reader\": \"trail runners\",\n  \"must\": [\"Write about windshell jackets for trail running.\"],\n  \"avoid\": []\n}"
+}

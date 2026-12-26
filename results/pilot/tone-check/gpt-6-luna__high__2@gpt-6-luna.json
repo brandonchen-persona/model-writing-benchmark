@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2640,
+  "output_tokens": 889,
+  "reasoning_tokens": 432,
+  "cost_usd": 0.000709,
+  "finish_reason": "stop",
+  "seconds": 6.3,
+  "prompt_sha": "f82483c13e5200f9",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a light outer layer for those unsettled stretches, worn over a running top rather than insulation.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose by forecast and route exposure, then check whether the hood and hem stay put while moving.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Put it on before you cool at a stop, and unzip it early if heat begins to gather.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A simple closure is easier to adjust at a red light.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Its purpose is to reduce wind exposure while letting enough heat and moisture escape during steady movement.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A noisy hood or damp cuffs can matter more than the shell\u2019s small packed size on a long urban outing.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Choose by forecast and route exposure\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"At crossings, along the river, or on exposed bridges\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

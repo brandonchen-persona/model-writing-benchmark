@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "medium",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 303,
+  "output_tokens": 62,
+  "reasoning_tokens": 24,
+  "cost_usd": 0.000613,
+  "finish_reason": "stop",
+  "seconds": 3.7,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\":\"B\",\"reason\":\"It makes the rating more consistent by judging the overall reader experience, allowing useful familiar phrases, and giving clearer scale anchors.\"}"
+}

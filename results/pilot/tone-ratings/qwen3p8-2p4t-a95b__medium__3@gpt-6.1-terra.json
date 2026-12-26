@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3352,
+  "output_tokens": 541,
+  "reasoning_tokens": 98,
+  "cost_usd": 0.006057,
+  "finish_reason": "stop",
+  "seconds": 87.6,
+  "prompt_sha": "1304e3ce54bd2904",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Use the windshell as the outer layer when the air is cool and breezy.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting slightly cool helps avoid overheating\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"a breathable shirt you already own\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"ride gently for the last few minutes and let air cool you before locking the bike\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"it should not block your hearing or turn with your head when you check traffic\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"use charged lights so others can see you ... Keep lights charged at your desk\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"long enough to cover your lower back when you lean forward on the bike\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"it should not block your hearing or turn with your head when you check traffic\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Keep lights charged at your desk so a late ride home does not catch you in the dark.\"}]}"
+}

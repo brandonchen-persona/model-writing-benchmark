@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6-luna",
+  "level": "medium",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 194,
+  "output_tokens": 1531,
+  "reasoning_tokens": 1323,
+  "cost_usd": 0.000785,
+  "finish_reason": "stop",
+  "seconds": 18.5,
+  "prompt_sha": "f3007c4083fb42b7",
+  "writer": "gpt-6-luna",
+  "writer_level": "medium",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "A chilly start, sweaty hill, and breezy ride home can make commuting clothes feel like a daily costume change. A windshell is a thin, usually uninsulated jacket worn over layers, blocking wind without the bulk of a winter coat. Think of it as a flexible outer layer, not a complete outfit or a portable sauna.\n\nWhile riding, it cuts wind chill and often breathes through fabric, vents, or an adjustable zipper. It may handle a brief sprinkle, but most windshells are neither reliably waterproof nor warm enough alone for deep cold. Pair it with insulation or rainwear as needed; hills, speed, forecast, and your personal thermostat matter.\n\nChoose a fit that works over your riding layers, allows movement, and has reflective details for dim rides. It packs small enough for a bag or desk drawer; leave a spare at work if forecasts enjoy plot twists. Put it on before you chill, unzip or remove it as effort rises, and let the showers handle the occasional layering defeat."
+}

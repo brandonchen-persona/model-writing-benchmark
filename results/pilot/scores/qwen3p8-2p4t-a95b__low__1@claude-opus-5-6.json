@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3090,
+  "output_tokens": 437,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.0211,
+  "finish_reason": "stop",
+  "seconds": 3.9,
+  "prompt_sha": "48d91fce395c8ddf",
+  "piece": "qwen3p8-2p4t-a95b__low__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Choose a simple, hoodless design if you want grams to tremble\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it when the forecast whispers cold wind; leave it at home if rain and calm are the forecast.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You already carry a rain jacket and a puffy, so why add a whisper-thin windshell?\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"on breezy ridges, your fleece breathes too well and your rain jacket turns you into a mobile sauna\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"blocks chill without making your shoulders sweaty\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It is not a rain jacket, not a puffy, and not a magic force field against a proper storm.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"the smug grin of someone wearing ninety grams of sanity\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

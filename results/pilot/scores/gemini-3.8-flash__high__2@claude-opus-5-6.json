@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3808,
+  "output_tokens": 1146,
+  "reasoning_tokens": 400,
+  "cost_usd": 0.038152,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "6b27758486d8b49a",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"You build heat along the straight avenues, but traffic lights force sudden stops that leave you shivering in damp fabric.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"pack the jacket down and carry it in your palm or waist belt\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"to blunt the draft without holding sweat\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Winter dusk turns city streets into cold corridors where wind gathers force between high walls.\"}], \"tone\": {\"name\": \"somber\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"to blunt the draft without holding sweat\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}]}"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "medium",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 296,
+  "output_tokens": 485,
+  "reasoning_tokens": 121,
+  "cost_usd": 0.005442,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "437c0e55d73c77eb",
+  "writer": "claude-sonnet-5-6",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You leave work feeling warm, jog two blocks, and meet the crosswind that lives between those two tall buildings. Then the light turns red, and you stand there in a damp shirt, bouncing like you urgently need a restroom. A windshell, a whisper-thin jacket that blocks wind without much bulk, is built for exactly this indignity.\n\nIt takes the bite out of gusts and holds a little warmth at long red lights, though it will not replace real layers on a bitter night. Many shrug off drizzle, but in steady rain most eventually surrender and cling to you like a produce bag. Sweat can also get trapped inside, so unzip before your torso becomes a private rainforest.\n\nChoose one with breathable fabric or vents, a zipper you can work with gloves on, and big reflective details, remembering that you still need lights because drivers are not psychic. If it is mild and still, leave it home; if you are unsure, stuff it into its pocket or tie it around your waist like it's 1996. Start zipped if you're chilly, open up once you're cooking, and zip back up before the walk to the train turns you into a popsicle."
+}

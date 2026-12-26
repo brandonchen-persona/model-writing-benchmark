@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "medium",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 1112,
+  "output_tokens": 1002,
+  "reasoning_tokens": 925,
+  "cost_usd": 0.004592,
+  "finish_reason": "stop",
+  "seconds": 9.9,
+  "prompt_sha": "637699e2834e8386",
+  "text": "```json\n{\n  \"add\": \"yes\",\n  \"reason\": \"It captures a major quality failure mode of generic AI templates on briefs that lack style rules, without relying purely on mechanical rule checks.\",\n  \"new_wording\": \"\",\n  \"weight\": 9.5,\n  \"brief_line\": \"yes\"\n}\n```"
+}

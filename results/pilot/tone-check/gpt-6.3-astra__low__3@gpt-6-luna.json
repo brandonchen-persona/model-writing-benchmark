@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3383,
+  "output_tokens": 870,
+  "reasoning_tokens": 403,
+  "cost_usd": 0.000773,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "62223eb0ae75639e",
+  "piece": "gpt-6.3-astra__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"On a calm evening, you may only feel chilly for the few minutes we spend outside before setting off.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Reflective details don\u2019t replace a light or the care you take checking for turning traffic before you step off the curb.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Try jogging a few steps with it there to see how much it bounces or pulls at your waistband.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If you\u2019re still too warm with the front wide open, step aside at the next crossing and take the jacket off.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell may shed a little drizzle, but it won\u2019t keep you dry in steady rain.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Those swings make it hard to judge what to wear for even a few miles around the neighborhood.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Try working the zip with one hand while wearing the gloves you use on cold nights.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A shell you carried for most of the run can feel particularly welcome on that walk.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2621,
+  "output_tokens": 494,
+  "reasoning_tokens": 54,
+  "cost_usd": 0.005091,
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "prompt_sha": "a33537d8f1e60b3b",
+  "piece": "claude-sonnet-5-6__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"It slows the moving air that strips warmth from wet skin\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"carry it when the trail climbs high or the day may end later than planned\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Open the zip when the climb begins again, and remove the jacket before your shirt grows heavy with sweat.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A heavy rain jacket can stop that wind, but it often traps enough sweat to leave you damp and clammy underneath.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Breathability varies widely, and the fabrics that resist wind most firmly tend to hold more heat and moisture on a steep climb.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on just before you reach the exposed ground, while warmth remains.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Thorns and rock can tear the thinnest cloth, and a pack may slowly wear it at the shoulders.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

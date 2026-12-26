@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5009,
+  "output_tokens": 1984,
+  "reasoning_tokens": 1173,
+  "cost_usd": 0.001493,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "aa6334f6ca2666a6",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Once warm, the simplest option is to tie the sleeves around your waist, which keeps the jacket out of the way until you need it again.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell earns its place on cool nights when the breeze is the main thing you feel.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Traffic lights make it harder, because sweat cools fast once you stop generating heat.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"It cannot stop the chill entirely, since wet skin keeps losing heat, but it makes the wait noticeably easier.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Turning vehicles are a common cause of collisions with people on foot, so check junctions even on a green light.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"If it feels clammy within the first mile, the night was probably too warm for it, and next time you can leave it at home.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A wrong guess is easy to put right, so judge the air honestly before you head out.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"so judge the air honestly before you head out.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

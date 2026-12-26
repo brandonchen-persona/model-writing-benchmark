@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2604,
+  "output_tokens": 1077,
+  "reasoning_tokens": 539,
+  "cost_usd": 0.000799,
+  "finish_reason": "stop",
+  "seconds": 14.0,
+  "prompt_sha": "00fe5ac58c489fe5",
+  "piece": "gemini-4-argon__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell occupies the narrow space between overheating in a rain jacket and shivering in a shirt.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it in your vest on dry days with cold gusts, since it packs down to the size of a clenched fist.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Leave it behind when heavy rain threatens the high country, as only a taped waterproof shell will keep you safe then.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Put the layer on before you leave the shelter of the valley, while your body still holds enough warmth to trap.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"That sudden chill drains your body heat and stiffens your muscles before the descent even begins.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"Its DWR finish will shed light mist or dry snow for ten to fifteen minutes before failing.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Stow it in a front pocket once you drop back into the quiet timber, before fresh sweat builds up again.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell occupies the narrow space between overheating in a rain jacket and shivering in a shirt.\"}],\"tone\":{\"name\":\"somber\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A slight draft still passes through the weave, which prevents you from overheating on the next incline. Its DWR finish will shed light mist or dry snow for ten to fifteen minutes before failing. \u2026 only a taped waterproof shell will keep you safe then.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

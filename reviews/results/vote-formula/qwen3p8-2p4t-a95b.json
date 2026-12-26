@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "xhigh",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 1177,
+  "output_tokens": 2987,
+  "reasoning_tokens": 2902,
+  "cost_usd": 0.020276,
+  "finish_reason": "stop",
+  "seconds": 20.1,
+  "prompt_sha": "01308763316914a5",
+  "text": "{\n  \"add\": \"no\",\n  \"reason\": \"Formulaic phrasing is already handled by style-guide rules where they exist and by the existing audience, tone, economy, and real-reader criteria, so adding it would double-count without a clear gap.\",\n  \"new_wording\": \"\",\n  \"weight\": 0,\n  \"brief_line\": \"no\"\n}"
+}

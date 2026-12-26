@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2624,
+  "output_tokens": 534,
+  "reasoning_tokens": 102,
+  "cost_usd": 0.005294,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "eaa8b29194fbe70d",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Selecting the right piece requires looking at air permeability\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"The fabric also provides zero insulation of its own\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Walking in only a base layer invites a deep chill that drains your strength over the miles.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Walking in only a base layer invites a deep chill that drains your strength over the miles.\"}]}"
+}

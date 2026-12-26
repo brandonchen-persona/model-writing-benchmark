@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2081,
+  "output_tokens": 2241,
+  "reasoning_tokens": 1906,
+  "cost_usd": 0.001657,
+  "finish_reason": "stop",
+  "seconds": 10.6,
+  "prompt_sha": "166bd6e4efe680f7",
+  "piece": "gemini-4-neon__medium__1",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell solves this chilly dilemma by blocking rogue breezes without weighing you down.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it behind on mild or pouring nights, though most pack into a pocket if you misjudge the weather. Unzip it mid-run to vent excess sweat, then zip up before the next red light steals your warmth.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"awkward traffic-light pauses ... distracted evening commuters ... gusts between buildings\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it behind on mild or pouring nights, though most pack into a pocket if you misjudge the weather. Unzip it mid-run to vent excess sweat, then zip up before the next red light steals your warmth.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"It provides no actual insulation either ... Choose a bright, reflective jacket so distracted evening commuters actually spot you in the dark.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Unzip it mid-run to vent excess sweat, then zip up before the next red light steals your warmth.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"solves this chilly dilemma ... mobile sauna ... soggy cling-wrap ... featherweight layer\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

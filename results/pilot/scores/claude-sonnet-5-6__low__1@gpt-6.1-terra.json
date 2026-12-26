@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2101,
+  "output_tokens": 341,
+  "reasoning_tokens": 76,
+  "cost_usd": 0.003806,
+  "finish_reason": "stop",
+  "seconds": 6.4,
+  "prompt_sha": "60e57b85f08101fa",
+  "piece": "claude-sonnet-5-6__low__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Choose by air permeability as well as weight\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it for breezy, cool, mostly dry routes, but leave it home if your rain jacket breathes well enough\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Your puffy would turn you into a dumpling within ten minutes, while your rain jacket would gently steam you like one.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Stash it in a hip-belt pocket and put it on *before* you're shivering\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"It is not waterproof, however, and its water-repellent finish will surrender to steady rain\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose by air permeability as well as weight\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"a windshell buried beneath five days of food is just a rumor\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

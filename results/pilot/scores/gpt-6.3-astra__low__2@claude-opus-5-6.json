@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3818,
+  "output_tokens": 735,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.029972,
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "prompt_sha": "c651e669828fec75",
+  "piece": "gpt-6.3-astra__low__2",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell gives you a thin layer over your hiking shirt that cuts the wind while you keep moving.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You still have enough climbing ahead to make a fleece uncomfortably warm under your pack.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"the decision to carry those extra ounces depends largely on how much time the route leaves you exposed\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Put it on while you still have shelter and adjust the front zip as you warm up on the climb.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"reach forward to check that the cuffs still cover your wrists\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

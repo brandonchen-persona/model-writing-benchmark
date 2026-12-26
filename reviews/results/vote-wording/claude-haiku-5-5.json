@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "medium",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 456,
+  "output_tokens": 331,
+  "reasoning_tokens": 129,
+  "cost_usd": 0.000211,
+  "finish_reason": "stop",
+  "seconds": 2.5,
+  "prompt_sha": "4d0aad32fa90ee9f",
+  "text": "{\"choice\": \"B\", \"reason\": \"Version B is the stronger criterion. It asks whether the wording and moves seem chosen for this subject and reader, and it tells the judge to weigh the effect across the whole piece rather than tally patterns. That avoids penalizing a familiar phrase that does useful work. Its scale anchors are also clearer: 1 means stock patterns dominate, 3 means patterns a reader would notice among otherwise specific writing, and 5 means none a reader would notice. Version A's scale is vaguer ('reads as formula throughout') and its counting frame invites mechanical scoring.\"}"
+}

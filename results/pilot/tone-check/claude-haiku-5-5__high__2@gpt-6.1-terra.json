@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2644,
+  "output_tokens": 570,
+  "reasoning_tokens": 105,
+  "cost_usd": 0.005494,
+  "finish_reason": "stop",
+  "seconds": 7.7,
+  "prompt_sha": "be0588444420bb3f",
+  "piece": "claude-haiku-5-5__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell sits between a base layer and a rain jacket, for the stretches when the air is cold and the rain has not yet begun.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Whether it belongs in the pack at all depends mostly on the route and the season.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Leaving it behind is reasonable on a warm, sheltered trail you know well, if the forecast and terrain support that choice.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it on any route where wind could turn a mild day cold\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"most weigh between 70 and 150 grams\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"since a shell that stays folded in the pack cannot help\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A hiker who has climbed hard feels sweat go cold the moment the pace drops at the top.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":true,\"quote\":\"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"most weigh between 70 and 150 grams\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"since a shell that stays folded in the pack cannot help\"}]}"
+}

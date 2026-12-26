@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2596,
+  "output_tokens": 549,
+  "reasoning_tokens": 84,
+  "cost_usd": 0.005341,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "5a2368b44ae4fb0d",
+  "piece": "gpt-6.2-sol__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Fabrics vary in how much air they let through, so a shell that feels right on a descent may feel stifling on a sustained climb.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin layer you pull over your running shirt to slow that heat loss.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Carry it where you can reach it without emptying your vest onto wet ground.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"You can leave it behind on a short, sheltered loop in mild, settled weather. On exposed routes, consider how slowly you might have to walk back if you turn an ankle.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish can shed a brief sprinkle, but sustained rain can soak through.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Zip up before the ridge, then vent or stow the shell as you drop back into shelter.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Put it on before a long stretch of exposure, while your fingers still work the zipper easily.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

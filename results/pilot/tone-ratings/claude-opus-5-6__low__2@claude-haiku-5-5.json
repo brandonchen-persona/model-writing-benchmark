@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4022,
+  "output_tokens": 1886,
+  "reasoning_tokens": 1093,
+  "cost_usd": 0.001345,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "897a3736486aee20",
+  "piece": "claude-opus-5-6__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell belongs in this gap, as a thin layer of woven nylon or polyester that often weighs between 2 and 5 ounces.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Leave the jacket at home when the route stays in sheltered forest on warm nights, or when your rain shell breathes well enough to walk in.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Begin with air permeability, often listed in CFM, because it governs how the jacket feels on a hard climb.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you carry it, keep it in a hip belt or outer pocket, since a layer buried under your tent tends to stay there while you grow cold.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"The DWR finish sheds mist and a brief shower, but steady rain soaks through, and the finish fades with wear and washing.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It has almost no insulation of its own, so it will not keep you warm for long once you stop and your body cools.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A good windshell blocks most wind and still lets much of your sweat escape as vapor.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

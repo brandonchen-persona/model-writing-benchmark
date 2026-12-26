@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2656,
+  "output_tokens": 966,
+  "reasoning_tokens": 469,
+  "cost_usd": 0.000749,
+  "finish_reason": "stop",
+  "seconds": 6.3,
+  "prompt_sha": "17b06cd80d08ff5d",
+  "piece": "claude-haiku-5-5__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell sits between a base layer and a rain jacket, for the stretches when the air is cold and the rain has not yet begun.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choosing one starts with fit, since a hood that cannot be cinched will rarely get worn on a cold ridge.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Carry it on any route where wind could turn a mild day cold, since a shell that stays folded in the pack cannot help.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leaving it behind is reasonable on a warm, sheltered trail you know well, if the forecast and terrain support that choice.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Most models breathe enough that a hiker working uphill can wear one for a while, though sweat still builds over long climbs.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Its water repellency fades with dirt and use, so a tired shell should be washed and re-treated before a trip.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Choosing one starts with fit\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Whether it belongs in the pack at all depends mostly on the route and the season.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Its main job is to stop wind from pulling heat out of the layers beneath\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

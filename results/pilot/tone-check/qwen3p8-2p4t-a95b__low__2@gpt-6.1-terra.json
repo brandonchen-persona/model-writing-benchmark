@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2549,
+  "output_tokens": 481,
+  "reasoning_tokens": 53,
+  "cost_usd": 0.004954,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "0bb2e00d8dfb17e2",
+  "piece": "qwen3p8-2p4t-a95b__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"the shell wets out and the body underneath has little reserve\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell fits that narrow trouble.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"a traffic light in freezing air\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If the day is calm and mild, leaving it at home is not a failure.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"It also cannot move much moisture if you push hard\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It stands between your base layer and the kind of wind that makes an easy run feel harsh.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"City running rarely asks for one garment to solve the whole weather.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It stands between your base layer and the kind of wind that makes an easy run feel harsh.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"It also cannot move much moisture if you push hard\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"City running rarely asks for one garment to solve the whole weather.\"}]}"
+}

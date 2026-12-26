@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2056,
+  "output_tokens": 312,
+  "reasoning_tokens": 55,
+  "cost_usd": 0.003616,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "22c347761a6035e1",
+  "piece": "claude-opus-5-6__medium__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell fills that gap: a thin, breathable layer for when you're moving\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it for exposed ridges, cool mornings and buggy camps, but leave it home on sheltered, warm or relentlessly wet trips.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"sweating in your rain jacket like a burrito in foil\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Choose breathability over total windproofing if you run hot\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"traps a surprising amount of warmth\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Keep it in an outside pocket, put it on before you're shivering, and vent it before you're soup.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"in real rain it becomes a wet napkin with a zipper\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 2123,
+  "output_tokens": 370,
+  "reasoning_tokens": null,
+  "cost_usd": 0.015892,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "cdd43f53a6e48d29",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "gemini-4-argon",
+  "variant": "again",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs. If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs. Start zipped, then vent early\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"But it is not rain armor: sustained rain will soak through, and wind-blocking fabrics still trap some heat.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"mid-run jacket negotiations with your own sleeves.\"}], \"tone\": {\"name\": \"none\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

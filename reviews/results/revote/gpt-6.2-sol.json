@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "medium",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 7072,
+  "output_tokens": 914,
+  "reasoning_tokens": 395,
+  "cost_usd": 0.023284,
+  "finish_reason": "stop",
+  "seconds": 14.1,
+  "prompt_sha": "bbee6816897d0ef6",
+  "text": "{\n  \"votes\": [\n    {\"id\": \"M1\", \"vote\": \"yes\"},\n    {\"id\": \"M2\", \"vote\": \"yes\"},\n    {\"id\": \"M3\", \"vote\": \"yes\"},\n    {\"id\": \"M4\", \"vote\": \"yes\"},\n    {\"id\": \"M5\", \"vote\": \"yes\"},\n    {\"id\": \"M6\", \"vote\": \"yes\"},\n    {\"id\": \"M7\", \"vote\": \"yes\"},\n    {\"id\": \"M8\", \"vote\": \"yes\"},\n    {\"id\": \"M9\", \"vote\": \"yes\"},\n    {\"id\": \"M10\", \"vote\": \"yes\"},\n    {\"id\": \"M11\", \"vote\": \"yes\"},\n    {\"id\": \"M12\", \"vote\": \"yes\"},\n    {\"id\": \"M13\", \"vote\": \"yes\"},\n    {\"id\": \"M14\", \"vote\": \"yes\"},\n    {\"id\": \"M15\", \"vote\": \"yes\"},\n    {\"id\": \"M16\", \"vote\": \"yes\"},\n    {\"id\": \"M17\", \"vote\": \"yes\"},\n    {\"id\": \"M18\", \"vote\": \"yes\"},\n    {\"id\": \"M19\", \"vote\": \"yes\"},\n    {\"id\": \"M20\", \"vote\": \"yes\"},\n    {\"id\": \"M21\", \"vote\": \"no\"},\n    {\"id\": \"M22\", \"vote\": \"yes\"},\n    {\"id\": \"M23\", \"vote\": \"yes\"},\n    {\"id\": \"M24\", \"vote\": \"yes\"},\n    {\"id\": \"M25\", \"vote\": \"yes\"},\n    {\"id\": \"M26\", \"vote\": \"yes\"},\n    {\"id\": \"M27\", \"vote\": \"yes\"},\n    {\"id\": \"M28\", \"vote\": \"no\"},\n    {\"id\": \"M29\", \"vote\": \"yes\"},\n    {\"id\": \"M30\", \"vote\": \"yes\"},\n    {\"id\": \"M31\", \"vote\": \"yes\"},\n    {\"id\": \"M32\", \"vote\": \"yes\"},\n    {\"id\": \"M33\", \"vote\": \"yes\"},\n    {\"id\": \"M34\", \"vote\": \"yes\"},\n    {\"id\": \"M35\", \"vote\": \"yes\"},\n    {\"id\": \"M36\", \"vote\": \"yes\"}\n  ]\n}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 5127,
+  "output_tokens": 1744,
+  "reasoning_tokens": 988,
+  "cost_usd": 0.027694,
+  "finish_reason": "stop",
+  "seconds": 11.0,
+  "prompt_sha": "8e5533c7bc934377",
+  "piece": "gemini-4-neon__low__3",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Even when you carry both on a changeable day, fifty extra grams buys a layer you will wear for hours instead of minutes.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave the windshell at home on warm summer runs below the treeline, or whenever steady rain already puts a waterproof on your back.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"For anyone who weighs their vest before a long run, carrying a second shell can feel like duplication.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Pull it on five minutes before you reach an exposed ridge, while you still carry warmth from the climb.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Ultralight fabrics under 60 grams often feel nearly airtight and trap sweat almost like a rain shell.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"That small adjustment keeps your effort steady instead of alternating between overheating and shivering.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A windshell has clear limits when the weather turns against you.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"That small adjustment keeps your effort steady instead of alternating between overheating and shivering.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Wet nylon loses much of its ability to block wind chill, leaving you colder than expected.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell has clear limits when the weather turns against you.\"}]}"
+}

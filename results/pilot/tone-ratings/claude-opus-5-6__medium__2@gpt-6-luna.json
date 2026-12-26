@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2690,
+  "output_tokens": 913,
+  "reasoning_tokens": 417,
+  "cost_usd": 0.000726,
+  "finish_reason": "stop",
+  "seconds": 5.4,
+  "prompt_sha": "2a6d53a72ba0c127",
+  "piece": "claude-opus-5-6__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"The sweat you raised on the last climb goes cold against your chest, and the miles left to run seem longer than they did.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell sits in the space between, a single thin layer of woven nylon or polyester worn over a shirt.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"When you stop at a long red light, the cold returns quickly.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Start with it zipped if your route opens into the wind, then loosen it at the neck before the sweat builds.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Near freezing, it needs a warmer layer beneath it, and in a downpour a proper rain jacket is the safer choice.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Most fold small enough for a pocket or a waist belt, so carrying one costs little on a day when the forecast is uncertain.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Tall streets funnel moving air, and bridges and riverside paths offer little to hide behind.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"A heavier jacket would answer the cold, but within ten minutes it is often damp inside and hanging from your waist. A windshell sits in the space between\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

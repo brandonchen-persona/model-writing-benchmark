@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2655,
+  "output_tokens": 2181,
+  "reasoning_tokens": 1593,
+  "cost_usd": 0.02034,
+  "finish_reason": "stop",
+  "seconds": 12.6,
+  "prompt_sha": "2872a41461ec4aee",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Sweat escapes more easily than through most waterproof jackets, though a hard climb will still leave the sleeves damp.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"Many windshells weigh around 100 grams and pack down to the size of an apple, so carry one on any exposed or remote route. Leave it at home for a short, sheltered loop in warm, settled weather.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Many windshells have a DWR finish, which sheds mist and brief showers until it wears down. In steady rain the fabric soaks through and clings cold to your arms.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"A body that is barely moving makes little heat, and evening does not wait for it.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"You climb for an hour in a damp shirt, and at the ridge the wind finds every wet inch of it.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

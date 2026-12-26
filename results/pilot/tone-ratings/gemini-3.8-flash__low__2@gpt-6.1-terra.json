@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2591,
+  "output_tokens": 603,
+  "reasoning_tokens": 100,
+  "cost_usd": 0.005606,
+  "finish_reason": "stop",
+  "seconds": 8.0,
+  "prompt_sha": "ffe76236c1f0a24e",
+  "piece": "gemini-3.8-flash__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"It traps still air in the weave of your base layer while deflecting the relentless draft of your forward motion.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A thin windshell jacket sits between these two failures, acting as an outer barrier over light insulating clothes.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Pick a cut long enough in the lower back to cover your waistband when bent over the handlebars.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"use the front zipper on flat stretches to vent heat before perspiration builds inside the sleeves\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"the light fabric saturates after ten minutes of steady downpour\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A thin windshell jacket sits between these two failures\"}],\"tone\":{\"thoughtful\":2,\"funny\":1,\"somber\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"Bulky winter coats offer a false shelter because they trap moisture until you soak from within. A thin windshell jacket sits between these two failures\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"the light fabric saturates after ten minutes of steady downpour\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"The shell merely manages heat loss, keeping your chest protected until you reach the bicycle racks.\"}]}"
+}

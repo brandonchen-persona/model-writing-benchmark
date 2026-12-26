@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 98,
+  "output_tokens": 136,
+  "reasoning_tokens": 102,
+  "cost_usd": 0.000778,
+  "finish_reason": "stop",
+  "seconds": 26.2,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\":\"People interested in ultralight hiking\",\"must\":[\"Write about windshell jackets for ultralight hiking.\"],\"avoid\":[]}"
+}

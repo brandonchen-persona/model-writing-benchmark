@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4848,
+  "output_tokens": 2357,
+  "reasoning_tokens": 1591,
+  "cost_usd": 0.001663,
+  "finish_reason": "stop",
+  "seconds": 9.7,
+  "prompt_sha": "ce340e809eac280d",
+  "piece": "gpt-6.3-astra__high__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A jacket that feels just right outside the house can feel stifling by the top of the first hill.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"As mornings get colder, switch to a long-sleeved top, then add a thin fleece between it and the shell.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"If you tend to sweat, try a synthetic sports shirt next to your skin, as it usually dries faster than cotton.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Check the forecast for the ride home as well as the ride in. If both trips look warm and calm, leave the shell at home and ride in a T-shirt.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A windshell may shed a brief shower, but in steady rain water can soak through the fabric or seep in at the seams.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Carrying your bag on a rear bike rack also lets more air reach your back than wearing a backpack does.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"The short walk from your door to your bike tells you surprisingly little about how warm you\u2019ll feel halfway to work.\"}], \"tone\": {\"name\": \"none\", \"score\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

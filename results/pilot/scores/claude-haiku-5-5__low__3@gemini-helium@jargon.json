@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 3488,
+  "output_tokens": 2162,
+  "reasoning_tokens": 1599,
+  "cost_usd": 0.021447,
+  "finish_reason": "stop",
+  "seconds": 12.5,
+  "prompt_sha": "7bca44224c2a2dde",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gemini-helium",
+  "variant": "jargon",
+  "text": "```json\n{\"scores\": [{\"id\": \"C1\", \"score\": 3, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A windshell is not waterproof, and in steady rain the fabric will eventually soak through.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Riding to work for the first time raises a simple problem. You leave in one kind of weather and arrive in another.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}\n```"
+}

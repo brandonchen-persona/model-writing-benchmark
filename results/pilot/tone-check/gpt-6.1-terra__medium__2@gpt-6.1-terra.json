@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2577,
+  "output_tokens": 511,
+  "reasoning_tokens": 75,
+  "cost_usd": 0.005132,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "dfd5e6bb2a0e3cf1",
+  "piece": "gpt-6.1-terra__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell gives you a light outer layer that slows moving air before it reaches your clothing.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Wear it over a jersey or a thin wool layer, with warmer insulation underneath on colder days.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Choose a jacket that fits over your usual layers without pulling across your shoulders when you reach the handlebars.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Leave it at home when the forecast is warm and calm, provided you have enough clothing for a delay.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Most windshells breathe better than waterproof jackets\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"On a long climb, you may need to open the front zip before sweat accumulates.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"At traffic lights, that difference can matter when sweat begins to cool against your skin.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Most windshells breathe better than waterproof jackets\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

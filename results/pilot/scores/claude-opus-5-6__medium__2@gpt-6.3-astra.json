@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2604,
+  "output_tokens": 508,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.041152,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "7800a6e860dfcc02",
+  "piece": "claude-opus-5-6__medium__2",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell sits in the space between, a single thin layer of woven nylon or polyester worn over a shirt.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Start with it zipped if your route opens into the wind, then loosen it at the neck before the sweat builds.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Tall streets funnel moving air, and bridges and riverside paths offer little to hide behind.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Look for a close fit that does not flap, a zip you can work with cold fingers, and reflective details for unlit crossings. Most fold small enough for a pocket or a waist belt, so carrying one costs little on a day when the forecast is uncertain.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Leave it at home when the air is still and mild, for it will only hold the heat in.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The trade is an old one, since tightly woven fabric holds back more air and also traps more sweat.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Keep it on for the slow walk back to your door, when your body cools and the street is no warmer than before.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Leave it at home when the air is still and mild, for it will only hold the heat in.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

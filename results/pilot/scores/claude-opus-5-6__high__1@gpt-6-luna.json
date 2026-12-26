@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2049,
+  "output_tokens": 543,
+  "reasoning_tokens": 274,
+  "cost_usd": 0.000476,
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "prompt_sha": "994094a0fe24094f",
+  "piece": "claude-opus-5-6__high__1",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"It blocks most of the wind while letting out more sweat than a typical rain jacket.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell, the uninsulated jacket ... was made for this indecision.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"then meet a red light on a windy corner\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Unzip before you boil, then zip up at red lights\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"the uninsulated jacket that resembles an ambitious sandwich bag\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"It blocks most of the wind while letting out more sweat than a typical rain jacket.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Choose a breathable one with a long zip, reflective details and no flapping\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"no fabric can reason with someone chasing a green light\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

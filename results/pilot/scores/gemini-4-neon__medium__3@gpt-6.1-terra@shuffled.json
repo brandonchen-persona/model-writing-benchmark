@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3301,
+  "output_tokens": 660,
+  "reasoning_tokens": 173,
+  "cost_usd": 0.006601,
+  "finish_reason": "stop",
+  "seconds": 8.5,
+  "prompt_sha": "5f616ffc890753c7",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "shuffled",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A coat that feels right at your front door can feel stifling ten minutes later on a slight uphill.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"As temperatures drop, switch to a long-sleeved top, then add a light fleece or wool sweater for winter.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"When you still arrive sweaty, the office showers let you rinse off and change into dry work clothes.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"On gentler rides where a shower feels unnecessary, a spare shirt and small towel in your bag handle most dampness.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Unzipping halfway before a hill stops sweat from building up\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"This modular habit matches your comfort to the forecast without requiring a separate jacket for each season.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A coat that feels right at your front door can feel stifling ten minutes later on a slight uphill.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":true,\"quote\":\"Most windshells fold into a pocket or compress to apple size\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Unzipping halfway before a hill stops sweat from building up\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"This modular habit matches your comfort to the forecast without requiring a separate jacket for each season.\"}]}"
+}

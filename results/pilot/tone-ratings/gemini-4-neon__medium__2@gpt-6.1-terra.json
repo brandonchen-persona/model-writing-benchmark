@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2618,
+  "output_tokens": 541,
+  "reasoning_tokens": 62,
+  "cost_usd": 0.005323,
+  "finish_reason": "stop",
+  "seconds": 10.4,
+  "prompt_sha": "f0f530ec7a50b5be",
+  "piece": "gemini-4-neon__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A chest zip or a snap at the sternum lets you vent heat on steep grades without stopping to remove the garment.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell occupies the narrow margin between those two outcomes.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On an exposed traverse, that barrier keeps a thin layer of warm air close to your skin.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Pack the jacket in your vest whenever the forecast calls for strong gusts or a sharp drop in temperature. Leave it at home on calm, humid mornings under tree cover\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Sustained rain will soak through the weave within minutes\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Cold air hitting a damp shirt at the top of a climb drains body heat quickly. Sweat from the ascent turns against you the moment the trees thin out and the ridge opens.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"A chest zip or a snap at the sternum lets you vent heat on steep grades without stopping to remove the garment.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Sustained rain will soak through the weave within minutes\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

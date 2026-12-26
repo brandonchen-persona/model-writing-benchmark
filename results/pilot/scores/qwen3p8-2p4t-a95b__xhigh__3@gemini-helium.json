@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 3311,
+  "output_tokens": 2606,
+  "reasoning_tokens": 1755,
+  "cost_usd": 0.024511,
+  "finish_reason": "stop",
+  "seconds": 17.9,
+  "prompt_sha": "615f3db8f46a4e59",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__3",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell sits between them as a thin barrier against moving air.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Over several days, it earns its carried weight only in windy moving hours, not while it stays in the pack.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Stow it in an outside pocket so you can use it without stopping for the pack.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Carry one when your route has long exposed sections and cool, windy mornings.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"In wet brush or mist, it may shed light moisture for a short time, but it will not stay dry.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"Compared with a rain jacket, a windshell is usually lighter and more breathable.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 3,\n      \"quote\": \"The question is whether that small margin appears often enough on your route to justify another garment.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": true,\n      \"quote\": \"For a multi-day route, base the choice on how often wind, damp clothes and small chills overlap.\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": true,\n      \"quote\": \"Its value comes from managing the air next to your clothes while you move.\"\n    }\n  ]\n}\n```"
+}

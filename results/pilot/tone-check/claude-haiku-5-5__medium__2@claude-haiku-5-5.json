@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3943,
+  "output_tokens": 1905,
+  "reasoning_tokens": 1120,
+  "cost_usd": 0.001347,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "ba7cec0633d69263",
+  "piece": "claude-haiku-5-5__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Its job is to keep moving air off the body while the layers beneath handle warmth and sweat.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"It sits over a base layer and a light midlayer, so warmth can be adjusted by adding or removing one piece.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Open the front on climbs before sweat builds beneath it, and zip it again on the descent.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A windshell adds almost no warmth, so a rider in deep cold still needs insulation beneath it.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Its job is to keep moving air off the body while the layers beneath handle warmth and sweat.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Accepting those limits is what makes the jacket useful, since it works best in the conditions it was built for.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"The ride to work starts in cold air and ends in a heated office\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

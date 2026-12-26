@@ -1,0 +1,8 @@
+{
+  "base_url": "https://your-gateway.example/v1",
+  "token_command": ["/path/to/a/script/that/prints/a/token"],
+  "model_ids": {"claude-haiku-5-5": "claude-haiku-5-5", "gpt-6-luna": "gpt-6-luna"},
+  "answered_header": "name-of-the-response-header-that-names-the-model",
+  "concurrency": 5,
+  "limit_usd": 20
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2115,
+  "output_tokens": 1744,
+  "reasoning_tokens": 1385,
+  "cost_usd": 0.032505,
+  "finish_reason": "stop",
+  "seconds": 13.2,
+  "prompt_sha": "c8ffb7e6ce9bb928",
+  "piece": "gpt-6.2-sol__high__1",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A thin woven windshell cuts the breeze, slowing heat loss without adding much insulation.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Your waterproof blocks wind too, but it can feel like overkill on a dry run.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Choose one that fits over your usual layers and has a zipper you can work with cold fingers, then argue about the grams.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"Pack it for exposed ridges or breezy descents, and leave it at home for a warm, sheltered loop. Pull it on before you get chilled, and unzip it on climbs before you turn it into a portable steam room.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"More air-permeable fabrics usually feel less clammy on climbs, though they let more wind through.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"A windshell fills that gap without making your pack much heavier.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"A water-repellent finish may shrug off a brief sprinkle, but in steady rain, congratulations: you\u2019re wearing a wet shirt with a zipper.\"}], \"tone\": {\"name\": \"funny\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

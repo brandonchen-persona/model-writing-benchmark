@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5271,
+  "output_tokens": 1984,
+  "reasoning_tokens": 1181,
+  "cost_usd": 0.001519,
+  "finish_reason": "stop",
+  "seconds": 8.7,
+  "prompt_sha": "a248872e6b9e4b4e",
+  "piece": "gpt-6.1-terra__low__3",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell gives you a light outer layer that reduces the chill of moving air without the bulk of a winter coat.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Starting slightly cool should not mean shivering or having numb fingers while you wait for traffic lights.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You can wear one over ordinary clothes, and you do not need a cycling kit to begin commuting.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Before buying anything, try a short ride in ordinary clothes and note where you felt too hot or cold.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Reflective details help you be seen when light reaches them, particularly after dark. They do not replace front and rear bike lights, which you should use in poor light and as required by local law.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The new racks and showers give you somewhere to leave the bike and a chance to freshen up before work.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell fits best as one part of a flexible set of layers, rather than as the answer to every forecast.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"After a few commutes, adjust what you carry to match the weather, your pace and the facilities available at work.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

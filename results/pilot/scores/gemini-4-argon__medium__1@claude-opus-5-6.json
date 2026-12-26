@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3183,
+  "output_tokens": 491,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.022552,
+  "finish_reason": "stop",
+  "seconds": 4.1,
+  "prompt_sha": "87f5e87b007a3d0a",
+  "piece": "gemini-4-argon__medium__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"look for a CFM rating around thirty-five so you are not just purchasing an expensive plastic garbage bag\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A two-ounce windshell bridges that frustrating gap, keeping chilly ridgeline gusts off your torso\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"enjoy smugly checking your lighterpack\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it at home for humid summer green-tunnel hikes, but definitely pack it for exposed alpine trips where those sixty grams earn their keep\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"turns you into a human sous-vide pouch\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"breathing infinitely better than any waterproof membrane on the market\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Throw it on before you get cold, stuff it into your hipbelt pocket when the sun hits\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Think of it as a featherweight forcefield\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3255,
+  "output_tokens": 1283,
+  "reasoning_tokens": 625,
+  "cost_usd": 0.000967,
+  "finish_reason": "stop",
+  "seconds": 9.7,
+  "prompt_sha": "e7e7e469f4dd45c6",
+  "piece": "gemini-helium__medium__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell covers that gap by blocking most wind while letting far more vapor escape than a rain membrane.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Its weight is minimal among clothing items, yet it still costs pack weight across several days if unused.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"A breathable rain shell with generous vents narrows the gap enough that a windshell often stays home.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Dry, windy routes above treeline make the stronger case, especially alongside a minimal rain shell with weak venting.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"A rain shell blocks the breeze, though its waterproof membrane traps vapor even with vents open.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"That versatility moves one garment smoothly from active climbing to camp evenings without much space.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"The real question is whether its hours of wear justify carrying another shell over those days.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":true,\"quote\":\"While moving, a windshell works best on sustained open passes and brisk descents out of the sun. Over a thin fleece or base layer, it handles a wide swing in effort and temperature. At rest stops, slipping it on before sweat cools delays the need to unpack your puffy. In camp, it layers over your insulation to cut drafts while you cook outside your shelter. Under a breezy tarp, wearing it over your sleep clothes blocks cold air creeping through quilt shells. That versatility moves one garment smoothly from active climbing to camp evenings without much space. On exposed trips, hikers often wear it far longer than either their rain shell or insulated jacket.\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"Unlike an insulated layer, it adds almost no loft, so you can climb hard without overheating as fast. Unlike a rain jacket, it packs tiny and pulls on quickly without sticking damply to your arms.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"That versatility moves one garment smoothly from active climbing to camp evenings without much space.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A rain shell blocks the breeze, though its waterproof membrane traps vapor even with vents open.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"That versatility moves one garment smoothly from active climbing to camp evenings without much space.\"}]}"
+}

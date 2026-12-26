@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3093,
+  "output_tokens": 717,
+  "reasoning_tokens": 243,
+  "cost_usd": 0.013356,
+  "finish_reason": "stop",
+  "seconds": 4.3,
+  "prompt_sha": "6061a86c0bdf2ff6",
+  "piece": "gpt-6.1-terra__medium__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose a comfortable fit over your running layers, with a hood and pockets if you\u2019ll actually use them.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"leave it home on a sheltered, warm, settled day and save those sacred grams.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Choose a comfortable fit over your running layers, with a hood and pockets if you\u2019ll actually use them. Carry it for exposed routes or changeable conditions\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Many shed a brief shower, but seams and fabric are not reliably waterproof, and prolonged rain will get through.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"no jacket can prevent sweat buildup if you overdress.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell fills the gap between shivering in a singlet and marinating in your rain gear.\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

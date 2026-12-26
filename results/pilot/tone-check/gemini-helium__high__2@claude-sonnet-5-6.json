@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4005,
+  "output_tokens": 1326,
+  "reasoning_tokens": 589,
+  "cost_usd": 0.02127,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "24dbce00c042f39b",
+  "piece": "gemini-helium__high__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"where dry cold outlasts the brief storms\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it on high alpine traverses and windy shoulder-season routes\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Tighter calendered fabrics block most wind, yet they turn clammy fast when you hike up a sheltered switchback.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"On cold mornings, it shields a fleece from moving air before you stop for heavier insulation.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Weighing roughly 40 to 110 grams, this thin nylon layer\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"An ultralight windshell sits in the quiet space between a baselayer and a full waterproof shell.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"sits in the quiet space between a baselayer and a full waterproof shell\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Weighing roughly 40 to 110 grams, this thin nylon layer folds into a side pocket\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

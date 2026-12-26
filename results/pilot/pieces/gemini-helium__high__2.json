@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "level": "high",
+  "answered_as": "gemini-helium",
+  "input_tokens": 777,
+  "output_tokens": 8111,
+  "reasoning_tokens": 7722,
+  "cost_usd": 0.061998,
+  "finish_reason": "stop",
+  "seconds": 47.2,
+  "prompt_sha": "fa6d9d565d195d15",
+  "writer": "gemini-helium",
+  "writer_level": "high",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "You climb out of the trees into steady gray wind, and the damp chill finds the sweat on your shirt. A rain shell traps that moisture against your skin, while an uncovered fleece loses heat with every gust. A bare ridge turns a brief pause for water into a slow shiver that follows you down the trail. An ultralight windshell sits in the quiet space between a baselayer and a full waterproof shell. Weighing roughly 40 to 110 grams, this thin nylon layer folds into a side pocket until the air turns sharp. On cold mornings, it shields a fleece from moving air before you stop for heavier insulation.\n\nBreathability decides how well the fabric behaves once your heart rate climbs on a sustained incline. Slightly air-permeable nylon lets warm vapor escape slowly instead of pooling cold condensation along your arms and back. Tighter calendered fabrics block most wind, yet they turn clammy fast when you hike up a sheltered switchback. The shell holds almost no warmth alone, so resting long on an exposed pass still leaves you cold. A DWR finish sheds mist or blowing fog for a while, though steady rain soaks straight through seams and shoulders. Low branches tear fragile 7-denier panels easily, leaving ragged rips that demand careful tape repairs in camp.\n\nChoose a hooded cut that lets a faint breath pass through when you press the fabric to your mouth. Elastic cuffs and a full front zipper let you vent heat along a ridge without removing your pack straps. Leave it home for short walks in windless timber or trips where constant rain demands a hard shell. Carry it on high alpine traverses and windy shoulder-season routes where dry cold outlasts the brief storms. Pull it on early, before your baselayer cools, because keeping existing warmth works better than waiting until you shiver. Unzip the chest on steep climbs, then raise the hood before your neck meets the crest of the pass."
+}

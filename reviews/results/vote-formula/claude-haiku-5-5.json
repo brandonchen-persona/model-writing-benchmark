@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "medium",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 1571,
+  "output_tokens": 618,
+  "reasoning_tokens": 516,
+  "cost_usd": 0.000466,
+  "finish_reason": "stop",
+  "seconds": 4.3,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\": \"no\", \"reason\": \"Stock phrasing is already penalised through the style rules where a guide exists, and C4 and C5 already catch generic, unfitting writing, so C8 would mostly count the same patterns twice.\", \"new_wording\": \"\", \"weight\": 0, \"brief_line\": \"no\"}"
+}

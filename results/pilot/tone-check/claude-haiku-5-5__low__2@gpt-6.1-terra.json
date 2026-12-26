@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2635,
+  "output_tokens": 534,
+  "reasoning_tokens": 83,
+  "cost_usd": 0.005305,
+  "finish_reason": "stop",
+  "seconds": 6.7,
+  "prompt_sha": "8e019e1929f450ec",
+  "piece": "claude-haiku-5-5__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Wind passes through the weave slowly, so the chill on a damp shirt drops far less.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin, unlined jacket built to stop wind\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Test it on a training run first, since a jacket that feels right standing still can chafe after an hour of movement.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it in a waist pack or pocket on routes where the weather can change\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"a runner working hard will seldom overheat inside one on moderate days\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Test it on a training run first, since a jacket that feels right standing still can chafe after an hour of movement.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The runner who has sweated through a shirt, then stops for a rest, feels the cold arrive all at once.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"a runner working hard will seldom overheat inside one on moderate days\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 98,
+  "output_tokens": 85,
+  "reasoning_tokens": 56,
+  "cost_usd": 5.2e-05,
+  "finish_reason": "stop",
+  "seconds": 3.1,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"Write about windshell jackets for ultralight hiking.\"],\"avoid\":[]}"
+}

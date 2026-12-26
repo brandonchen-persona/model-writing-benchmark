@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3334,
+  "output_tokens": 652,
+  "reasoning_tokens": 131,
+  "cost_usd": 0.006594,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "38e10ce302510184",
+  "piece": "claude-haiku-5-5__medium__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Weigh it against how many days it would be worn, not against how light it is alone.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In camp, it works well as a wind layer over insulation while you cook or sit in an open spot.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Under a pack, the straps and hip belt press the thin fabric against you and can wear it over a long season.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Your notes from past trips will show how often wind alone has been the problem.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Wearing the rain jacket for wind alone means sweating inside it\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"On a route with long exposed ridges, the same jacket may be worth more than its grams.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Wear it on the days it earns its place, and accept that the rest of the time it is spare weight.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":true,\"quote\":\"The weight argument is where a windshell has to earn its place\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"Using it well depends more on timing the zip than on owning the right jacket.\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"On a route with long exposed ridges, the same jacket may be worth more than its grams.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Wearing the rain jacket for wind alone means sweating inside it\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Wear it on the days it earns its place, and accept that the rest of the time it is spare weight.\"}]}"
+}

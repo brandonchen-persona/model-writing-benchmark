@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2598,
+  "output_tokens": 674,
+  "reasoning_tokens": 208,
+  "cost_usd": 0.000597,
+  "finish_reason": "stop",
+  "seconds": 4.4,
+  "prompt_sha": "e896a07dfefcb893",
+  "piece": "gpt-6.2-sol__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell gives you a thin outer layer for the stretches where moving air strips warmth from your torso.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Open the zipper before a long climb, or pull over and stow the shell if you are still getting hot. Put it back on before the descent, while you still have some warmth from the climb.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Check that you can work the zipper with your usual gloves while stopped.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Leave it behind if both rides will be mild and your usual riding shirt is enough for the exposed parts of the route.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish may shed a brief drizzle, but a typical windshell will wet through in steady rain.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"If your shirt gets damp, you may feel the chill again as soon as your pace drops.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Put it back on before the descent, while you still have some warmth from the climb.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

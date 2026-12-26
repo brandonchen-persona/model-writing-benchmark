@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3861,
+  "output_tokens": 1172,
+  "reasoning_tokens": 365,
+  "cost_usd": 0.038884,
+  "finish_reason": "stop",
+  "seconds": 9.3,
+  "prompt_sha": "2f3a733b57b17828",
+  "piece": "gpt-6.1-terra__high__2",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Put it on before a windy descent, then open or remove it as exertion rises to limit sweat buildup.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell occupies the narrow space between a breathable hiking shirt and a heavier waterproof jacket.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Cold, wet conditions can turn serious quickly, so carry suitable insulation and rain protection when such weather is possible.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave it behind if settled warmth makes wind protection unnecessary, or if a rain jacket already serves that role.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"They do not provide reliable protection in sustained rain, and their thin material supplies little insulation when you stop.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"A hood and a front zipper add useful protection and ventilation, though their weight and design vary between jackets.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Kept close at hand, it can make an exposed stretch or a brief rest more manageable.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": true, \"quote\": \"Cold, wet conditions can turn serious quickly, so carry suitable insulation and rain protection when such weather is possible.\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"though their weight and design vary between jackets\"}]}"
+}

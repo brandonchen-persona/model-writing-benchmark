@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "minimal",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2611,
+  "output_tokens": 3224,
+  "reasoning_tokens": 2511,
+  "cost_usd": 0.056193,
+  "finish_reason": "stop",
+  "seconds": 28.8,
+  "prompt_sha": "4126afba8aee64b8",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "gemini-4-neon",
+  "setting": "minimal",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"You build heat along the straight avenues, but traffic lights force sudden stops that leave you shivering in damp fabric.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell offers a thin barrier of tightly woven nylon to blunt the draft without holding sweat.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"When city skies clear and the air stills, pack the jacket down and carry it in your palm or waist belt.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"Yet the material provides no genuine insulation of its own. Prolonged rain will soak through the seams within minutes, as water-repellent coatings quickly surrender to steady downpours.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches. Fasten it tight again before you reach the exposed summit where river gales wait in the dark.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"Pockets add bulk that swings with every stride, so prioritize a simple chest pocket that doubles as a storage sack.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"somber\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

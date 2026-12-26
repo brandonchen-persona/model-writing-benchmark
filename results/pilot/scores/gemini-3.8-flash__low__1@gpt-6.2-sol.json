@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2088,
+  "output_tokens": 383,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.008006,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "009cc1bb818b4329",
+  "piece": "gemini-3.8-flash__low__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"will instantly sacrifice itself if the sky opens up with actual torrential rain. You will get wet eventually in a true downpour\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"bridges the vast, sweaty chasm between your base layer and full-blown storm armor\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Tipping the scales at a saintly sixty grams, it cuts freezing ridge winds\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Shove it into your waistband pocket for blustery mornings, leaving the heavy three-layer hardshell safely home whenever the radar looks reasonably benign. Deploy it the second you hit exposed ridges\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"Tipping the scales at a saintly sixty grams\"; \"It breathes brilliantly on punishing climbs\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"will instantly sacrifice itself if the sky opens up with actual torrential rain. You will get wet eventually in a true downpour\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"Enter the ultralight windshell\"; \"excess flapping fabric is just aerodynamic treason\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

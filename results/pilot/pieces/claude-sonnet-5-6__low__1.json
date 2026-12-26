@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 293,
+  "output_tokens": 503,
+  "reasoning_tokens": 106,
+  "cost_usd": 0.005616,
+  "finish_reason": "stop",
+  "seconds": 4.9,
+  "prompt_sha": "1e2b3aa863be7740",
+  "writer": "claude-sonnet-5-6",
+  "writer_level": "low",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You're climbing toward a ridge in a base layer, and the wind has started treating your sweaty back as a personal project. Your puffy would turn you into a dumpling within ten minutes, while your rain jacket would gently steam you like one. A windshell fills that gap, often for 50 to 120 grams, or about the weight of the snacks you swore you'd ration.\n\nIt blocks most of the chill while letting more moisture escape than a typical rain jacket, so you can keep walking instead of performing a hillside striptease every quarter hour. It adds a surprising amount of warmth over a fleece or thin shirt and keeps some bugs off, too. It is not waterproof, however, and its water-repellent finish will surrender to steady rain with very little negotiation.\n\nChoose by air permeability as well as weight, since the lightest model may feel like wearing a very fashionable sandwich bag, and get a hood that stays put over a cap. Carry it for breezy, cool, mostly dry routes, but leave it home if your rain jacket breathes well enough or the forecast is warm and still. Stash it in a hip-belt pocket and put it on *before* you're shivering, because a windshell buried beneath five days of food is just a rumor."
+}

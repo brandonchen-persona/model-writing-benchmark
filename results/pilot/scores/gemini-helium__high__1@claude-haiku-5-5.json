@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3108,
+  "output_tokens": 1165,
+  "reasoning_tokens": 726,
+  "cost_usd": 0.000893,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "fff74d5f39dcebf4",
+  "piece": "gemini-helium__high__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"trapping just enough body heat to downgrade a brutal headwind to a mild annoyance\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Instead, throw a featherlight windshell over a breathable base layer, adding a fleece underneath once winter hits.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"over a breathable base layer\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Tuck it in a pocket for shifting weather, or leave a spare at your desk for surprise evening gusts.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"water-resistant mostly means soaking through five minutes later\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It takes the edge off cold starts without slow-cooking you by mile three.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Bundling up in a heavy coat guarantees you will reach our new bike racks steamed like a dumpling\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

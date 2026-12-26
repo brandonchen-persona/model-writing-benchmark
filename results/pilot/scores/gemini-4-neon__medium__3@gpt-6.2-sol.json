@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 3301,
+  "output_tokens": 692,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.013522,
+  "finish_reason": "stop",
+  "seconds": 9.9,
+  "prompt_sha": "e5612a1f48862905",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A coat that feels right at your front door can feel stifling ten minutes later on a slight uphill.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"As temperatures drop, switch to a long-sleeved top, then add a light fleece or wool sweater for winter. In warm weather, the shell stays packed unless a cool headwind or early start chills your arms.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"On gentler rides where a shower feels unnecessary, a spare shirt and small towel in your bag handle most dampness.\"},\n    {\"id\": \"C4\", \"score\": 5, \"quote\": \"Slowing down for the final five minutes helps your skin cool before you step inside.\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"This modular habit matches your comfort to the forecast without requiring a separate jacket for each season.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": true, \"quote\": \"Once riding, treat the zipper as an active control rather than setting it at home and forgetting it.\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes. / Snug cuffs and a high collar stop drafts from entering / Unzipping halfway before a hill stops sweat from building up / dressing for the ride takes under a minute.\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"A windshell has clear limits, and trusting it in the wrong weather leads to a cold ride.\"}\n  ]\n}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3303,
+  "output_tokens": 617,
+  "reasoning_tokens": 148,
+  "cost_usd": 0.006388,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "afe80192d9f76107",
+  "piece": "claude-sonnet-5-6__low__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Stow it when heat builds despite an open zip, ideally somewhere you can reach without removing your pack.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it at home for warm, sheltered loops, or when steady cold rain means you will be in your waterproof throughout.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"The lightest may give up a hood, pockets or some resistance to snagging on gorse and rock.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If it mostly rides along unused on your usual routes, save the grams and keep it for the ridge days.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Most also let more air and moisture pass than a typical waterproof does, although the range between fabrics is wide.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"A low weight on the label tells you nothing reliable about how much air gets through.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Then you stop to dig it out, put up with the clamminess on the next rise and take it off again.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":true,\"quote\":\"you can often leave it on through changes of pace and exposure\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

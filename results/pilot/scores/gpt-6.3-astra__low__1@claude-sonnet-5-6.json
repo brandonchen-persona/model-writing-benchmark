@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3077,
+  "output_tokens": 611,
+  "reasoning_tokens": 159,
+  "cost_usd": 0.012264,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "8414142b4d6322cf",
+  "piece": "gpt-6.3-astra__low__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell blocks the breeze that makes you shiver on the downhill after all that climbing.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Try a lightweight windshell over a shirt that wicks sweat, adding a fleece underneath for winter rides.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"With our new bike racks and showers, you\u2019re ready to ride to work, but what do you wear?\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Unzip it before the big climb and zip up again at the top.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some shells shrug off drizzle, but in steady rain you\u2019ll want a waterproof jacket\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Tuck it in your bag for a chilly ride home, or leave it behind if the forecast looks warm and calm.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"you\u2019re ready to ride to work, but what do you wear?\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

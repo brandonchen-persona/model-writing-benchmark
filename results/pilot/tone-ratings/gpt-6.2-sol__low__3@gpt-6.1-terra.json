@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3365,
+  "output_tokens": 520,
+  "reasoning_tokens": 59,
+  "cost_usd": 0.005965,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "276df2209e0fe5f7",
+  "piece": "gpt-6.2-sol__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Open it partway as the grade kicks up, then see if you stop feeling hotter.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it at home on warm, sheltered routes where you rarely reach for a shell.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If you are comparing jackets by the gram, weigh them against what you will already carry.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Check the packed size in the pocket you would actually use, beside whatever already lives there.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"Many windshells let more air through than a waterproof does, so they can feel less clammy at the same effort.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"If you are already packing the waterproof, take both only if you expect enough dry, windy running to justify the extra layer.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"A tiny shell buried under your kit is more bother to put on at every change in exposure than one you can reach without taking off your vest.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

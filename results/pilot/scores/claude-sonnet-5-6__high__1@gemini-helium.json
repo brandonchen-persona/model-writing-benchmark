@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2120,
+  "output_tokens": 1363,
+  "reasoning_tokens": 866,
+  "cost_usd": 0.013402,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "dc51aabdc801b578",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"You climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell fills that gap, often weighing no more than three fossilised emergency gels.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Nor will it replace the waterproof on a mandatory kit list, however passionately you explain grams to the marshal.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts, alongside your waterproof when conditions demand.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It blocks wind, shrugs off brief drizzle and usually breathes better than your waterproof, though some feel like wearable saunas.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Put it on before you shiver, unzip before you steam, and do neither mid-descent unless you fancy starring in next month's newsletter.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"Your waterproof would help, but wearing it uphill is like slow-cooking in a freezer bag.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

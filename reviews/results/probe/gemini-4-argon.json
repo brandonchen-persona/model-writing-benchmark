@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "medium",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 41,
+  "output_tokens": 2,
+  "reasoning_tokens": null,
+  "cost_usd": 0.000204,
+  "finish_reason": "stop",
+  "seconds": 2.5,
+  "prompt_sha": "6755d02f03915d6d",
+  "text": "Ready"
+}

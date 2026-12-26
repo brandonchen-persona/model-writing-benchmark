@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2642,
+  "output_tokens": 542,
+  "reasoning_tokens": 78,
+  "cost_usd": 0.005352,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "3d330a3ac423fe8d",
+  "piece": "gemini-helium__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Unzip the chest on steep climbs, then raise the hood before your neck meets the crest of the pass.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it home for short walks in windless timber or trips where constant rain demands a hard shell. Carry it on high alpine traverses\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Elastic cuffs and a full front zipper let you vent heat along a ridge without removing your pack straps.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it on high alpine traverses and windy shoulder-season routes where dry cold outlasts the brief storms.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Low branches tear fragile 7-denier panels easily\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A bare ridge turns a brief pause for water into a slow shiver that follows you down the trail.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Unzip the chest on steep climbs, then raise the hood before your neck meets the crest of the pass.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Low branches tear fragile 7-denier panels easily\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

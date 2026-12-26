@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3986,
+  "output_tokens": 1844,
+  "reasoning_tokens": 1062,
+  "cost_usd": 0.001321,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "f2b8dac51b3baabd",
+  "piece": "gemini-4-argon__medium__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Sustained rain will still push through the fabric at the shoulders and soak your shirt.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"In colder or more uncertain air, wear it out the door over a single merino or synthetic shirt.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Most shells carry a DWR coating that sheds mist or twenty minutes of light drizzle under the streetlights.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"On calm evenings above forty degrees, leave it in the closet, because even the most breathable weave will eventually feel clammy.\"}, {\"id\": \"C5\", \"score\": 4}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Most shells carry a DWR coating that sheds mist or twenty minutes of light drizzle under the streetlights.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Pull the zipper down to your sternum as soon as your breathing deepens, before sweat begins to gather at the small of your back.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A thin nylon windshell occupies the narrow space between a bare long-sleeve shirt and a true hardshell.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

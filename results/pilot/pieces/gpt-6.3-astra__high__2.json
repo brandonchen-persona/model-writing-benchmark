@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "high",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 723,
+  "output_tokens": 878,
+  "reasoning_tokens": 504,
+  "cost_usd": 0.040904,
+  "finish_reason": "stop",
+  "seconds": 21.9,
+  "prompt_sha": "b843eabe262153e5",
+  "writer": "gpt-6.3-astra",
+  "writer_level": "high",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On a long climb through sheltered woods, you can soak your shirt with sweat before you feel a breath of wind. Above the trees, that damp shirt can feel cold against your skin within minutes. On the descent, your pace may quicken even as your body produces less heat. The risk of getting dangerously cold grows if a sprained ankle leaves you walking slowly, miles from the trailhead. A windshell is a thin, tightly woven jacket that cuts the wind reaching your damp shirt. It suits trail runs in cool, mostly dry weather, especially on routes that take you well beyond the shelter of the woods.\n\nWind strips away the warm air held in and around your shirt and speeds the evaporation of sweat. A windshell slows both sources of heat loss, though most fabrics still let some air through. A more permeable fabric lets sweat evaporate more readily on steep climbs but offers less protection on a windy ridge. A water-repellent finish can shed brief drizzle, but sustained rain will usually soak through. The thin fabric provides little insulation of its own, a serious limitation if you have to wait for help. If the forecast calls for cold rain, carry a waterproof jacket and enough insulation to keep warm during a prolonged stop.\n\nChoose a shell that fits over your usual running layers without flapping hard in the wind. If it has a hood, check that you can see the ground at your feet with the hood drawn snug. On a short, sheltered loop with an easy retreat, you may have little reason to carry a windshell. For a long crossing above the trees, keep it in a pocket you can reach without taking off your pack. Put it on before you leave shelter, while your hands are still warm enough to work the zip. Open the zip as you start the next climb, before sweat begins to collect inside."
+}

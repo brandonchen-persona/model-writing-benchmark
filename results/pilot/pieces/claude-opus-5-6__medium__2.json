@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "medium",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 1084,
+  "output_tokens": 657,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.017476,
+  "finish_reason": "stop",
+  "seconds": 22.0,
+  "prompt_sha": "49aa643fee37f390",
+  "writer": "claude-opus-5-6",
+  "writer_level": "medium",
+  "reader": "urban-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On a dark morning in November, you can leave a sheltered doorway feeling warm enough, then turn a corner and meet the wind coming hard between the buildings. The sweat you raised on the last climb goes cold against your chest, and the miles left to run seem longer than they did. Tall streets funnel moving air, and bridges and riverside paths offer little to hide behind. A heavier jacket would answer the cold, but within ten minutes it is often damp inside and hanging from your waist. A windshell sits in the space between, a single thin layer of woven nylon or polyester worn over a shirt. It slows the wind before it reaches damp skin, which is where much of the chill on a run begins.\n\nA good one blocks most wind while letting some of your heat and moisture escape. The trade is an old one, since tightly woven fabric holds back more air and also traps more sweat. On a hard effort, or on a mild and humid evening, you will probably end up wet inside whichever fabric you chose. Many windshells carry a DWR finish that sheds mist and a brief shower, though steady rain will soak through, and the finish fades with wear and washing. The fabric gives almost no warmth of its own, so when you stop at a long red light, the cold returns quickly. Near freezing, it needs a warmer layer beneath it, and in a downpour a proper rain jacket is the safer choice.\n\nWhen choosing, hold the fabric to your mouth and breathe out, because a little air passing through suggests it will vent better at running pace. Look for a close fit that does not flap, a zip you can work with cold fingers, and reflective details for unlit crossings. Most fold small enough for a pocket or a waist belt, so carrying one costs little on a day when the forecast is uncertain. Leave it at home when the air is still and mild, for it will only hold the heat in. Start with it zipped if your route opens into the wind, then loosen it at the neck before the sweat builds. Keep it on for the slow walk back to your door, when your body cools and the street is no warmer than before."
+}

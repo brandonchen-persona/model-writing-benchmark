@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2592,
+  "output_tokens": 3877,
+  "reasoning_tokens": 3389,
+  "cost_usd": 0.002715,
+  "finish_reason": "stop",
+  "seconds": 28.3,
+  "prompt_sha": "27747df4d5624706",
+  "piece": "gemini-helium__high__2",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"An ultralight windshell sits in the quiet space between a baselayer and a full waterproof shell.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it home for short walks in windless timber or trips where constant rain demands a hard shell. Carry it on high alpine traverses and windy shoulder-season routes where dry cold outlasts the brief storms.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Tighter calendered fabrics block most wind, yet they turn clammy fast when you hike up a sheltered switchback.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Weighing roughly 40 to 110 grams, this thin nylon layer folds into a side pocket until the air turns sharp.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A DWR finish sheds mist or blowing fog for a while, though steady rain soaks straight through seams and shoulders.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Pull it on early, before your baselayer cools, because keeping existing warmth works better than waiting until you shiver.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"A bare ridge turns a brief pause for water into a slow shiver that follows you down the trail.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2685,
+  "output_tokens": 886,
+  "reasoning_tokens": 343,
+  "cost_usd": 0.000712,
+  "finish_reason": "stop",
+  "seconds": 10.6,
+  "prompt_sha": "d95ca6e5d39902d6",
+  "piece": "gpt-6-luna__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin outer layer meant to reduce wind exposure without the weight and bulk of a rain jacket.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose a windshell by the weather, your pace, and how easily you overheat, rather than by the lowest stated weight.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Check whether the fabric tolerates pack straps and repeated use, since ultralight materials vary in durability.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it when forecasts or route exposure make wind likely, and keep it reachable instead of buried beneath food and spare clothes.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"Put it on before you cool at a ridge, open the zip during hard climbing, and remove it before trapped sweat chills you.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"That balance can help on a climb, especially when a windproof layer would leave you wet with sweat.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A hood and adjustable cuffs can help in gusts, while a simple hem and front zip make heat release easier.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Leave it behind on sheltered, warm trips if its likely use does not justify its weight, while keeping rain protection appropriate to the forecast.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can reduce abrupt cooling without becoming the main defense against cold or weather.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Ventilation still varies by fabric, fit, and openings\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"especially when a windproof layer would leave you wet with sweat\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

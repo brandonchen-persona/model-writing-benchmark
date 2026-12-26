@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2633,
+  "output_tokens": 579,
+  "reasoning_tokens": 136,
+  "cost_usd": 0.005528,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "5a59ba29e421e703",
+  "piece": "claude-sonnet-5-6__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"It slows the moving air that strips warmth from wet skin\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave it at home on warm, sheltered routes, but carry it when the trail climbs high\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Open the zip when the climb begins again, and remove the jacket before your shirt grows heavy with sweat.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A heavy rain jacket can stop that wind, but it often traps enough sweat to leave you damp and clammy underneath.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"A windshell also adds very little warmth when you are standing still\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on just before you reach the exposed ground, while warmth remains.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Try it over your running pack if you hope to pull it on without stopping to unpack.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A windshell also adds very little warmth when you are standing still\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

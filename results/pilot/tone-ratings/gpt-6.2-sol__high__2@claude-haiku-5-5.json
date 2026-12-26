@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3926,
+  "output_tokens": 735,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00076,
+  "finish_reason": "stop",
+  "seconds": 2.5,
+  "prompt_sha": "5561acb44a9fdad5",
+  "piece": "gpt-6.2-sol__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Allow for more insulation if the route includes long descents or waits at exposed junctions.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell gives you a thin outer layer for the stretches where moving air strips warmth from your torso.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Check that you can work the zipper with your usual gloves while stopped.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Open the zipper before a long climb, or pull over and stow the shell if you are still getting hot.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A water-repellent finish may shed a brief drizzle, but a typical windshell will wet through in steady rain.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The shell adds little insulation of its own.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Leave it behind if both rides will be mild and your usual riding shirt is enough for the exposed parts of the route.\"}], \"tone\": {\"thoughtful\": 3, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": true, \"quote\": \"Wear it over a base layer that manages sweat\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

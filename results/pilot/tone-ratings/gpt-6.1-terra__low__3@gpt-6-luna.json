@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3504,
+  "output_tokens": 891,
+  "reasoning_tokens": 416,
+  "cost_usd": 0.000796,
+  "finish_reason": "stop",
+  "seconds": 25.7,
+  "prompt_sha": "a248872e6b9e4b4e",
+  "piece": "gpt-6.1-terra__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A front zip gives you a simple way to release heat before your clothes become soaked with sweat.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell alone is not reliable protection in steady rain\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You can wear one over ordinary clothes, and you do not need a cycling kit to begin commuting.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Before buying anything, try a short ride in ordinary clothes and note where you felt too hot or cold.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"They do not replace front and rear bike lights, which you should use in poor light and as required by local law.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A small towel and a little time before your first meeting can make the change from riding to desk work more comfortable.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The new racks and showers give you somewhere to leave the bike and a chance to freshen up before work.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"In deep cold, a thin shell also needs insulating layers underneath, along with protection for your hands, feet and exposed skin.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4864,
+  "output_tokens": 1864,
+  "reasoning_tokens": 1161,
+  "cost_usd": 0.001418,
+  "finish_reason": "stop",
+  "seconds": 8.3,
+  "prompt_sha": "019a76e36696e072",
+  "piece": "gpt-6.2-sol__medium__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Pedalling warms you up, but moving air can chill you again on a long descent.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose the layer next to your skin for the effort you expect to make, then use the windshell for the breeze.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Start with clothes you already own, and notice where on the ride you feel hot or cold.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you are choosing among jackets you already own, try each over the thickest layer you expect to wear underneath.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Some windshells shed a brief shower, but in steady rain, wear a waterproof jacket instead.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Pack a dry shirt even if you plan to use the showers.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"The trade-off is that it can also slow the escape of heat and moisture.\"}], \"tone\": {\"name\": \"none\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

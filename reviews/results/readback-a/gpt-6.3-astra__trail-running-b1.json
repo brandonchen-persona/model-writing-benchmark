@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 96,
+  "output_tokens": 25,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.001768,
+  "finish_reason": "stop",
+  "seconds": 1.4,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"Write about windshell jackets for trail running.\"],\"avoid\":[]}"
+}

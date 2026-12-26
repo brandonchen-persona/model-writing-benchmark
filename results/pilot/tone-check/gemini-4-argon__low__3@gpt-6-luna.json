@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3630,
+  "output_tokens": 1051,
+  "reasoning_tokens": 477,
+  "cost_usd": 0.000888,
+  "finish_reason": "stop",
+  "seconds": 12.7,
+  "prompt_sha": "0fa4da8b684399d5",
+  "piece": "gemini-4-argon__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"The easiest jacket to live with is one that stuffs into its own chest or hip pocket and zips shut into a bundle the size of a lemon.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"They do not replace a clip-on light or a headlamp, and they never replace looking over your shoulder before you step off the curb.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"When you reach a long red light on a windy corner, zip it up to your chin to hold onto your heat until the traffic clears.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If you feel a real chill standing still on the sidewalk, put the shell on for the walk to the meeting spot and the first mile.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"On dry evenings between roughly thirty-five and fifty degrees, it takes the edge off the air without cooking you after ten minutes.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"A long-sleeve shirt handles the middle of the run well enough, yet it lets the breeze right through when you have to stand on a corner.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A running windshell sits in the small gap between a plain shirt and a winter jacket.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"This stop-and-start rhythm makes dressing for a four-mile loop on city streets harder than dressing for an open road where your effort stays even.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Many shells have small reflective strips on the cuffs, chest, and lower back that catch headlights when a car turns across your path.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes, because the seams are not sealed and the thin cloth has no waterproof membrane.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

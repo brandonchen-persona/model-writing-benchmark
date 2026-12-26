@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 1087,
+  "output_tokens": 647,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.017288,
+  "finish_reason": "stop",
+  "seconds": 7.4,
+  "prompt_sha": "2711b4b8dc5b3d88",
+  "writer": "claude-opus-5-6",
+  "writer_level": "low",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "You climb for an hour in a damp shirt, and when you reach the ridge the wind takes the heat out of you within minutes. The rain jacket in your pack would stop it, but once you start walking again the sweat gathers inside and the chill returns. A fleece worn alone lets the moving air pass straight through to your skin. A windshell belongs in this gap, as a thin layer of woven nylon or polyester that often weighs between 2 and 5 ounces. It goes over a base layer while you move, on exposed ground where the air is cold and the sky is still dry. Many hikers reach for it at dusk as well, when the light drains from the valley and the temperature follows.\n\nA good windshell blocks most wind and still lets much of your sweat escape as vapor. Over a light fleece, it holds the warm air that a gust would otherwise strip away. It has almost no insulation of its own, so it will not keep you warm for long once you stop and your body cools. The DWR finish sheds mist and a brief shower, but steady rain soaks through, and the finish fades with wear and washing. Wet fabric against the skin in strong wind can lead toward hypothermia, even at temperatures well above freezing. For that reason a windshell does not replace a rain jacket on any trip where lasting rain is possible.\n\nBegin with air permeability, often listed in CFM, because it governs how the jacket feels on a hard climb. A tighter fabric with a low number suits bitter ridges and slow walking, while a looser one suits steep effort and heavy sweating. A hood is worth its small weight on open ground, where the wind finds the neck and ears first. Leave the jacket at home when the route stays in sheltered forest on warm nights, or when your rain shell breathes well enough to walk in. If you carry it, keep it in a hip belt or outer pocket, since a layer buried under your tent tends to stay there while you grow cold. Put it on before you step out of the trees, and change to the rain jacket before the fabric is soaked."
+}

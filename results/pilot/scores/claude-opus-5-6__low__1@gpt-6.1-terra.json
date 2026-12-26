@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2075,
+  "output_tokens": 287,
+  "reasoning_tokens": 60,
+  "cost_usd": 0.00351,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "866de469988787d8",
+  "piece": "claude-opus-5-6__low__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell, a thin unpadded jacket, goes over a wicking base layer\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"It adds little warmth by itself, and though many shrug off drizzle, steady rain will win\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"The first cold morning you ride in\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"setting off slightly chilly\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"lets out more sweat than most rain jackets\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Unzip before climbs, zip up before descents, and hang it to dry at work\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"arrive pre-showered\"}],\"tone\":{\"name\":\"funny\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

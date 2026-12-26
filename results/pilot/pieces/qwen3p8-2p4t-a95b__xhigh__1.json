@@ -1,0 +1,20 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "xhigh",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 239,
+  "output_tokens": 2082,
+  "reasoning_tokens": 1871,
+  "cost_usd": 0.01297,
+  "finish_reason": "stop",
+  "seconds": 15.9,
+  "prompt_sha": "33690179b1ed694f",
+  "writer": "qwen3p8-2p4t-a95b",
+  "writer_level": "xhigh",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You own a waterproof jacket, yet it feels like wearing a sauna when the trail is breezy and mild. A windshell is the sensible middle child: a featherweight layer that blocks gusts, breathes better, and costs fewer grams than your gel supply. It is for those moments when the forecast is insulting but your arms are still cold.\n\nOn exposed ridges it stops the chill fast, packs to the size of a burrito, and lets you overheat with considerably more dignity. It will not shrug off steady rain, survive enthusiastic bushwhacking, or replace insulation when winter gets serious. Think of it as a windy-day trick, not a mountain rescue plan.\n\nChoose one under 100 grams, with a hood if you enjoy looking heroic on committee. Carry it when wind, summit ridges, or long descents are likely; leave it when the plan is coffee-paced shelter. Use it over a tee or light long-sleeve, then peel off before you become a portable steam engine."
+}

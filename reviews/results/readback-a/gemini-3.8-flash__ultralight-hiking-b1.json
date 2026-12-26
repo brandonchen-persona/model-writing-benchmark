@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 99,
+  "output_tokens": 783,
+  "reasoning_tokens": 728,
+  "cost_usd": 0.003011,
+  "finish_reason": "stop",
+  "seconds": 8.8,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "```json\n{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"Write about windshell jackets for ultralight hiking\"\n  ],\n  \"avoid\": [\n    \"not stated\"\n  ]\n}\n```"
+}

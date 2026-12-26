@@ -1,0 +1,13 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "high",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 37,
+  "output_tokens": 13,
+  "reasoning_tokens": 10,
+  "cost_usd": 1.3e-05,
+  "finish_reason": "stop",
+  "seconds": 0.6,
+  "prompt_sha": "29366f6e0f516660",
+  "text": "ready"
+}

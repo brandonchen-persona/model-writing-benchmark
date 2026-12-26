@@ -1,0 +1,20 @@
+{
+  "model": "gemini-4-neon",
+  "level": "medium",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 776,
+  "output_tokens": 5608,
+  "reasoning_tokens": 5236,
+  "cost_usd": 0.086448,
+  "finish_reason": "stop",
+  "seconds": 45.8,
+  "prompt_sha": "5ac976f61b3e9c13",
+  "writer": "gemini-4-neon",
+  "writer_level": "medium",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "Cold air hitting a damp shirt at the top of a climb drains body heat quickly. Sweat from the ascent turns against you the moment the trees thin out and the ridge opens. A full rain shell often traps too much moisture during steady movement, leaving you soaked from the inside. Running in a base layer alone exposes your core to chilling gusts that stiffen your muscles and slow your pace. A windshell occupies the narrow margin between those two outcomes. Its thin, tightly woven nylon slows incoming air while allowing excess vapor to escape through the fabric.\n\nOn an exposed traverse, that barrier keeps a thin layer of warm air close to your skin. Most windshells shed light mist or brief snow flurries thanks to a DWR coating applied to the face fabric. Sustained rain will soak through the weave within minutes and leave the cloth clinging heavily to your arms. The fabric also carries little insulation of its own, so standing still in freezing air will soon make you shiver. Because the shell relies on your own body heat, a twisted ankle or an unplanned stop can turn dangerous quickly. Tear resistance is another real limit, since sharp brush and granite scrapes can split ultralight nylon without warning.\n\nWhen selecting a windshell, check the air permeability rather than chasing the lowest possible weight on a scale. A chest zip or a snap at the sternum lets you vent heat on steep grades without stopping to remove the garment. Look for a close-fitting hood that holds steady in crosswinds and cuffs that seal over a watch or thin gloves. Pack the jacket in your vest whenever the forecast calls for strong gusts or a sharp drop in temperature. Leave it at home on calm, humid mornings under tree cover, where it will only take up space. Pull it on just before you leave the shelter of the valley, before the cold has a chance to settle into your chest."
+}

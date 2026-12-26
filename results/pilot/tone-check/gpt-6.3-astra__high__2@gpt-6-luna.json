@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2596,
+  "output_tokens": 793,
+  "reasoning_tokens": 327,
+  "cost_usd": 0.000656,
+  "finish_reason": "stop",
+  "seconds": 9.6,
+  "prompt_sha": "391a365cef1c197c",
+  "piece": "gpt-6.3-astra__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cA windshell is a thin, tightly woven jacket that cuts the wind reaching your damp shirt.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell slows both sources of heat loss\u201d and \u201cOpen the zip as you start the next climb, before sweat begins to collect inside.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cOn a short, sheltered loop with an easy retreat, you may have little reason to carry a windshell.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cFor a long crossing above the trees, keep it in a pocket you can reach without taking off your pack.\u201d\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"\u201cA water-repellent finish can shed brief drizzle, but sustained rain will usually soak through.\u201d\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"\u201cA more permeable fabric lets sweat evaporate more readily on steep climbs but offers less protection on a windy ridge.\u201d\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"\u201cPut it on before you leave shelter, while your hands are still warm enough to work the zip.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

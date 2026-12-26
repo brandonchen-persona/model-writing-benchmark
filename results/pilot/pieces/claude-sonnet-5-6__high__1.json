@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "high",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 283,
+  "output_tokens": 2876,
+  "reasoning_tokens": 2544,
+  "cost_usd": 0.029326,
+  "finish_reason": "stop",
+  "seconds": 20.1,
+  "prompt_sha": "ec83f173b4a2d9c5",
+  "writer": "claude-sonnet-5-6",
+  "writer_level": "high",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel. Your waterproof would help, but wearing it uphill is like slow-cooking in a freezer bag. A windshell fills that gap, often weighing no more than three fossilised emergency gels.\n\nIt blocks wind, shrugs off brief drizzle and usually breathes better than your waterproof, though some feel like wearable saunas. It will not keep you dry in proper rain or add much warmth when you stop. Nor will it replace the waterproof on a mandatory kit list, however passionately you explain grams to the marshal.\n\nFavour breathability if you run hard, check it fits over your vest, and debate the hood among yourselves. Skip it on warm, sheltered loops, but pack it for ridges and chilly starts, alongside your waterproof when conditions demand. Put it on before you shiver, unzip before you steam, and do neither mid-descent unless you fancy starring in next month's newsletter."
+}

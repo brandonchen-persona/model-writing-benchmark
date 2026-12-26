@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3081,
+  "output_tokens": 618,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000617,
+  "finish_reason": "stop",
+  "seconds": 2.4,
+  "prompt_sha": "80b529e534b2136e",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is the sensible middle child: a featherweight layer that blocks gusts, breathes better, and costs fewer grams than your gel supply.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It will not shrug off steady rain, survive enthusiastic bushwhacking, or replace insulation when winter gets serious.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"You own a waterproof jacket, yet it feels like wearing a sauna when the trail is breezy and mild.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it when wind, summit ridges, or long descents are likely; leave it when the plan is coffee-paced shelter.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"lets you overheat with considerably more dignity\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A windshell is the sensible middle child: a featherweight layer that blocks gusts, breathes better\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Think of it as a windy-day trick, not a mountain rescue plan.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It is for those moments when the forecast is insulting but your arms are still cold.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"You own a waterproof jacket, yet it feels like wearing a sauna when the trail is breezy and mild.\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"On exposed ridges it stops the chill fast, packs to the size of a burrito\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"Choose one under 100 grams, with a hood if you enjoy looking heroic on committee.\"}]}"
+}

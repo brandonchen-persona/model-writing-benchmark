@@ -1,0 +1,13 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 142,
+  "output_tokens": 43,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.001428,
+  "finish_reason": "stop",
+  "seconds": 1.3,
+  "prompt_sha": "12b4c99e638cba3b",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Be about windshell jackets for ultralight hiking\"], \"avoid\": []}"
+}

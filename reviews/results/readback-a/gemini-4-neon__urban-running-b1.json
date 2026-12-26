@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 132,
+  "output_tokens": 619,
+  "reasoning_tokens": 592,
+  "cost_usd": 0.009681,
+  "finish_reason": "stop",
+  "seconds": 7.4,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for running in the city\"], \"avoid\": []}"
+}

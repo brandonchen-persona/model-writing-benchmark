@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2617,
+  "output_tokens": 3201,
+  "reasoning_tokens": 2526,
+  "cost_usd": 0.055866,
+  "finish_reason": "stop",
+  "seconds": 29.4,
+  "prompt_sha": "67d91d21dead0ec3",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__2",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 4,\n      \"quote\": \"If rain is likely, leaving it at home may be quieter than trusting a thin shell.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell is meant to sit over your layers and slow that moving air without adding much weight.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"A bike commute often starts with cold air settling into the clothes you wore from home before the lights turn green.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 3,\n      \"quote\": \"Choose a windshell with enough room to move over a midlayer without tearing seams at the shoulders.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A water-repellent face sheds light spray, but it will not carry you through heavy rain or sustained wet conditions.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 3,\n      \"quote\": \"It offers little once rain reaches seams or spray rises from a passing wheel.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"The shell also helps when a route opens beside a river or an empty street where gusts gather.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 3\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

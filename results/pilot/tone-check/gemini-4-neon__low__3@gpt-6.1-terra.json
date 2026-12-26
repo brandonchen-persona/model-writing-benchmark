@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3357,
+  "output_tokens": 611,
+  "reasoning_tokens": 118,
+  "cost_usd": 0.006412,
+  "finish_reason": "stop",
+  "seconds": 76.4,
+  "prompt_sha": "8e5533c7bc934377",
+  "piece": "gemini-4-neon__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Pull it on five minutes before you reach an exposed ridge, while you still carry warmth from the climb.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Leave the windshell at home on warm summer runs below the treeline, or whenever steady rain already puts a waterproof on your back.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"The weight penalty is real on races where a waterproof jacket is already mandatory.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Keeping it in a front vest pocket or tucked into a waist belt makes those transitions fast enough to do on the move.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"Wet nylon loses much of its ability to block wind chill; Slightly heavier woven fabrics breathe better on hard climbs\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Knowing when to put the jacket on matters more than which model you own.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Crossing a wind-scoured saddle is where thin nylon earns its keep\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Unlike a waterproof, a windshell uses a single layer of tightly woven nylon with no membrane behind it. That missing membrane lets air pass through the fabric slowly rather than sealing you inside.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Knowing when to put the jacket on matters more than which model you own.\"}]}"
+}

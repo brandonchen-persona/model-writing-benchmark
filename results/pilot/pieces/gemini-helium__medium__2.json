@@ -1,0 +1,20 @@
+{
+  "model": "gemini-helium",
+  "level": "medium",
+  "answered_as": "gemini-helium",
+  "input_tokens": 779,
+  "output_tokens": 3841,
+  "reasoning_tokens": 3489,
+  "cost_usd": 0.029976,
+  "finish_reason": "stop",
+  "seconds": 21.3,
+  "prompt_sha": "6fec20292f385915",
+  "writer": "gemini-helium",
+  "writer_level": "medium",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The worst cold on a morning commute arrives after you climb the first long hill and stop at a red light. Your base layer holds damp sweat against your chest while moving air strips away what little warmth remains. Heavy rain shells trap that moisture inside, turning the rest of the ride into a slow chill. Bare jerseys offer no barrier against gusts sweeping between buildings at dawn. A thin windshell sits between those two bad options as the outer skin over your jersey or midlayer. It shields your torso from biting air while letting excess heat escape slowly through the weave.\n\nOn dry mornings between 40 and 55 degrees Fahrenheit, a good windshell blocks most wind and keeps your core steady. Fine mist beads on the DWR finish for twenty minutes or so before dampness starts creeping through the shoulders. Steady rain overwhelms the fabric quickly, leaving you cold and soaked within a mile. The thin nylon carries no real insulation of its own, so standing still on a freezing corner drains your warmth fast. During hard efforts up steep grades, even permeable fabric can trap sweat along your lower back. You feel that dampness turn sharp the moment you begin the descent toward the river.\n\nChoose a cut slim enough to stop the fabric from flapping loudly against your ribs in crosswinds. A two-way front zipper lets you vent your chest during hard climbs without taking off your gloves. Leave the shell at home on days with steady downpours or afternoon highs above 65 degrees. On uncertain autumn mornings, roll it into a jersey pocket or strap it beneath the saddle. Pull the collar high and seal the cuffs before the long downhill stretch into town. Unzip it a few inches at the base of each climb before the sweat has a chance to pool."
+}

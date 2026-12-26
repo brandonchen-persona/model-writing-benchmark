@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2598,
+  "output_tokens": 515,
+  "reasoning_tokens": 58,
+  "cost_usd": 0.005173,
+  "finish_reason": "stop",
+  "seconds": 81.5,
+  "prompt_sha": "23f2aeb18e8f48a6",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"You build heat along the straight avenues, but traffic lights force sudden stops that leave you shivering in damp fabric.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell offers a thin barrier of tightly woven nylon to blunt the draft\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"traffic lights force sudden stops\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"pack the jacket down and carry it in your palm or waist belt\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"without holding sweat; Prolonged rain will soak through the seams within minutes\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"without holding sweat; Prolonged rain will soak through the seams within minutes; Pockets add bulk that swings with every stride\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}]}"
+}

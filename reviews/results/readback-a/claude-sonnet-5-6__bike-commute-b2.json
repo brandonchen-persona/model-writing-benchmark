@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 198,
+  "output_tokens": 195,
+  "reasoning_tokens": 98,
+  "cost_usd": 0.002346,
+  "finish_reason": "stop",
+  "seconds": 1.7,
+  "prompt_sha": "42a224a603457239",
+  "text": "{\"reader\": \"Office staff reading the intranet, at a workplace that has just added bike racks and showers. Many are about to try riding in for the first time, and some hope to keep going through the winter.\", \"must\": [\"Write about layering with a windshell jacket for bike commuting\"], \"avoid\": []}"
+}

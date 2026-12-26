@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3382,
+  "output_tokens": 1115,
+  "reasoning_tokens": 516,
+  "cost_usd": 0.000896,
+  "finish_reason": "stop",
+  "seconds": 9.9,
+  "prompt_sha": "7bca44224c2a2dde",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gpt-6-luna",
+  "variant": "jargon",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":3,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"},{\"id\":\"C3\",\"score\":3,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry the shell when the forecast is uncertain, because it folds small enough for a bag and costs little space.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"Standing at the door, you may feel cold, but within ten minutes of pedalling you are working hard enough to sweat.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Sweat is the other problem, and it builds on any ride that climbs or runs warm.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A shell you never bother to carry does nothing, so decide the night before rather than in the hallway.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"In deep cold the shell blocks wind but does little for your hands, feet and face, which chill fastest.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The one item worth considering is a windshell, a light jacket that stops wind and sheds light rain. The water-repellent finish sheds drizzle and road spray, so a shell keeps a damp commute from soaking your top layer.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"}]}"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 196,
+  "output_tokens": 251,
+  "reasoning_tokens": 27,
+  "cost_usd": 0.001451,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "16a076f273a54383",
+  "writer": "gpt-6.1-terra",
+  "writer_level": "low",
+  "reader": "urban-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "After work, a few miles through the city can feel colder than the forecast promised, especially when every traffic light insists on a meeting. A windshell is a lightweight outer layer that takes the edge off moving air without turning you into a portable sauna. It\u2019s handy for those evenings when a T-shirt feels optimistic but a winter coat feels like an apology to your laundry basket.\n\nA good windshell blocks much of the wind while letting some heat and moisture escape, though you may still get sweaty on a hard run. Most resist a little drizzle, but they aren\u2019t waterproof rain jackets and won\u2019t keep you dry in a downpour. They also add little insulation, so standing at a long red light can still get chilly.\n\nChoose a comfortable fit with room for your usual layers, plus reflective details for dark streets; wear a light, too, so drivers can see you. Pack the jacket if conditions might change, or leave it home on a warm, calm evening. Zip it up when the wind bites and open it as you warm up, ideally before you resemble a steamed dumpling."
+}

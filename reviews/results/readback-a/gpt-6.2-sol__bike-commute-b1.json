@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 99,
+  "output_tokens": 38,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000578,
+  "finish_reason": "stop",
+  "seconds": 1.3,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\n  \"reader\": \"Bike commuters\",\n  \"must\": [\"Explain how to layer with a windshell jacket for bike commuting.\"],\n  \"avoid\": []\n}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3071,
+  "output_tokens": 1075,
+  "reasoning_tokens": 543,
+  "cost_usd": 0.000845,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "30c0e76ad70ccb78",
+  "piece": "deepseek-v4p1-flash-1214__high__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"a headwind with a grudge. A windshell is the thin packable layer you pull over a base layer or light fleece to block wind while letting heat escape.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It cuts chill and light drizzle, but it is not waterproof... It cannot warm you alone, because windshells trap little heat and rely on layers underneath.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Choose one with a zip and room for a light fleece; a sausage-tight windshell invites regret.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Roll it into your bag or leave a spare at the office, checking the forecast before deciding. Wear it on the windy first mile, unzip or shed it once warm, and rinse off muddy spray.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"It cuts chill and light drizzle, but it is not waterproof, so a downpour will find your shoulders and your regrets.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Wear it on the windy first mile, unzip or shed it once warm, and rinse off muddy spray.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It is your torso\u2019s bouncer, not a winter coat.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

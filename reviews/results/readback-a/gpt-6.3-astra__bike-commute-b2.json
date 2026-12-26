@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 141,
+  "output_tokens": 50,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.003128,
+  "finish_reason": "stop",
+  "seconds": 2.0,
+  "prompt_sha": "42a224a603457239",
+  "text": "{\"reader\":\"Office staff, many of whom are about to try bike commuting for the first time and some of whom hope to continue through winter.\",\"must\":[\"Explain layering with a windshell jacket for bike commuting.\"],\"avoid\":[]}"
+}

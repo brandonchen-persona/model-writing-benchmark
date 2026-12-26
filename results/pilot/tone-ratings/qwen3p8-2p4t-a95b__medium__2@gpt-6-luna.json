@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2620,
+  "output_tokens": 957,
+  "reasoning_tokens": 494,
+  "cost_usd": 0.00074,
+  "finish_reason": "stop",
+  "seconds": 6.5,
+  "prompt_sha": "de2c632c0cc97926",
+  "piece": "qwen3p8-2p4t-a95b__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell belongs in that early stage, when moving air is the main danger and rain is not.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choosing one means weighing breathability and packed size without expecting much protection from rough use.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"If the route stays exposed as evening approaches, carrying it is a quiet way to respect the forecast.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Put it on before the chill settles, and take it off before sweat soaks the layers below.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"This helps during hard effort, because sweat can escape before it gathers and cools against the body.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A hood and a higher collar can reduce drafts, but the thin fabric still sets the limit.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"It buys time to reach lower ground, but it does not replace dry layers or judgment.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It buys time to reach lower ground, but it does not replace dry layers or judgment.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

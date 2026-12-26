@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4871,
+  "output_tokens": 1229,
+  "reasoning_tokens": 485,
+  "cost_usd": 0.022032,
+  "finish_reason": "stop",
+  "seconds": 7.0,
+  "prompt_sha": "d99a283f6fcbfab9",
+  "piece": "gpt-6.3-astra__medium__3",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell earns its place if it lets you put a jacket on sooner and comfortably keep it on longer.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"An 80-gram windshell that fits beside your gloves is still 80 extra grams on days the waterproof comes along too.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"try it on a familiar climb where you know exactly when you\u2019d usually unzip your waterproof\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Keep the windshell within reach and pull it on in the last bit of shelter before you crest the ridge.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"A water-repellent finish may shed a brief shower, but rain can work through the fabric and seams.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"On a route that crosses several ridges, you can spend a fair bit of the run making that calculation.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell earns its place if it lets you put a jacket on sooner and comfortably keep it on longer.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

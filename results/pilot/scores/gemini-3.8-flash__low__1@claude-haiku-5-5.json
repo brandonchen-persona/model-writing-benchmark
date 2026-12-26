@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3184,
+  "output_tokens": 1081,
+  "reasoning_tokens": 564,
+  "cost_usd": 0.000859,
+  "finish_reason": "stop",
+  "seconds": 5.2,
+  "prompt_sha": "009cc1bb818b4329",
+  "piece": "gemini-3.8-flash__low__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"the gossamer peace offering that bridges the vast, sweaty chasm between your base layer and full-blown storm armor\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Enter the ultralight windshell... Buy a trim-fitting one that crumbles into a fist-sized ball... Shove it into your waistband pocket for blustery mornings, leaving the heavy three-layer hardshell safely home\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Tipping the scales at a saintly sixty grams\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"It breathes brilliantly on punishing climbs\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"It breathes brilliantly on punishing climbs, shakes off light summit mist, and will instantly sacrifice itself if the sky opens up with actual torrential rain.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Deploy it the second you hit exposed ridges, and quietly smirk while everyone else fusses with stiff, crinkly zips.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"We all love our bombproof waterproofs, right up until mile four\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

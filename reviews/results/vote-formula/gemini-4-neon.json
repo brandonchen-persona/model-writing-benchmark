@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "medium",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 1142,
+  "output_tokens": 1993,
+  "reasoning_tokens": 1924,
+  "cost_usd": 0.033321,
+  "finish_reason": "stop",
+  "seconds": 22.8,
+  "prompt_sha": "637699e2834e8386",
+  "text": "{\"add\": \"yes\", \"reason\": \"Formulaic prose is a major quality flaw that goes unmeasured on pieces without a style guide and can still slip past explicit rules, so a modest holistic criterion is worth the minor overlap.\", \"new_wording\": \"\", \"weight\": 8, \"brief_line\": \"yes\"}"
+}

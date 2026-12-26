@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 200,
+  "output_tokens": 213,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000127,
+  "finish_reason": "stop",
+  "seconds": 1.5,
+  "prompt_sha": "85b97f6c5171967f",
+  "text": "{\"reader\": \"Ultralight hikers on a forum who walk multi-day routes, weigh every item they carry, and already pack a rain jacket and an insulated layer\", \"must\": [\"Be about windshell jackets for ultralight hiking\", \"Be written as a post for the ultralight hiking forum\", \"Speak to readers who already carry a rain jacket and an insulated layer\", \"Address the weight-conscious, multi-day hiking context\"], \"avoid\": [\"Explaining basic concepts to readers who already know them\", \"Treating a windshell as a substitute for a rain jacket or insulated layer, unless the piece makes that comparison explicit\"]}"
+}

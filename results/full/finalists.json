@@ -1,0 +1,34 @@
+[
+ [
+  "claude-opus-5-6",
+  "low"
+ ],
+ [
+  "gpt-6.3-astra",
+  "low"
+ ],
+ [
+  "gemini-4-neon",
+  "low"
+ ],
+ [
+  "deepseek-v4p1-flash-1214",
+  "low"
+ ],
+ [
+  "qwen3p8-2p4t-a95b",
+  "low"
+ ],
+ [
+  "gpt-6.2-sol",
+  "low"
+ ],
+ [
+  "claude-sonnet-5-6",
+  "medium"
+ ],
+ [
+  "gpt-6.1-terra",
+  "low"
+ ]
+]

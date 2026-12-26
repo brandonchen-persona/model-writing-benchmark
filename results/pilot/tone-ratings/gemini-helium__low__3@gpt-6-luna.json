@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3319,
+  "output_tokens": 874,
+  "reasoning_tokens": 356,
+  "cost_usd": 0.000769,
+  "finish_reason": "stop",
+  "seconds": 5.7,
+  "prompt_sha": "a348a93d3d99486a",
+  "piece": "gemini-helium__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A light windshell blocks most wind while letting some heat escape, though it traps moisture on hard climbs.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting out slightly cool for the first five minutes helps prevent overheating halfway to the office.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You can wear ordinary work trousers underneath, or ride in sports clothes and use the office showers.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Keeping a spare shirt and towel at your desk removes the pressure to guess perfectly every morning.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"A light windshell blocks most wind while letting some heat escape, though it traps moisture on hard climbs.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"A simple windshell gives you room to adjust along the way.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Building your commute around adaptable layers saves money and keeps your wardrobe simple all year.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":true,\"quote\":\"A simple windshell gives you room to adjust along the way.\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"In freezing weather, dress warmly from the start with a thicker midlayer, gloves, and an ear-covering cap.\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The new racks and showers take away most worries about arriving flushed or slightly damp.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Choosing a windshell for commuting is straightforward once you know what makes everyday riding easier.\"}]}"
+}

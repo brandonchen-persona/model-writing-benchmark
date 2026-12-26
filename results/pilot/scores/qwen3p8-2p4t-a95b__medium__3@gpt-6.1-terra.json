@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3266,
+  "output_tokens": 735,
+  "reasoning_tokens": 252,
+  "cost_usd": 0.006941,
+  "finish_reason": "stop",
+  "seconds": 10.1,
+  "prompt_sha": "176a4e187c859271",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Starting slightly cool helps avoid overheating before you reach the office and sit down damp.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"In deep cold, it cannot supply the insulation your chest and head need for a full ride.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Start with a first layer that can handle sweat, such as a breathable shirt you already own.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If no shower is free, ride gently for the last few minutes and let air cool you before locking the bike.\"},{\"id\":\"C6\",\"score\":1,\"quote\":\"A hood can help, but it should not block your hearing or turn with your head when you check traffic.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"If you feel comfortable while standing at the rack, you may soon feel damp on a hill or against a headwind.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"A hood can help, but it should not block your hearing or turn with your head when you check traffic.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"}]}"
+}

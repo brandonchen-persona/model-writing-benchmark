@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3939,
+  "output_tokens": 1990,
+  "reasoning_tokens": 1254,
+  "cost_usd": 0.001389,
+  "finish_reason": "stop",
+  "seconds": 8.3,
+  "prompt_sha": "249e0e1bdff9ebf5",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Pockets add bulk that swings with every stride, so prioritize a simple chest pocket that doubles as a storage sack.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell offers a thin barrier of tightly woven nylon to blunt the draft without holding sweat.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"When the temperature drops below freezing, you must rely on your base layer to hold warmth.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Prolonged rain will soak through the seams within minutes\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Running without an outer layer invites numbness when gusts cut across river bridges.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Winter dusk turns city streets into cold corridors where wind gathers force between high walls.\"}], \"tone\": {\"name\": \"somber\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Prolonged rain will soak through the seams within minutes\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

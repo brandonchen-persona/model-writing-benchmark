@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "high",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 189,
+  "output_tokens": 6302,
+  "reasoning_tokens": 6093,
+  "cost_usd": 0.023774,
+  "finish_reason": "stop",
+  "seconds": 38.2,
+  "prompt_sha": "3fab11ef6932513f",
+  "writer": "gemini-3.8-flash",
+  "writer_level": "high",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You trimmed your toothbrush, yet you still hike windy ridges alternating between shivering and slow-boiling inside your rain shell. Moving uphill in your puffy turns you into braised pork, stranding you between sweaty misery and icy gusts. Enter the windshell, a two-ounce nylon whisper bridging the thermal chasm between your portable sauna and fragile insulation.\n\nWeighing less than a Snickers bar, it traps just enough body heat to neutralize biting alpine gusts on the move. It breathes infinitely better than any waterproof membrane, though a ten-minute drizzle turns it into wet tissue paper. Think of it as active climate control for moving fast, not a storm fortress or armor against thorny briars.\n\nChoose an unlined, minimalist model with moderate air permeability so sweat vapor escapes freely on steep climbs. Skip it for muggy, tree-covered lowlands, but definitely pack it whenever exposed, high-elevation ridges promise relentless headwinds. Keep it in an outer pocket to throw on without dropping your pack or breaking your ultralight stride."
+}

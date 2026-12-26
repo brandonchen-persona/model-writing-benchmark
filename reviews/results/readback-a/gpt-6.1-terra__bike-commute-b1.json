@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 99,
+  "output_tokens": 96,
+  "reasoning_tokens": 67,
+  "cost_usd": 0.000579,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\"reader\":\"Bike commuters\",\"must\":[\"Discuss layering with a windshell jacket for bike commuting.\"],\"avoid\":[]}"
+}

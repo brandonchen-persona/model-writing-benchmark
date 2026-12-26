@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 5009,
+  "output_tokens": 1593,
+  "reasoning_tokens": 829,
+  "cost_usd": 0.025948,
+  "finish_reason": "stop",
+  "seconds": 10.2,
+  "prompt_sha": "aa6334f6ca2666a6",
+  "piece": "claude-haiku-5-5__high__3",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Between those, judge by feel, since the shell is for the range between chilly and comfortable.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Once warm, the simplest option is to tie the sleeves around your waist, which keeps the jacket out of the way until you need it again.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"The harder test comes at traffic lights, when sweat already on your skin starts to cool as you stop.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If you would be comfortable standing still in a T-shirt, a shell will probably be too warm once you start running.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Tie it loosely at one side so the jacket swings less against your legs.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"A wrong guess is easy to put right, so judge the air honestly before you head out.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Evening runs on city streets ask for something different from runs in a park.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"A wrong guess is easy to put right, so judge the air honestly before you head out.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Evening runs on city streets ask for something different from runs in a park.\"}]}"
+}

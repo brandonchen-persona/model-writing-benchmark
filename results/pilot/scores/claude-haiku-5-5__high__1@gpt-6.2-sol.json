@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2040,
+  "output_tokens": 328,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00736,
+  "finish_reason": "stop",
+  "seconds": 4.6,
+  "prompt_sha": "0d84d31d8a504088",
+  "piece": "claude-haiku-5-5__high__1",
+  "judge": "gpt-6.2-sol",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"Its real talent is adjusting easily\"},\n    {\"id\": \"C2\", \"score\": 4, \"quote\": \"a thin outer layer that blocks wind and sits over whatever you are already wearing\"},\n    {\"id\": \"C3\", \"score\": 4, \"quote\": \"looking like you swam here in your work shirt\"},\n    {\"id\": \"C4\", \"score\": 3, \"quote\": \"unzip on the climb, zip up on the fast descent\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"It will not stop rain\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"It will not stop rain, and it will not warm you on its own, because it blocks wind rather than insulating. Most are water-resistant, not waterproof, so a long downpour will eventually win.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"unzip on the climb, zip up on the fast descent, and leave your jumper alone\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 2611,
+  "output_tokens": 529,
+  "reasoning_tokens": null,
+  "cost_usd": 0.021024,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "6b27758486d8b49a",
+  "piece": "gemini-3.8-flash__high__2",
+  "judge": "gemini-4-argon",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"You build heat along the straight avenues, but traffic lights force sudden stops that leave you shivering in damp fabric.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Choose a model cut close enough to your torso to prevent constant flapping against your ribs.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Running without an outer layer invites numbness when gusts cut across river bridges.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"When city skies clear and the air stills, pack the jacket down and carry it in your palm or waist belt.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"A windshell offers a thin barrier of tightly woven nylon to blunt the draft without holding sweat.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Pull the zipper down several inches before your climb begins up steep viaducts or bridge approaches.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"It takes the bite out of drafts reflected off wet pavement and passing delivery trucks.\"}], \"tone\": {\"name\": \"somber\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"without holding sweat\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

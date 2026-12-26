@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2132,
+  "output_tokens": 1253,
+  "reasoning_tokens": 905,
+  "cost_usd": 0.012596,
+  "finish_reason": "stop",
+  "seconds": 7.5,
+  "prompt_sha": "fd7207232525cd84",
+  "piece": "gpt-6-luna__medium__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A windshell is a thin, usually uninsulated jacket worn over layers, blocking wind without the bulk of a winter coat.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Pair it with insulation or rainwear as needed; hills, speed, forecast, and your personal thermostat matter.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"It packs small enough for a bag or desk drawer; leave a spare at work if forecasts enjoy plot twists.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Pair it with insulation or rainwear as needed; hills, speed, forecast, and your personal thermostat matter.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"It may handle a brief sprinkle, but most windshells are neither reliably waterproof nor warm enough alone for deep cold.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Put it on before you chill, unzip or remove it as effort rises, and let the showers handle the occasional layering defeat.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"Think of it as a flexible outer layer, not a complete outfit or a portable sauna.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

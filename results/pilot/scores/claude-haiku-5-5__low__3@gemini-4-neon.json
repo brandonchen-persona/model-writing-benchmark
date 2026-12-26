@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 3463,
+  "output_tokens": 3176,
+  "reasoning_tokens": 2471,
+  "cost_usd": 0.058029,
+  "finish_reason": "stop",
+  "seconds": 27.4,
+  "prompt_sha": "6912147c7d858958",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gemini-4-neon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell is not waterproof, and in steady rain the fabric will eventually soak through.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 4,\n      \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 4,\n      \"quote\": \"A few ordinary layers you already own can cover much of the year.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A windshell is not waterproof, and in steady rain the fabric will eventually soak through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"Pick a colour you can see in dim light, though this matters less than the reflective details and lights covered below.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 3\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"}\n  ]\n}\n```"
+}

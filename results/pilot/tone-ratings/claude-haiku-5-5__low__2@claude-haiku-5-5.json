@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3961,
+  "output_tokens": 891,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000842,
+  "finish_reason": "stop",
+  "seconds": 3.2,
+  "prompt_sha": "f1d1689379900fcd",
+  "piece": "claude-haiku-5-5__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell is a thin, unlined jacket built to stop wind while letting heat and moisture escape.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It is not waterproof, and a steady rain will soak through its face fabric within a short time. It also adds almost no warmth in still air, so a runner who stops for long in cold conditions will still need insulation.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Look for a close hood that fits over a cap, a front zip, and cuffs that can be adjusted or closed.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Most windshells weigh between 80 and 150 grams and pack down to about the size of a fist.\"}, {\"id\": \"C5\", \"score\": 2, \"quote\": \"Choose by fit first, since a jacket that flaps or bunches at the arms will rub on every stride.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Wind passes through the weave slowly, so the chill on a damp shirt drops far less.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"It sits between a base layer and a heavier insulated shell, and it is meant to be carried more often than worn.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"On a trail run the weather rarely stays where the forecast left it.\"}], \"tone\": {\"thoughtful\": 3, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": true, \"quote\": \"Choose by fit first, since a jacket that flaps or bunches at the arms will rub on every stride. Look for a close hood that fits over a cap, a front zip, and cuffs that can be adjusted or closed.\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

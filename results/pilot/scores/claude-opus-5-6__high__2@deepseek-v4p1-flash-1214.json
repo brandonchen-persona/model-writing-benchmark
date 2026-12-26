@@ -1,0 +1,16 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "low",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 2584,
+  "output_tokens": 4390,
+  "reasoning_tokens": 3898,
+  "cost_usd": 0.003022,
+  "finish_reason": "stop",
+  "seconds": 18.8,
+  "prompt_sha": "2872a41461ec4aee",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "deepseek-v4p1-flash-1214",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A rolled ankle there can turn a run into a slow walk, far from the road.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Look for a hood that stays put when you turn your head, and a zip you can work with numb fingers.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"Many windshells weigh around 100 grams and pack down to the size of an apple, so carry one on any exposed or remote route. Leave it at home for a short, sheltered loop in warm, settled weather.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"In steady rain the fabric soaks through and clings cold to your arms. It holds almost no warmth of its own\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Many windshells weigh around 100 grams and pack down to the size of an apple, so carry one on any exposed or remote route.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Put it on in the last of the trees, before the ridge, while your shirt still holds some heat.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

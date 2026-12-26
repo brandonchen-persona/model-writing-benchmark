@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 194,
+  "output_tokens": 186,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.008992,
+  "finish_reason": "stop",
+  "seconds": 7.9,
+  "prompt_sha": "112a6bbb01c343ec",
+  "writer": "gpt-6.3-astra",
+  "writer_level": "low",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "With our new bike racks and showers, you\u2019re ready to ride to work, but what do you wear? The coat that feels just right on the doorstep can turn into a sauna halfway up the first hill. Try a lightweight windshell over a shirt that wicks sweat, adding a fleece underneath for winter rides.\n\nA windshell blocks the breeze that makes you shiver on the downhill after all that climbing. It offers little insulation on its own, and even a breathable one can trap sweat. Some shells shrug off drizzle, but in steady rain you\u2019ll want a waterproof jacket unless you\u2019d prefer to shower twice.\n\nChoose a windshell with a long back that keeps your waistband covered when you lean over the handlebars. Tuck it in your bag for a chilly ride home, or leave it behind if the forecast looks warm and calm. Unzip it before the big climb and zip up again at the top."
+}

@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2149,
+  "output_tokens": 1764,
+  "reasoning_tokens": 1269,
+  "cost_usd": 0.016453,
+  "finish_reason": "stop",
+  "seconds": 10.2,
+  "prompt_sha": "22c347761a6035e1",
+  "piece": "claude-opus-5-6__medium__1",
+  "judge": "gemini-helium",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell fills that gap: a thin, breathable layer for when you're moving and the weather is merely rude.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Your puffy is worse, since ten uphill minutes turn it into an expensive damp pillow.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Many weigh between 50 and 150 grams, or roughly one snack you'd have eaten by nine anyway.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Carry it for exposed ridges, cool mornings and buggy camps, but leave it home on sheltered, warm or relentlessly wet trips.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It will shrug off a brief drizzle, but in real rain it becomes a wet napkin with a zipper, so the rain jacket stays.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Keep it in an outside pocket, put it on before you're shivering, and vent it before you're soup.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"sweating in your rain jacket like a burrito in foil\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

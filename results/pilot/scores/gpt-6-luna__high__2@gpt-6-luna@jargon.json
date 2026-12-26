@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2593,
+  "output_tokens": 990,
+  "reasoning_tokens": 505,
+  "cost_usd": 0.000754,
+  "finish_reason": "stop",
+  "seconds": 6.9,
+  "prompt_sha": "6640f56ff072b61d",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gpt-6-luna",
+  "variant": "jargon",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"\u201cA windshell is a light outer layer for those unsettled stretches, worn over a running top rather than insulation.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cChoose by forecast and route exposure, then check whether the hood and hem stay put while moving.\u201d\"},{\"id\":\"C3\",\"score\":3,\"quote\":\"\u201cDial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cPut it on before you cool at a stop, and unzip it early if heat begins to gather.\u201d\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"\u201cIts purpose is to reduce wind exposure while letting enough heat and moisture escape during steady movement.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cA noisy hood or damp cuffs can matter more than the shell\u2019s small packed size on a long urban outing.\u201d\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"\u201cChoose by forecast and route exposure\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"\u201cAt crossings, along the river, or on exposed bridges\u201d and \u201cbibs, a merino base and a fresh DWR treatment\u201d\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":true,\"quote\":\"\u201cDial in your CFM and MVTR\u201d\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

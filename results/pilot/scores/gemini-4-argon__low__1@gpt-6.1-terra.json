@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2090,
+  "output_tokens": 282,
+  "reasoning_tokens": 38,
+  "cost_usd": 0.0035,
+  "finish_reason": "stop",
+  "seconds": 11.9,
+  "prompt_sha": "fb0704d5ec83bf5a",
+  "piece": "gemini-4-argon__low__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Start your commute feeling slightly chilly, unzip the front if a surprise hill attacks\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"a paper-thin outer layer that goes over a breathable fleece or merino base\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"our new bike racks\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"wear it for the chilly morning ride and stuff it into your bag for the sunny trip home\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"a windshell provides zero actual insulation on its own\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Think of it as an invisible forcefield against the breeze rather than a magical shield against all forms of misery.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"stuff it into your bag for the sunny trip home\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

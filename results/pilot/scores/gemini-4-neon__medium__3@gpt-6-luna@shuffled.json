@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3301,
+  "output_tokens": 1012,
+  "reasoning_tokens": 510,
+  "cost_usd": 0.000836,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "5f616ffc890753c7",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gpt-6-luna",
+  "variant": "shuffled",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Unzipping halfway before a hill stops sweat from building up\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"For most cool rides at a steady pace, starting slightly chilly prevents you from overheating once your legs warm up.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Ordinary tops paired with one thin outer shell handle these shifts well, so you do not need cycling clothing.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"A simple seasonal guide starts with a short-sleeved shirt under the shell on crisp spring or autumn mornings.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Most shells carry a water-repellent finish that sheds mist or brief drizzle for ten to fifteen minutes.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A coat that feels right at your front door can feel stifling ten minutes later on a slight uphill.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":true,\"quote\":\"Most windshells fold into a pocket or compress to apple size, so they fit easily in any commuter bag.\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"After a few weeks of matching your layers to the morning temperature, dressing for the ride takes under a minute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Unzipping halfway before a hill stops sweat from building up\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,27 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 609,
+  "output_tokens": 163,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.002848,
+  "finish_reason": "stop",
+  "seconds": 2.4,
+  "prompt_sha": "5123c6f2f3e1b7e5",
+  "items": [
+    "S03",
+    "S08",
+    "S10",
+    "S07",
+    "S04",
+    "S12",
+    "S05",
+    "S06",
+    "S01",
+    "S11",
+    "S02",
+    "S09"
+  ],
+  "text": "{\n  \"answers\": [\n    {\"n\": 1, \"rules\": [2]},\n    {\"n\": 2, \"rules\": []},\n    {\"n\": 3, \"rules\": []},\n    {\"n\": 4, \"rules\": [4]},\n    {\"n\": 5, \"rules\": []},\n    {\"n\": 6, \"rules\": []},\n    {\"n\": 7, \"rules\": [3]},\n    {\"n\": 8, \"rules\": []},\n    {\"n\": 9, \"rules\": [1]},\n    {\"n\": 10, \"rules\": [6]},\n    {\"n\": 11, \"rules\": []},\n    {\"n\": 12, \"rules\": [5]}\n  ]\n}"
+}

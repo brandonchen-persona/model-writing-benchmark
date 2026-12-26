@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4013,
+  "output_tokens": 1929,
+  "reasoning_tokens": 1104,
+  "cost_usd": 0.001366,
+  "finish_reason": "stop",
+  "seconds": 8.1,
+  "prompt_sha": "6fbc4f7db08edcea",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell bridges this gap for the hiker counting every ounce.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Selecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"The fabric also provides zero insulation of its own when you stop to rest on a frozen stone. Cold water will press right through the shoulders after ten minutes of steady downpour\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell bridges this gap for the hiker counting every ounce. ... Sharp granite and dead branches will tear the gossamer threads if you brush too closely against the canyon wall.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"before the wind steals the warmth you worked all morning to build.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"The fabric also provides zero insulation of its own\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

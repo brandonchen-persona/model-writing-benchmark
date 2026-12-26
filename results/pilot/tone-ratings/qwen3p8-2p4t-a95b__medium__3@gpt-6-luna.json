@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3352,
+  "output_tokens": 947,
+  "reasoning_tokens": 458,
+  "cost_usd": 0.000809,
+  "finish_reason": "stop",
+  "seconds": 9.5,
+  "prompt_sha": "1304e3ce54bd2904",
+  "piece": "qwen3p8-2p4t-a95b__medium__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Start with a first layer that can handle sweat, such as a breathable shirt you already own.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Starting slightly cool helps avoid overheating before you reach the office and sit down damp.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If no shower is free, ride gently for the last few minutes and let air cool you before locking the bike.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"As seasons change, keep the shell as a backup and swap only the layers beneath it instead of replacing your work clothes.\"},{\"id\":\"C6\",\"score\":4,\"quote\":\"Steady rain can wet the fabric and your sleeves within minutes.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"On dark mornings, wear the shell with bright clothing and use charged lights so others can see you.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A useful rule is to dress for the ride and then adjust for the hour at a desk after you arrive.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It can make ordinary work clothes usable for a first commute.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Steady rain can wet the fabric and your sleeves within minutes.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"Keep lights charged at your desk so a late ride home does not catch you in the dark.\"}]}"
+}

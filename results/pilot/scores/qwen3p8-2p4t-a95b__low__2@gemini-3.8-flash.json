@@ -1,0 +1,16 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 2564,
+  "output_tokens": 599,
+  "reasoning_tokens": null,
+  "cost_usd": 0.004169,
+  "finish_reason": "stop",
+  "seconds": 5.1,
+  "prompt_sha": "88a4a7d30e92dce5",
+  "piece": "qwen3p8-2p4t-a95b__low__2",
+  "judge": "gemini-3.8-flash",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"A cold river gust can arrive between two tall blocks and chill a wet shirt in seconds.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"City running rarely asks for one garment to solve the whole weather.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"It cannot keep you warm if you stop for long at a traffic light in freezing air.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"A small zip pocket is useful, because it can hold keys and the jacket itself when the run changes.\"},\n    {\"id\": \"C6\", \"score\": 5, \"quote\": \"It cannot handle steady rain, because the shell wets out and the body underneath has little reserve.\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"Put it on before you are shaking, not after your fingers have gone stiff.\"},\n    {\"id\": \"C8\", \"score\": 5, \"quote\": \"City running rarely asks for one garment to solve the whole weather.\"}\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}\n  ]\n}\n```"
+}

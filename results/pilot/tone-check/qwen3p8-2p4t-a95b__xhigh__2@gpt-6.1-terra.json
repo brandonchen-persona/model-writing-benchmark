@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2582,
+  "output_tokens": 573,
+  "reasoning_tokens": 142,
+  "cost_usd": 0.005447,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "614965016e8badd1",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"If rain is likely, leaving it at home may be quieter than trusting a thin shell.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is meant to sit over your layers and slow that moving air without adding much weight.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Choose a windshell with enough room to move over a midlayer\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Put it on before your hands go numb, and take it off before you overheat in a crowded hallway.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent face sheds light spray, but it will not carry you through heavy rain or sustained wet conditions.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It offers little once rain reaches seams or spray rises from a passing wheel.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"a route opens beside a river or an empty street where gusts gather\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

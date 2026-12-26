@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 2119,
+  "output_tokens": 329,
+  "reasoning_tokens": null,
+  "cost_usd": 0.015056,
+  "finish_reason": "stop",
+  "seconds": 5.8,
+  "prompt_sha": "1b7e8dceb14d4c38",
+  "piece": "gpt-6.2-sol__low__1",
+  "judge": "gemini-4-argon",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"On day three, a breezy ridge can leave you too cold in a shirt and too sweaty in a rain jacket.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell fills that gap: just enough protection to keep moving without dressing for a stop.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Your insulated layer is for camp, not for turning the next climb into a boil-in-bag dinner.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Bring it for long exposed stretches; leave it home if your rain shell already handles the occasional windy pass comfortably.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"It may shrug off a brief sprinkle, but steady rain will remind you which jacket is actually waterproof.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Keep it handy and zip up before the ridge, not while chasing it down the ridge.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"not for turning the next climb into a boil-in-bag dinner\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

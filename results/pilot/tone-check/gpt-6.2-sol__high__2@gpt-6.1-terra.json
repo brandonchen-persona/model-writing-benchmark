@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2598,
+  "output_tokens": 440,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.004798,
+  "finish_reason": "stop",
+  "seconds": 6.1,
+  "prompt_sha": "e896a07dfefcb893",
+  "piece": "gpt-6.2-sol__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Once you warm up, the base layer and shell may be enough.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Wear it over a base layer that manages sweat, adding a thin fleece between them on colder mornings.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Check that you can work the zipper with your usual gloves while stopped.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Open the zipper before a long climb, or pull over and stow the shell if you are still getting hot.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish may shed a brief drizzle, but a typical windshell will wet through in steady rain.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Leave it behind if both rides will be mild and your usual riding shirt is enough for the exposed parts of the route.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Put it back on before the descent, while you still have some warmth from the climb.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

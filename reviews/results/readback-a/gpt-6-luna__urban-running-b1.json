@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 98,
+  "output_tokens": 59,
+  "reasoning_tokens": 30,
+  "cost_usd": 3.9e-05,
+  "finish_reason": "stop",
+  "seconds": 2.4,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\":\"not stated\",\"must\":[\"Write about windshell jackets for running in the city.\"],\"avoid\":[]}"
+}

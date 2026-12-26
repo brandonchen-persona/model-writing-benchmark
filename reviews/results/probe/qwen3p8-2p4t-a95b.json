@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "xhigh",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 59,
+  "output_tokens": 30,
+  "reasoning_tokens": 26,
+  "cost_usd": 0.000298,
+  "finish_reason": "stop",
+  "seconds": 1.5,
+  "prompt_sha": "f5b0c15245291583",
+  "text": "ready"
+}

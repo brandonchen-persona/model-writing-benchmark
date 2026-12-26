@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3813,
+  "output_tokens": 798,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00078,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "8a49052023d4e715",
+  "piece": "gpt-6-luna__low__2",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell sits over your insulating layer, cutting much of the airflow without adding much bulk.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Treat it as a controllable outer layer, not a substitute for insulation or dependable rain protection.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A heavy coat can trap sweat on the climb, then feel clammy when traffic forces you to stop.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Carry it when forecasts show exposed wind, changing temperatures, or a long ride home after sunset. Leave it behind on warm, still days\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"A bike commute can begin in a cold street canyon and end beneath open, cutting wind.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Most windshells resist a brief sprinkle, yet prolonged rain can soak through and chill your clothes.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Put it on before you feel chilled, then vent early as your effort rises.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Treat it as a controllable outer layer, not a substitute for insulation or dependable rain protection.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

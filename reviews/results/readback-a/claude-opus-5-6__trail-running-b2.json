@@ -1,0 +1,13 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 190,
+  "output_tokens": 105,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00286,
+  "finish_reason": "stop",
+  "seconds": 1.9,
+  "prompt_sha": "c66b3883d670f255",
+  "text": "{\"reader\": \"Members of a trail running club who get its monthly newsletter; most run three or four times a week, already own a waterproof jacket, and like to argue about every gram\", \"must\": [\"Cover windshell jackets for trail running\", \"Suit the club's monthly newsletter\"], \"avoid\": [\"not stated\"]}"
+}

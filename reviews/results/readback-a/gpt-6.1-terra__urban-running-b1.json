@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 98,
+  "output_tokens": 120,
+  "reasoning_tokens": 84,
+  "cost_usd": 0.000698,
+  "finish_reason": "stop",
+  "seconds": 21.3,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\":\"People interested in windshell jackets for city running\",\"must\":[\"Write about windshell jackets for running in the city\"],\"avoid\":[]}"
+}

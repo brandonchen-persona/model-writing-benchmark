@@ -1,0 +1,16 @@
+{
+  "model": "gemini-helium",
+  "level": "low",
+  "answered_as": "gemini-helium",
+  "input_tokens": 2120,
+  "output_tokens": 1092,
+  "reasoning_tokens": 742,
+  "cost_usd": 0.01137,
+  "finish_reason": "stop",
+  "seconds": 6.8,
+  "prompt_sha": "dc51aabdc801b578",
+  "piece": "claude-sonnet-5-6__high__1",
+  "judge": "gemini-helium",
+  "variant": "again",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"You climb the ridge boiling, crest it dripping, and meet a breeze that turns your shirt into a cold flannel.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Nor will it replace the waterproof on a mandatory kit list, however passionately you explain grams to the marshal.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"A windshell fills that gap, often weighing no more than three fossilised emergency gels.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"Skip it on warm, sheltered loops, but pack it for ridges and chilly starts, alongside your waterproof when conditions demand.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"It blocks wind, shrugs off brief drizzle and usually breathes better than your waterproof, though some feel like wearable saunas.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Put it on before you shiver, unzip before you steam, and do neither mid-descent unless you fancy starring in next month's newsletter.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"Your waterproof would help, but wearing it uphill is like slow-cooking in a freezer bag.\"}], \"tone\": {\"name\": \"funny\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

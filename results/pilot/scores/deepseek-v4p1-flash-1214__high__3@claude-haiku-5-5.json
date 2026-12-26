@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4860,
+  "output_tokens": 2177,
+  "reasoning_tokens": 1456,
+  "cost_usd": 0.001574,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "39706f4ae0c8e462",
+  "piece": "deepseek-v4p1-flash-1214__high__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"Keep the jacket zipped while you stand there, and open it again once you are moving.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"If the forecast says a warm evening with little wind, leave the windshell at home.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"At a crossing, the same shell slows the loss of heat while you wait for the light to change.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Once you warm up, open the zipper before you take the shell off, because a little airflow often settles the question.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"In steady rain, water will reach your shirt, and you will get wet.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"It is a poor choice for a hot evening, because it holds warm air close to your body. Skip it when you would be comfortable standing still in a T-shirt and shorts.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell is built to cut wind, and that is a different job from keeping rain out.\"}], \"tone\": {\"name\": \"none\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2160,
+  "output_tokens": 4863,
+  "reasoning_tokens": 4357,
+  "cost_usd": 0.033498,
+  "finish_reason": "stop",
+  "seconds": 29.6,
+  "prompt_sha": "5805782d8014c366",
+  "piece": "gemini-helium__medium__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"Your crinkly waterproof shell is fantastic in a downpour, yet wearing it on dry, breezy climbs turns you into a boiled dumpling.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"Enter the windshell, the featherweight nylon layer you swore you didn't need until your teeth chattered on a ridge.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"wins our monthly gram-counting debate\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Carry it on exposed shoulder-season loops, or leave it home when mandatory waterproof kit rules apply. Zip it up before hitting the ridge, then ditch it once you drop back into sheltered woods.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It laughs off a brief drizzle, though that confidence vanishes the second a real storm rolls in. Since it isn't waterproof, a steady rain quickly reduces it to a cold, clingy napkin.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Choose one that packs tiny, stays put in wind, and wins our monthly gram-counting debate.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"Enter the windshell\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 5122,
+  "output_tokens": 1394,
+  "reasoning_tokens": 585,
+  "cost_usd": 0.048368,
+  "finish_reason": "stop",
+  "seconds": 11.5,
+  "prompt_sha": "68d97ab83c780b06",
+  "piece": "gemini-4-neon__high__3",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"If your rain jacket already uses an air-permeable membrane with long pit zips, the overlap shrinks what a windshell adds.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"In humid summer woods with little wind, or on wet coastal routes where rain shells stay on, leave it home.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"In camp, the shell blocks evening gusts that cut through sewn-through puffy seams and open-weave mid-layers.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"If your rain jacket already uses an air-permeable membrane with long pit zips, the overlap shrinks what a windshell adds.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Because air passes through the weave, your damp shirt dries while you keep walking.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Those strengths sit alongside clear limits that keep a windshell from replacing real weather protection.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Deciding whether to carry one starts with your route, the season and your current rain jacket.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"Because air passes through the weave, your damp shirt dries while you keep walking.\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Those strengths sit alongside clear limits that keep a windshell from replacing real weather protection.\"}]}"
+}

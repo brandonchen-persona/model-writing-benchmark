@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2622,
+  "output_tokens": 477,
+  "reasoning_tokens": 33,
+  "cost_usd": 0.005007,
+  "finish_reason": "stop",
+  "seconds": 6.1,
+  "prompt_sha": "3221a56a2fc0d835",
+  "piece": "gpt-6.3-astra__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A thin windshell fits over your usual running shirt and cuts the wind on exposed stretches.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"On a cold evening run through the city\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"At a long red light, the chill settles across your chest\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If you plan to carry the shell in a shorts pocket, check how much it bounces at your usual pace.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish can shed a little drizzle, but steady rain will work its way through most windshells.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Take it along if the wind is due to rise before you head back across the bridge. On a mild evening with a sheltered route home, you can leave it behind.\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"Opening the front zip partway lets warm, damp air escape as you climb a long hill.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

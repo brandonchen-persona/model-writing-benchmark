@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2587,
+  "output_tokens": 899,
+  "reasoning_tokens": 388,
+  "cost_usd": 0.000708,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "c437277dd0960113",
+  "piece": "gemini-4-neon__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cPull the zipper down before a long climb to vent heat before sweat begins to pool on your chest.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell occupies the narrow, quiet space between those two failures.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201clong red lights force you to stand still in damp clothes\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cClose the collar again before turning into a headwind or stopping at a crosswalk.\u201d\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"\u201cTightly woven fabric slows the wind enough to keep your core temperature steady on open bridges.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cA factory DWR coating sheds light mist and passing splashes from wet asphalt for a short time.\u201d\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"\u201cA heavy winter jacket traps too much sweat during steady miles along the pavement. A single thermal shirt lets the wind cut straight through to your skin at every exposed intersection.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":true,\"quote\":\"\u201cA heavy winter jacket traps too much sweat during steady miles along the pavement. A single thermal shirt lets the wind cut straight through to your skin at every exposed intersection. A windshell occupies the narrow, quiet space between those two failures.\u201d\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"\u201cTightly woven fabric slows the wind enough to keep your core temperature steady on open bridges.\u201d\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

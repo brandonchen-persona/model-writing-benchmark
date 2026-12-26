@@ -1,0 +1,18 @@
+# Public model names. The runner maps them to gateway IDs in a local, uncommitted file.
+# Public list prices checked 2026-12-22, USD per million tokens.
+# Every model writes, proposes and votes on criteria, reviews the materials and judges.
+# tiebreak: decides its company's vote when its models split evenly.
+models:
+  - {id: claude-haiku-5-5, company: Anthropic, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 0.10, output: 0.50}
+  - {id: claude-sonnet-5-6, company: Anthropic, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 2.00, output: 10.00}
+  - {id: claude-opus-5-6, company: Anthropic, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 4.00, output: 20.00, tiebreak: true}
+  - {id: gpt-6-luna, company: OpenAI, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 0.10, output: 0.50}
+  - {id: gpt-6.1-terra, company: OpenAI, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 1.00, output: 5.00}
+  - {id: gpt-6.2-sol, company: OpenAI, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 2.00, output: 10.00}
+  - {id: gpt-6.3-astra, company: OpenAI, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 8.00, output: 40.00, tiebreak: true}
+  - {id: gemini-3.8-flash, company: Google, levels: [low, medium, high], default: medium, xhigh_offered: false, input: 0.75, output: 3.75}
+  - {id: gemini-helium, company: Google, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 1.50, output: 7.50}
+  - {id: gemini-4-neon, company: Google, levels: [low, medium, high], default: medium, xhigh_offered: true, input: 3.00, output: 15.00, tiebreak: true}
+  - {id: gemini-4-argon, company: Google, levels: [low, medium, high], default: medium, xhigh_offered: false, input: 4.00, output: 20.00}
+  - {id: deepseek-v4p1-flash-1214, company: DeepSeek, levels: [low, high], default: high, xhigh_offered: false, input: 0.15, output: 0.60, tiebreak: true}
+  - {id: qwen3p8-2p4t-a95b, company: Qwen, levels: [low, medium, xhigh], default: xhigh, xhigh_offered: false, input: 2.00, output: 6.00, tiebreak: true}

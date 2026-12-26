@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2608,
+  "output_tokens": 1008,
+  "reasoning_tokens": 507,
+  "cost_usd": 0.000765,
+  "finish_reason": "stop",
+  "seconds": 5.2,
+  "prompt_sha": "78e6910452bf44c7",
+  "piece": "qwen3p8-2p4t-a95b__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"The garment works by letting the runner keep moving without giving the wind full access to wet skin.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell belongs in that early stage, when moving air is the main danger and rain is not.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"If the route stays exposed as evening approaches, carrying it is a quiet way to respect the forecast.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Put it on before the chill settles, and take it off before sweat soaks the layers below.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"If the day promises sheltered low ground and mild air, leaving it behind may be the calmer choice.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"This helps during hard effort, because sweat can escape before it gathers and cools against the body.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It buys time to reach lower ground, but it does not replace dry layers or judgment.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"In cold wind, a runner can use it to protect the chest while hands stay free for poles.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"With the chest shielded, the runner can pause at a saddle without the wind taking over.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"without giving the wind full access to wet skin\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

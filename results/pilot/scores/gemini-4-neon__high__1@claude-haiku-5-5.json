@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3075,
+  "output_tokens": 1238,
+  "reasoning_tokens": 741,
+  "cost_usd": 0.000927,
+  "finish_reason": "stop",
+  "seconds": 6.6,
+  "prompt_sha": "b61c44a6ca9c305d",
+  "piece": "gemini-4-neon__high__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"\\\"That shivering middle ground is where an ultralight windshell earns its place in your vest.\\\"\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"\\\"Weighing about as much as two gels, a good windshell blocks biting gusts while letting your sweat actually escape.\\\"\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"\\\"prioritize breathable fabric and a fitted hood over shaving three grams to win post-run arguments\\\"\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"\\\"Pack it for exposed ridges and crisp mornings, but leave it home when the forecast promises sideways rain.\\\"\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"\\\"turns you into a boiled dumpling in ten minutes\\\"\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"\\\"letting your sweat actually escape\\\"\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"\\\"It even shrugs off brief drizzle long enough for you to debate turning back.\\\"\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"\\\"very stylish cling-wrap situation\\\"\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

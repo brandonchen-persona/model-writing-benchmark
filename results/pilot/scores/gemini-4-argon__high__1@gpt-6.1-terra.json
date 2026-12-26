@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2050,
+  "output_tokens": 376,
+  "reasoning_tokens": 59,
+  "cost_usd": 0.00393,
+  "finish_reason": "stop",
+  "seconds": 6.0,
+  "prompt_sha": "eb374975acefce60",
+  "piece": "gemini-4-argon__high__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Simply zip up while waiting for traffic and yank it open to vent steam once we get moving.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"Our post-work runs usually involve sweating for four blocks, then freezing while waiting for the walk sign.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"downtown wind tunnels\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"Leave it home on calm evenings, or choose one that stuffs into a pocket for easy carrying mid-run.\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"the fabric provides no actual insulation\"},\n    {\"id\": \"C7\", \"score\": 5, \"quote\": \"It also surrenders quickly to real rain\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"sweating for four blocks, then freezing while waiting for the walk sign\"}\n  ],\n  \"tone\": {\"name\": \"funny\", \"score\": 5},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}\n  ]\n}"
+}

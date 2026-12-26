@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 3488,
+  "output_tokens": 3846,
+  "reasoning_tokens": 2969,
+  "cost_usd": 0.068154,
+  "finish_reason": "stop",
+  "seconds": 26.4,
+  "prompt_sha": "7bca44224c2a2dde",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "gemini-4-neon",
+  "variant": "jargon",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 4,\n      \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 3,\n      \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 3,\n      \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Keep a dry top at the office so you can change after a sweaty ride rather than sit in damp clothes.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"A windshell is not waterproof, and in steady rain the fabric will eventually soak through.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 4,\n      \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": true,\n      \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"\n    }\n  ]\n}\n```"
+}

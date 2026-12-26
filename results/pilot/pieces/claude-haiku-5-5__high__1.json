@@ -1,0 +1,20 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "high",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 291,
+  "output_tokens": 6245,
+  "reasoning_tokens": 5954,
+  "cost_usd": 0.003152,
+  "finish_reason": "stop",
+  "seconds": 26.6,
+  "prompt_sha": "17d612e66c0ea165",
+  "writer": "claude-haiku-5-5",
+  "writer_level": "high",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "Cycling to work is a splendid plan until you reach the car park looking like you swam here in your work shirt. You generate heat on the bike, yet the wind steals it just as fast, so you swing from sweating to shivering. A windshell fits into that gap as a thin outer layer that blocks wind and sits over whatever you are already wearing.\n\nIt will not stop rain, and it will not warm you on its own, because it blocks wind rather than insulating. Most are water-resistant, not waterproof, so a long downpour will eventually win. Its real talent is adjusting easily: unzip on the climb, zip up on the fast descent, and leave your jumper alone.\n\nChoose one with pit zips and a hem that stays put, and try it over your usual layers first. Carry it in your bag when the forecast looks dodgy, and leave it at your desk otherwise. Test it on a short ride before the first wet morning."
+}

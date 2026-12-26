@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2047,
+  "output_tokens": 537,
+  "reasoning_tokens": 195,
+  "cost_usd": 0.000473,
+  "finish_reason": "stop",
+  "seconds": 3.6,
+  "prompt_sha": "fc0f58349484865b",
+  "piece": "gpt-6.1-terra__high__1",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a lightweight outer layer that blocks wind without turning your commute into a full expedition.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Wear it over a moisture-wicking base layer, adding a warm midlayer when winter shows up uninvited.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Wear it over a moisture-wicking base layer, adding a warm midlayer when winter shows up uninvited.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Start slightly cool, then adjust the zip or take the shell off before you become your own personal sauna.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"Your first ride to work can start chilly and end with you steaming gently beside the new bike racks.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A windshell adds little insulation and may shrug off a brief sprinkle, but it is not a substitute for a warm layer or a waterproof rain jacket.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Choose one with room for layers, sleeves long enough in your riding position, and reflective details for dark commutes.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Start slightly cool, then adjust the zip or take the shell off before you become your own personal sauna.\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2606,
+  "output_tokens": 891,
+  "reasoning_tokens": 439,
+  "cost_usd": 0.000706,
+  "finish_reason": "stop",
+  "seconds": 5.8,
+  "prompt_sha": "cf7199d22676695f",
+  "piece": "gemini-4-neon__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell occupies the narrow margin between those two outcomes.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"When selecting a windshell, check the air permeability rather than chasing the lowest possible weight on a scale.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Pull it on just before you leave the shelter of the valley, before the cold has a chance to settle into your chest.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Pack the jacket in your vest whenever the forecast calls for strong gusts or a sharp drop in temperature.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Sustained rain will soak through the weave within minutes and leave the cloth clinging heavily to your arms.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"A chest zip or a snap at the sternum lets you vent heat on steep grades without stopping to remove the garment.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"A windshell occupies the narrow margin between those two outcomes.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Sustained rain will soak through the weave within minutes\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

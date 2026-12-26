@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 2556,
+  "output_tokens": 767,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.051128,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "654bc10f357d81ed",
+  "piece": "claude-sonnet-5-6__low__2",
+  "judge": "gpt-6.3-astra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"It sits over a running top and slows the moving air before it can strip away the warmth you have made.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell is a thin woven layer made for this narrow trouble. It sits over a running top and slows the moving air before it can strip away the warmth you have made.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"At the long red light, you stand with sweat cooling on your back and little to do but wait.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Carry it when the route ends somewhere exposed or the evening is turning colder, folded into its pocket or tied at your waist.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 3,\n      \"quote\": \"Most windshells block much of a hard breeze while weighing about as little as a pair of socks or a little more.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"Leave it at home when the air is mild and quiet, since even a light thing becomes a burden without a use.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"The cold in a city often arrives from one side, at the corner where the buildings stop sheltering you.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"thoughtful\",\n    \"score\": 5\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R03\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R04\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R05\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R06\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R11\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R12\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R13\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R14\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R15\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R16\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"R17\",\n      \"broken\": true,\n      \"quote\": \"Most windshells block much of a hard breeze while weighing about as little as a pair of socks or a little more.\"\n    },\n    {\n      \"id\": \"R18\",\n      \"broken\": true,\n      \"quote\": \"since even a light thing becomes a burden without a use.\"\n    }\n  ]\n}"
+}

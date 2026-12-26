@@ -1,0 +1,20 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "medium",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 283,
+  "output_tokens": 4643,
+  "reasoning_tokens": 4320,
+  "cost_usd": 0.00235,
+  "finish_reason": "stop",
+  "seconds": 19.2,
+  "prompt_sha": "fd94726ca78ac469",
+  "writer": "claude-haiku-5-5",
+  "writer_level": "medium",
+  "reader": "trail-running",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You leave the car in sunshine, reach the ridge, and the wind arrives like an uninvited relative. Your waterproof is in the pack, but it weighs as much as a small cat and cooks you from the inside. A windshell fills the gap, blocking the gale while breathing well enough that you won't summit looking like you swam up.\n\nMost are thin woven nylon with a water-repellent finish, so they shrug off drizzle and stop wind chill. They cannot keep you dry in sustained rain, since unsealed seams let water in, so don't call your 90-gram layer a fortress. Warmth is modest, making it a cheerful picnic layer at 12 degrees and a shivering mistake at minus two.\n\nChoose one with a hood that fits over a cap, pockets you can reach mid-stride, and a weight under 150 grams. Pack it unless the forecast is a bluff, since at that weight it earns its space. Unzip before you overheat, or it becomes a damp sock by the descent."
+}

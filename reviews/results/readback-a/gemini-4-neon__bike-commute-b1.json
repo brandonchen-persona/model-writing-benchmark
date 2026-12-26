@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-neon",
+  "level": "low",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 133,
+  "output_tokens": 470,
+  "reasoning_tokens": 442,
+  "cost_usd": 0.007449,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "05b08987cf205ac5",
+  "text": "{\"reader\": \"bike commuters\", \"must\": [\"Write about layering with a windshell jacket for bike commuting\"], \"avoid\": []}"
+}

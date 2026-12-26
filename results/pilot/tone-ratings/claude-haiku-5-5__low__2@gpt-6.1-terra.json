@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2647,
+  "output_tokens": 550,
+  "reasoning_tokens": 86,
+  "cost_usd": 0.005397,
+  "finish_reason": "stop",
+  "seconds": 75.7,
+  "prompt_sha": "f1d1689379900fcd",
+  "piece": "claude-haiku-5-5__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Wind passes through the weave slowly, so the chill on a damp shirt drops far less.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Carry it in a waist pack or pocket on routes where the weather can change\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"a jacket that feels right standing still can chafe after an hour of movement\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"It is not waterproof, and a steady rain will soak through its face fabric within a short time.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"a runner working hard will seldom overheat inside one on moderate days\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"On a trail run the weather rarely stays where the forecast left it.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The runner who has sweated through a shirt, then stops for a rest, feels the cold arrive all at once.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The thin fabric breathes well enough that a runner working hard will seldom overheat inside one on moderate days.\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"On a trail run the weather rarely stays where the forecast left it.\"}]}"
+}

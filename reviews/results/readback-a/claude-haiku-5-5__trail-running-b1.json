@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 138,
+  "output_tokens": 45,
+  "reasoning_tokens": 0,
+  "cost_usd": 3.6e-05,
+  "finish_reason": "stop",
+  "seconds": 0.7,
+  "prompt_sha": "0db014a99877830f",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for trail running\"], \"avoid\": [\"not stated\"]}"
+}

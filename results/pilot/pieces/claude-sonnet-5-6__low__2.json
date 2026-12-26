@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 1084,
+  "output_tokens": 677,
+  "reasoning_tokens": 108,
+  "cost_usd": 0.008938,
+  "finish_reason": "stop",
+  "seconds": 5.9,
+  "prompt_sha": "7eedbb302b5cd190",
+  "writer": "claude-sonnet-5-6",
+  "writer_level": "low",
+  "reader": "urban-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The cold in a city often arrives from one side, at the corner where the buildings stop sheltering you. You left the door warm enough, and by the river crossing your shirt is damp and the wind has found it. A heavy jacket would have been too much in the first mile, when the streets were close and still. At the long red light, you stand with sweat cooling on your back and little to do but wait. A windshell is a thin woven layer made for this narrow trouble. It sits over a running top and slows the moving air before it can strip away the warmth you have made.\n\nMost windshells block much of a hard breeze while weighing about as little as a pair of socks or a little more. Fabrics differ, and the tighter weaves that stop more wind often hold more heat and sweat. On a climb up the bridge ramp, the inside may turn clammy against your forearms. A water-repellent finish can shed light drizzle for a while, but steady rain will eventually soak through. The jacket adds very little insulation, so on a bitter morning it needs a warm layer beneath it. If you are injured and forced to walk home in the dark, that thinness will matter.\n\nWhen choosing one, raise your arms and swing them, and notice whether the hem rides up or the cuffs drag. A full zip lets you release heat without stopping, and reflective detail helps drivers see you when their headlights reach it. Loose fabric will snap and rustle in every gust, a small sound that grows wearing over several miles. Carry it when the route ends somewhere exposed or the evening is turning colder, folded into its pocket or tied at your waist. Leave it at home when the air is mild and quiet, since even a light thing becomes a burden without a use. Put it on before the open stretch, while you still have your warmth, and open the zip when the streets close around you again."
+}

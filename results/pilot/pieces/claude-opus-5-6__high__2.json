@@ -1,0 +1,20 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "high",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 1083,
+  "output_tokens": 2369,
+  "reasoning_tokens": 1782,
+  "cost_usd": 0.051712,
+  "finish_reason": "stop",
+  "seconds": 20.4,
+  "prompt_sha": "b843eabe262153e5",
+  "writer": "claude-opus-5-6",
+  "writer_level": "high",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "You climb for an hour in a damp shirt, and at the ridge the wind finds every wet inch of it. The heat you made on the way up leaves quickly, and your hands go dull. A rolled ankle there can turn a run into a slow walk, far from the road. A body that is barely moving makes little heat, and evening does not wait for it. A windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling. Worn over a base layer, it slows the loss of warmth while you keep moving.\n\nIts tight weave blocks most wind, so the warm air near your skin stays longer. Sweat escapes more easily than through most waterproof jackets, though a hard climb will still leave the sleeves damp. Many windshells have a DWR finish, which sheds mist and brief showers until it wears down. In steady rain the fabric soaks through and clings cold to your arms. It holds almost no warmth of its own, and if you are sitting injured on a cold slope, it will not be enough. For that possibility, carry a warm layer and an emergency bivy, with a waterproof jacket when rain is forecast.\n\nThe most wind-resistant fabrics trap more sweat on climbs, while the airiest ones let a hard gust through, so choose for the ground you usually run. Look for a hood that stays put when you turn your head, and a zip you can work with numb fingers. Many windshells weigh around 100 grams and pack down to the size of an apple, so carry one on any exposed or remote route. Leave it at home for a short, sheltered loop in warm, settled weather. Put it on in the last of the trees, before the ridge, while your shirt still holds some heat. Open the zip when the climbing resumes, and if you start shivering despite the jacket, add the warm layer and head for lower ground."
+}

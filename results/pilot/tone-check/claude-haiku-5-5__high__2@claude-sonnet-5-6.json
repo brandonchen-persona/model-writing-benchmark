@@ -1,0 +1,15 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3980,
+  "output_tokens": 1404,
+  "reasoning_tokens": 633,
+  "cost_usd": 0.022,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "be0588444420bb3f",
+  "piece": "claude-haiku-5-5__high__2",
+  "judge": "claude-sonnet-5-6",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Stop at the first sign of shivering, since a cold hiker begins to make poorer decisions.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"}, {\"id\": \"C3\", \"score\": 3, \"quote\": \"Ultralight hikers carry as little as they can\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Whether it belongs in the pack at all depends mostly on the route and the season.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"most weigh between 70 and 150 grams\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"On a long exposed ridge in the early morning, the wind often arrives well before the sun does.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": true, \"quote\": \"Look for a zipper that runs smoothly and sleeves that stay put when the arms reach overhead.\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": true, \"quote\": \"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"Ultralight hikers carry as little as they can, so every layer has to earn its weight.\"}]}"
+}

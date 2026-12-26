@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-v4p1-flash-1214",
+  "level": "high",
+  "answered_as": "deepseek-v4p1-flash-1214",
+  "input_tokens": 743,
+  "output_tokens": 4231,
+  "reasoning_tokens": 3866,
+  "cost_usd": 0.00265,
+  "finish_reason": "stop",
+  "seconds": 16.9,
+  "prompt_sha": "fa6d9d565d195d15",
+  "writer": "deepseek-v4p1-flash-1214",
+  "writer_level": "high",
+  "reader": "ultralight-hiking",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "On an exposed ridge, a thin layer can decide how long you keep moving before the cold starts to drain you. Wind pushes cold through a base layer, and sweat cools you quickly when you slow on a steep section. A windshell fits between those two problems and the weather, covering the hours when you are moving. It holds a pocket of still air close to your body while letting some vapor escape through the fabric. That makes it useful for hiking in cold wind and light precipitation when a warmer layer would trap sweat. It belongs with your base layer and midlayer, ready before you reach the summit or turn onto the ridge.\n\nA windshell blocks most wind while you move, and that alone changes the temperature you feel. It adds warmth only through the still air it traps, so it works best over a dry base layer. In steady rain it sheds light spray at first and then wets through under pressure. It cannot replace a waterproof shell in sustained rain or insulation in deep cold. The fabric breathes best when you open the front on climbs and close it again on descents. Moisture builds under any windshell if you work hard in mild air, and wet fabric loses much of its wind resistance.\n\nChoose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling. Check that the hood covers a cap, the cuffs close, and the hem reaches your hips. Carry it on days when ridges are open and the forecast shows only brief showers. Leave it at home in settled heat or when steady rain makes a waterproof shell necessary. In wind, pull the hem down, close the cuffs, and adjust the hood before you start to chill. On warm climbs, unzip the front and slow down before sweat soaks the fabric and your base layer."
+}

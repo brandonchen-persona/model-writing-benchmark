@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3175,
+  "output_tokens": 1105,
+  "reasoning_tokens": 637,
+  "cost_usd": 0.00087,
+  "finish_reason": "stop",
+  "seconds": 8.3,
+  "prompt_sha": "542e051e583b17fd",
+  "piece": "qwen3p8-2p4t-a95b__low__3",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Once you warm up, take it off before sweat builds, then store it where you can reach it.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"If rain is likely, carry the waterproof instead and leave the windshell unless you expect dry cold spells.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"If you often run high ground in changeable wind, choose the lightest version that still takes a layer beneath.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If the day is warm and the route stays below tree line, the jacket will probably remain unused.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Its membrane or coating blocks airflow, so sweat stays close to the skin while you climb.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"On the move, open it before sweat builds and remove it before you overheat.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A useful test is to ask what the wind is doing at the exposed parts of the route.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"It gives the waterproof a more limited job, so the heavier jacket can stay packed for real rain.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Its membrane or coating blocks airflow\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

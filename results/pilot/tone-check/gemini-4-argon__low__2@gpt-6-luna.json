@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2624,
+  "output_tokens": 943,
+  "reasoning_tokens": 457,
+  "cost_usd": 0.000734,
+  "finish_reason": "stop",
+  "seconds": 5.0,
+  "prompt_sha": "eaa8b29194fbe70d",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell bridges this gap for the hiker counting every ounce.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Keep it stuffed in a hipbelt pocket rather than buried deep inside your pack.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"You might leave the jacket at home for humid summer trips in deep forest, where the air stays heavy and still.\"},{\"id\":\"C5\",\"score\":3,\"quote\":\"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"The fabric also provides zero insulation of its own when you stop to rest on a frozen stone.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"A fabric rated around thirty to forty breathes well during steep ascents, while a tighter weave near five blocks stiffer gusts on open tundra.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":3},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Cold water will press right through the shoulders after ten minutes of steady downpour\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

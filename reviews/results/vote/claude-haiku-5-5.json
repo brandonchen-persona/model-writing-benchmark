@@ -1,0 +1,13 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "medium",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 1066,
+  "output_tokens": 1117,
+  "reasoning_tokens": 460,
+  "cost_usd": 0.000665,
+  "finish_reason": "stop",
+  "seconds": 7.4,
+  "prompt_sha": "b95cf56d6cae2683",
+  "text": "{\"criteria\": [{\"id\": \"C1\", \"vote\": \"keep\", \"reason\": \"The 1 to 5 anchors are clear and the criterion measures something distinct from the others.\", \"new_wording\": \"\", \"weight\": 14}, {\"id\": \"C2\", \"vote\": \"keep\", \"reason\": \"Delivering the requested subject, purpose and content is the core of the brief and needs the most weight.\", \"new_wording\": \"\", \"weight\": 20}, {\"id\": \"C3\", \"vote\": \"keep\", \"reason\": \"Suiting vocabulary and examples to the stated or implied reader is a distinct, testable quality.\", \"new_wording\": \"\", \"weight\": 12}, {\"id\": \"C4\", \"vote\": \"keep\", \"reason\": \"It rewards usefulness to the likely reader, which the other criteria do not capture, so it stays.\", \"new_wording\": \"\", \"weight\": 14}, {\"id\": \"C5\", \"vote\": \"keep\", \"reason\": \"Tone is a distinct quality the brief may request, and the criterion already states that no tone is preferred.\", \"new_wording\": \"\", \"weight\": 10}, {\"id\": \"C6\", \"vote\": \"keep\", \"reason\": \"Accuracy about windshells is essential, and the existing note correctly exempts jokes and figures of speech.\", \"new_wording\": \"\", \"weight\": 18}, {\"id\": \"C7\", \"vote\": \"keep\", \"reason\": \"Economy and order are distinct from clarity and meeting the brief, and the criterion is judged length-neutral.\", \"new_wording\": \"\", \"weight\": 12}], \"quality_share\": 60, \"share_reason\": \"Writing quality is the main thing this scoring is meant to measure, while rule compliance is already checked separately by code and judges, so quality gets the larger share.\", \"quality_margin\": 0.2, \"rules_margin\": 5, \"margin_reason\": \"The test can reliably detect quality gaps of about 0.2 points, so that is the smallest margin it can support, and a rules margin of 5 points allows for small judging noise without hiding real differences.\"}"
+}

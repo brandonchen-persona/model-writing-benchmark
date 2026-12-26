@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 726,
+  "output_tokens": 725,
+  "reasoning_tokens": 377,
+  "cost_usd": 0.000435,
+  "finish_reason": "stop",
+  "seconds": 6.0,
+  "prompt_sha": "e87e29cbe4dbce4c",
+  "writer": "gpt-6-luna",
+  "writer_level": "low",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "A bike commute can begin in a cold street canyon and end beneath open, cutting wind. Pedaling raises your temperature, while waiting at lights lets damp clothing cool against your skin. A heavy coat can trap sweat on the climb, then feel clammy when traffic forces you to stop. A windshell sits over your insulating layer, cutting much of the airflow without adding much bulk. It is most useful when moving air makes a mild day feel sharply colder than the thermometer suggests. Treat it as a controllable outer layer, not a substitute for insulation or dependable rain protection.\n\nA thin shell blocks much of the wind that steals warmth from your base and mid layers. Many fabrics release some heat and moisture, but hard efforts can still leave you wet inside. Opening the front zip or cuffs helps vent heat before sweat builds during a long climb. At a stop, closing them limits the chill that arrives quickly on a damp back. Most windshells resist a brief sprinkle, yet prolonged rain can soak through and chill your clothes. In cold rain, use a waterproof layer suited to the conditions, and keep insulating clothing dry.\n\nChoose a shell that fits over your usual layers without pulling across your shoulders when you reach for the bars. A close hem and cuffs reduce drafts, while enough room lets you add a thin fleece on colder mornings. Carry it when forecasts show exposed wind, changing temperatures, or a long ride home after sunset. Leave it behind on warm, still days when the climb would make you sweat and the route offers little exposure. Stow it in a bag or jersey pocket if your route shifts between sheltered streets and open roads. Put it on before you feel chilled, then vent early as your effort rises."
+}

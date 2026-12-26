@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3060,
+  "output_tokens": 453,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.0213,
+  "finish_reason": "stop",
+  "seconds": 4.2,
+  "prompt_sha": "830eb5a06e79660b",
+  "piece": "deepseek-v4p1-flash-1214__low__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell is the light layer for cold wind and drizzle-free chill, not a substitute for rain protection.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it if the forecast is windy or you're heading above the trees, and leave it when you need every gram for a calm summer loop.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"You already own a waterproof jacket, but on a breezy ridge it turns your run into a sauna with a view.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Put it on before you freeze, not after your fingers have forgotten how zips work.\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"breathes enough to stop you stewing\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Treat it as a wind fence, not a waterproof jacket with delusions of grandeur.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It will not keep you dry in steady rain, so don't ask it to perform miracles.\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

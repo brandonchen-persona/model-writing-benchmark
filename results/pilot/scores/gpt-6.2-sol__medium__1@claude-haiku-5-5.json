@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3077,
+  "output_tokens": 1064,
+  "reasoning_tokens": 564,
+  "cost_usd": 0.00084,
+  "finish_reason": "stop",
+  "seconds": 4.7,
+  "prompt_sha": "46852342995ddeb7",
+  "piece": "gpt-6.2-sol__medium__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"\\\"It isn\u2019t insulation, and most windshells won\u2019t keep you dry in steady rain.\\\"\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"\\\"A windshell blocks wind, and a water-repellent finish can shrug off a light sprinkle.\\\"\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"\\\"Pick a shell that fits over your usual running layer, with a zipper you can work on the move and reflective details for after-dark runs.\\\"\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"\\\"Pack it if the wind might pick up, or leave it home on warm, calm evenings. Zip up for exposed stretches and vent once you\u2019re warm.\\\"\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"\\\"most windshells won\u2019t keep you dry in steady rain\\\"\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"\\\"For a few city miles on a cool, gusty evening, a running windshell takes the edge off without the bulk of a coat.\\\"\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"\\\"It won\u2019t make the light change faster, but neither will glaring at it.\\\"\"}], \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

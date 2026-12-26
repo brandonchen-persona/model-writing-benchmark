@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2574,
+  "output_tokens": 589,
+  "reasoning_tokens": 69,
+  "cost_usd": 0.005519,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "885a0b990660a498",
+  "piece": "deepseek-v4p1-flash-1214__low__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"On a cold commute, sweat builds under a heavy jacket, then chills you at every red light.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose a windshell with a full front zip and pit vents so you can dump heat on climbs.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Put it on before a long descent and open it when you slow for traffic.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Carry it on days with a sharp temperature swing or a forecast of wind. Leave it at home in steady warm rain, where a waterproof layer matters more.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"The fabric breathes enough for steady riding, though hard efforts still trap moisture inside.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"It does not warm you by itself, so add a fleece when the air drops near freezing. [...] A thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"On a cold commute, sweat builds under a heavy jacket, then chills you at every red light.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"A thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"The fabric breathes enough for steady riding\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A thin windshell protects against wind chill but offers little insulation if you stand still in cold air.\"}]}"
+}

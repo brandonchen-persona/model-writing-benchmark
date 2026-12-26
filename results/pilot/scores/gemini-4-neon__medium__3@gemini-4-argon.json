@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 3405,
+  "output_tokens": 540,
+  "reasoning_tokens": null,
+  "cost_usd": 0.02442,
+  "finish_reason": "stop",
+  "seconds": 8.3,
+  "prompt_sha": "e5612a1f48862905",
+  "piece": "gemini-4-neon__medium__3",
+  "judge": "gemini-4-argon",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"A coat that feels right at your front door can feel stifling ten minutes later on a slight uphill.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"Bright fabric and reflective trim help drivers spot you in headlights, yet they do not replace front and rear lights.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"When you still arrive sweaty, the office showers let you rinse off and change into dry work clothes.\"}, {\"id\": \"C4\", \"score\": 5, \"quote\": \"Try the jacket while leaning forward with arms extended, checking that sleeves cover your wrists and the hem covers your waist.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Because it holds almost no insulation, your warmth comes from whatever everyday layers you wear underneath.\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Unzipping halfway before a hill stops sweat from building up, which works better than cooling down afterward.\"}, {\"id\": \"C8\", \"score\": 5, \"quote\": \"Waiting at traffic lights also chills you quickly if your shirt is already damp under a heavy coat.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 5}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

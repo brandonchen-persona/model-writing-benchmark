@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6-luna",
+  "level": "high",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 188,
+  "output_tokens": 1839,
+  "reasoning_tokens": 1658,
+  "cost_usd": 0.000938,
+  "finish_reason": "stop",
+  "seconds": 14.8,
+  "prompt_sha": "3fab11ef6932513f",
+  "writer": "gpt-6-luna",
+  "writer_level": "high",
+  "reader": "ultralight-hiking",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "On a multi-day hike, a rain jacket can feel like a portable greenhouse in a breeze, while your puffy is too warm for climbing and too precious for sweat. A windshell plugs that awkward gap: it cuts wind and takes the edge off without posing as another raincoat. Think trail comfort, not emergency shelter with excellent marketing.\n\nOver a moving body, a breathable windshell tames gusts and slows convective heat loss, making a chilly ridge feel less like a freezer aisle. But it is not waterproof: prolonged rain soaks through, and thin fabric adds little insulation when you stop. Brief-mist resistance is a bonus, not a forecast.\n\nChoose one when wind, active use, or frequent stops justify its ounces. Carry it within reach and put it on before you cool down. Leave it behind in calm weather if your rain shell covers the gap."
+}

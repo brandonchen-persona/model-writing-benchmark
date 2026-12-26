@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2627,
+  "output_tokens": 466,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000496,
+  "finish_reason": "stop",
+  "seconds": 2.6,
+  "prompt_sha": "daa9503eec05c98a",
+  "piece": "gpt-6.3-astra__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell gives you a thin layer over your hiking shirt that cuts the wind while you keep moving.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"For an ultralight hiker, the decision to carry those extra ounces depends largely on how much time the route leaves you exposed.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"On a mostly sheltered route, you might leave the windshell home if your rain jacket vents well enough for the occasional exposed stretch.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish may shed brief drizzle, but sustained rain will usually soak through the fabric.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Put it on while you still have shelter and adjust the front zip as you warm up on the climb.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"At a cold rest stop, add insulation before you begin to shiver.\"}],\"tone\":{\"thoughtful\":4,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

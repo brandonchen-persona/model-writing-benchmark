@@ -1,0 +1,13 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 150,
+  "output_tokens": 331,
+  "reasoning_tokens": 300,
+  "cost_usd": 0.002286,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "{\"reader\": \"not stated\", \"must\": [\"Write about windshell jackets for running in the city.\"], \"avoid\": []}"
+}

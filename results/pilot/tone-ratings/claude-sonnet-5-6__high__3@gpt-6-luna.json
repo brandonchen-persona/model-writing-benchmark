@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3396,
+  "output_tokens": 974,
+  "reasoning_tokens": 488,
+  "cost_usd": 0.000827,
+  "finish_reason": "stop",
+  "seconds": 8.6,
+  "prompt_sha": "9f134013dbdedcb4",
+  "piece": "claude-sonnet-5-6__high__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A hot, hard climb will still leave you sweaty, especially where the pack covers your back.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Many windshells weigh somewhere around 50 to 150 grams, a modest but real addition when your other layers already cover the essentials.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Keep it in a hipbelt or outer pocket, because a shell buried under your food bag will mostly stay there.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"In between, count how often on recent trips you walked cold or clammy for want of a middle option.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Many windshells weigh somewhere around 50 to 150 grams, a modest but real addition when your other layers already cover the essentials.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"When drizzle starts to thicken, switch to the rain jacket early, while the shirt underneath is still fairly dry.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Changing layers at every turn of a ridge gets old by the second day.\"}],\"tone\":{\"thoughtful\":5,\"funny\":1,\"somber\":2},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":true,\"quote\":\"It dries quickly, and body heat can often push a damp shirt toward dry underneath it.\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

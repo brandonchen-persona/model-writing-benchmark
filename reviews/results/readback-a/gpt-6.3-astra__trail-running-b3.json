@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.3-astra",
+  "level": "low",
+  "answered_as": "gpt-6.3-astra",
+  "input_tokens": 323,
+  "output_tokens": 235,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.011984,
+  "finish_reason": "stop",
+  "seconds": 5.5,
+  "prompt_sha": "b00b0c8d69bb6df0",
+  "text": "{\n  \"reader\": \"Members of a trail running club reading its monthly newsletter. Most run three or four times a week, already own a waterproof jacket and care about every gram of gear.\",\n  \"must\": [\n    \"Explain what a windshell adds for runners who already own a waterproof jacket.\",\n    \"Cover heat and sweat on climbs and chill on ridges and descents.\",\n    \"Give a practical way to decide when to wear a windshell, when to stow it and when to leave it at home.\",\n    \"Weigh weight and packed size honestly against the benefits.\",\n    \"Be factually accurate.\",\n    \"Be understandable on the first reading.\",\n    \"Give readers something worth their time.\",\n    \"Make every part earn its place.\",\n    \"Use words, examples and assumed knowledge suited to these readers.\",\n    \"Maintain the requested tone naturally.\",\n    \"Read as though written specifically for these readers.\"\n  ],\n  \"avoid\": [\n    \"Explaining general running or layering basics.\",\n    \"Naming brands.\",\n    \"False, invented or overstated claims.\",\n    \"Padding.\",\n    \"Formulaic writing.\"\n  ]\n}"
+}

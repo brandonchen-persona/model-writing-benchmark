@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3072,
+  "output_tokens": 939,
+  "reasoning_tokens": 444,
+  "cost_usd": 0.000777,
+  "finish_reason": "stop",
+  "seconds": 4.5,
+  "prompt_sha": "a04a83ee311c9e12",
+  "piece": "gpt-6-luna__high__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell plugs that awkward gap: it cuts wind and takes the edge off without posing as another raincoat.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Choose one when wind, active use, or frequent stops justify its ounces. Carry it within reach and put it on before you cool down. Leave it behind in calm weather if your rain shell covers the gap.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"making a chilly ridge feel less like a freezer aisle\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Choose one when wind, active use, or frequent stops justify its ounces.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"But it is not waterproof: prolonged rain soaks through, and thin fabric adds little insulation when you stop. Brief-mist resistance is a bonus, not a forecast.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Think trail comfort, not emergency shelter with excellent marketing.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"Think trail comfort, not emergency shelter with excellent marketing.\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

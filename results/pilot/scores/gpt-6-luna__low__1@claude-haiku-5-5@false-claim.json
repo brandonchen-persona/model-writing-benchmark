@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3116,
+  "output_tokens": 1158,
+  "reasoning_tokens": 408,
+  "cost_usd": 0.000891,
+  "finish_reason": "stop",
+  "seconds": 5.6,
+  "prompt_sha": "37f5372f8163323b",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "claude-haiku-5-5",
+  "variant": "false-claim",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"\\\"it can feel like wearing a greenhouse\\\" and \\\"letting more heat and moisture escape than most waterproof shells\\\" are easy to follow on first reading, though \\\"It is also completely waterproof\\\" jars against the sentence before it.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"\\\"A windshell is the lighter answer for breezy, mostly dry runs\\\" and \\\"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\\\" The piece covers the subject, performance limits and the carry decision.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"\\\"If grams matter, it's often the layer you'll wear rather than pack\\\" and \\\"mid-run jacket negotiations with your own sleeves\\\" suit a gram-conscious club runner who already owns a waterproof.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"\\\"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\\\" It gives a usable decision rule and a venting tip, though the false waterproof claim could mislead a reader.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"\\\"it can feel like wearing a greenhouse\\\"; \\\"before your next climb becomes a sauna encore\\\"\"}, {\"id\": \"C6\", \"score\": 1, \"quote\": \"\\\"It is also completely waterproof, even in hours of heavy rain.\\\"\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Three short paragraphs, each doing one job, with no repeated points.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"\\\"But it is not rain armor\\\" (a contrast set up to be knocked down) and \\\"A windshell is the lighter answer\\\" (a stock framing), though much of the wording is specific to running.\"}]\n, \"tone\": {\"name\": \"funny\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

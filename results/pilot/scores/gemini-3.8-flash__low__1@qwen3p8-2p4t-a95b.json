@@ -1,0 +1,16 @@
+{
+  "model": "qwen3p8-2p4t-a95b",
+  "level": "low",
+  "answered_as": "qwen3p8-2p4t-a95b",
+  "input_tokens": 2211,
+  "output_tokens": 7287,
+  "reasoning_tokens": 6858,
+  "cost_usd": 0.048144,
+  "finish_reason": "stop",
+  "seconds": 41.0,
+  "prompt_sha": "009cc1bb818b4329",
+  "piece": "gemini-3.8-flash__low__1",
+  "judge": "qwen3p8-2p4t-a95b",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"You will get wet eventually in a true downpour\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"We all love our bombproof waterproofs, right up until mile four\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"heavy three-layer hardshell\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Shove it into your waistband pocket for blustery mornings, leaving the heavy three-layer hardshell safely home whenever the radar looks reasonably benign.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 3,\n      \"quote\": \"It breathes brilliantly on punishing climbs\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 4,\n      \"quote\": \"it also traps your dignity and sweat until you smell like a swamp creature\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 3,\n      \"quote\": \"Enter the ultralight windshell\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}"
+}

@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3700,
+  "output_tokens": 1687,
+  "reasoning_tokens": 957,
+  "cost_usd": 0.001213,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "88a4a7d30e92dce5",
+  "piece": "qwen3p8-2p4t-a95b__low__2",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"It stands between your base layer and the kind of wind that makes an easy run feel harsh.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It cannot keep you warm if you stop for long at a traffic light in freezing air.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A cold river gust can arrive between two tall blocks and chill a wet shirt in seconds.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Put it on before you are shaking, not after your fingers have gone stiff. At the door, shake off the damp and hang it wide until the outer fabric is dry.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"The fabric stops most gusts, so sweat does not cool as fast through the shirt.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"City running rarely asks for one garment to solve the whole weather.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It does not try to replace insulation or rain protection. It stands between your base layer and the kind of wind\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

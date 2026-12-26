@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2596,
+  "output_tokens": 712,
+  "reasoning_tokens": 267,
+  "cost_usd": 0.000616,
+  "finish_reason": "stop",
+  "seconds": 9.5,
+  "prompt_sha": "5a2368b44ae4fb0d",
+  "piece": "gpt-6.2-sol__medium__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell is a thin layer you pull over your running shirt to slow that heat loss.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"A windshell is a thin layer you pull over your running shirt to slow that heat loss.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"On exposed routes, consider how slowly you might have to walk back if you turn an ankle.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"You can leave it behind on a short, sheltered loop in mild, settled weather.\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"A water-repellent finish can shed a brief sprinkle, but sustained rain can soak through.\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Zip up before the ridge, then vent or stow the shell as you drop back into shelter.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"The climb can leave your shirt wet by the time you reach a ridge, where the trees thin and the wind comes across without cover.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

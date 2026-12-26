@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 4957,
+  "output_tokens": 1762,
+  "reasoning_tokens": 995,
+  "cost_usd": 0.027534,
+  "finish_reason": "stop",
+  "seconds": 10.7,
+  "prompt_sha": "6912147c7d858958",
+  "piece": "claude-haiku-5-5__low__3",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"It changes more than anything else with the weather, so it helps to understand what it does before deciding whether it suits you.\"}, {\"id\": \"C2\", \"score\": 3, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"A few ordinary layers you already own can cover much of the year.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"In mild weather it may be the only layer you need over a long-sleeved top. In colder months it goes over a fleece\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Dressing one layer lighter than feels right, and opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Pick a colour you can see in dim light, though this matters less than the reflective details and lights covered below.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"so it helps to understand what it does before deciding whether it suits you.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"opening the zip before you overheat, helps more than any fabric.\"}, {\"id\": \"R18\", \"broken\": true, \"quote\": \"so it helps to understand what it does before deciding whether it suits you.\"}]}"
+}

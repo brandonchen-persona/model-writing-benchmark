@@ -1,0 +1,16 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 3100,
+  "output_tokens": 687,
+  "reasoning_tokens": 264,
+  "cost_usd": 0.01307,
+  "finish_reason": "stop",
+  "seconds": 4.4,
+  "prompt_sha": "5805782d8014c366",
+  "piece": "gemini-helium__medium__1",
+  "judge": "claude-sonnet-5-6",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"Choose one that packs tiny, stays put in wind, and wins our monthly gram-counting debate.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"it fills the gap between a sweaty hardshell and a shivering T-shirt\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Carry it on exposed shoulder-season loops, or leave it home when mandatory waterproof kit rules apply.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Choose one that packs tiny, stays put in wind, and wins our monthly gram-counting debate.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Weighing barely more than a squashed gel\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Since it isn't waterproof, a steady rain quickly reduces it to a cold, clingy napkin.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Enter the windshell, the featherweight nylon layer you swore you didn't need\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

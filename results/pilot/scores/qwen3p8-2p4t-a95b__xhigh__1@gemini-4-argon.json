@@ -1,0 +1,16 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 2120,
+  "output_tokens": 482,
+  "reasoning_tokens": null,
+  "cost_usd": 0.01812,
+  "finish_reason": "stop",
+  "seconds": 8.4,
+  "prompt_sha": "80b529e534b2136e",
+  "piece": "qwen3p8-2p4t-a95b__xhigh__1",
+  "judge": "gemini-4-argon",
+  "variant": "",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 4,\n      \"quote\": \"with a hood if you enjoy looking heroic on committee.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"A windshell is the sensible middle child: a featherweight layer that blocks gusts, breathes better, and costs fewer grams than your gel supply.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"costs fewer grams than your gel supply.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 4,\n      \"quote\": \"Carry it when wind, summit ridges, or long descents are likely; leave it when the plan is coffee-paced shelter.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"It will not shrug off steady rain, survive enthusiastic bushwhacking, or replace insulation when winter gets serious.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Use it over a tee or light long-sleeve, then peel off before you become a portable steam engine.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"On exposed ridges it stops the chill fast, packs to the size of a burrito, and lets you overheat with considerably more dignity.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

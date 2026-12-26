@@ -1,0 +1,16 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 5072,
+  "output_tokens": 2532,
+  "reasoning_tokens": 1632,
+  "cost_usd": 0.001773,
+  "finish_reason": "stop",
+  "seconds": 10.8,
+  "prompt_sha": "6089fdcd443d335e",
+  "piece": "gpt-6-luna__high__3",
+  "judge": "claude-haiku-5-5",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A windshell generally makes that balance easier in dry conditions, though fabrics and cuts vary.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Those grams may buy little for a runner who tolerates wind well, while someone who chills on descents may find them worthwhile.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"That is a useful distinction for regular runners who already know how their rain jacket behaves on a hard climb.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Stow it on a climb when you are overheating, then retrieve it before exposed terrain rather than after you cool.\"}, {\"id\": \"C5\", \"score\": 3, \"quote\": \"Think of it as a comfort option for dry, windy running, while the waterproof stays your protection for sustained rain.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"Some shed a brief sprinkle, while persistent rain can soak through, so treat any water resistance as limited.\"}, {\"id\": \"C7\", \"score\": 3, \"quote\": \"Think of it as a comfort option for dry, windy running, while the waterproof stays your protection for sustained rain.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It earns a place when that comfort changes the run, not simply because it weighs little.\"}], \"tone\": {\"name\": \"none\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": true, \"quote\": \"It earns a place when that comfort changes the run, not simply because it weighs little.\"}, {\"id\": \"R04\", \"broken\": true, \"quote\": \"Think of it as a comfort option for dry, windy running, while the waterproof stays your protection for sustained rain.\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": true, \"quote\": \"Those grams may buy little for a runner who tolerates wind well, while someone who chills on descents may find them worthwhile.\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

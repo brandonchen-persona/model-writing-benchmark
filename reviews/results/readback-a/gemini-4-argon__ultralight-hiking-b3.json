@@ -1,0 +1,13 @@
+{
+  "model": "gemini-4-argon",
+  "level": "low",
+  "answered_as": "gemini-4-argon",
+  "input_tokens": 368,
+  "output_tokens": 290,
+  "reasoning_tokens": null,
+  "cost_usd": 0.007272,
+  "finish_reason": "stop",
+  "seconds": 6.8,
+  "prompt_sha": "cf98d9b6116bf77b",
+  "text": "{\n  \"reader\": \"A forum of ultralight hikers who walk routes lasting several days, weigh every item they carry, and mostly already pack a rain jacket and a warm insulated layer.\",\n  \"must\": [\n    \"Be a forum post about windshell jackets for ultralight hiking\",\n    \"Compare a windshell with the rain jacket and insulated layer already carried, stating what advantage it offers, if any\",\n    \"Set its weight against the use it gets over several days\",\n    \"Cover wearing it while moving, at rest stops, and in camp\",\n    \"Be honest about its limits, including rain, little warmth on its own, and wear under a pack\",\n    \"Help the reader decide whether to carry one or leave it at home\",\n    \"Be understood on the first reading\",\n    \"Give the readers something worth their time\",\n    \"Ensure every part earns its place\",\n    \"Use words, examples, and assumed knowledge that suit these readers\",\n    \"Hold the requested tone naturally\",\n    \"Read as written for these readers\"\n  ],\n  \"avoid\": [\n    \"Inventing figures\",\n    \"Explaining ultralight basics\",\n    \"Naming brands\",\n    \"Anything false, invented, or overstated\",\n    \"Padding\",\n    \"Reading as if written from a formula\"\n  ]\n}"
+}

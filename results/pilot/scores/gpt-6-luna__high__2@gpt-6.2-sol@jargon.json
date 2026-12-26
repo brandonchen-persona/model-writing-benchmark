@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 2593,
+  "output_tokens": 784,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.013026,
+  "finish_reason": "stop",
+  "seconds": 10.7,
+  "prompt_sha": "6640f56ff072b61d",
+  "piece": "gpt-6-luna__high__2",
+  "judge": "gpt-6.2-sol",
+  "variant": "jargon",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"worn over a running top rather than insulation. ... Dial in your CFM and MVTR\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell is a light outer layer for those unsettled stretches ... In sustained rain, you will get wet ... For a short sheltered loop, leave it behind ... carry it compressed in a waist belt or small running vest.\"},\n    {\"id\": \"C3\", \"score\": 4, \"quote\": \"a simple closure is easier to adjust at a red light ... Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"C4\", \"score\": 4, \"quote\": \"carry it compressed in a waist belt or small running vest. Put it on before you cool at a stop, and unzip it early if heat begins to gather.\"},\n    {\"id\": \"C6\", \"score\": 4, \"quote\": \"Its purpose is to reduce wind exposure while letting enough heat and moisture escape during steady movement. ... a shell may hold sweat if the pace rises.\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin. Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"when you wait at a light with damp fabric against your skin ... A noisy hood or damp cuffs can matter more than the shell\u2019s small packed size\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": true, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": true, \"quote\": \"Dial in your CFM and MVTR, and pair it with bibs, a merino base and a fresh DWR treatment.\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": true, \"quote\": \"At crossings, along the river, or on exposed bridges, sweat and gusts can make an ordinary route feel severe.\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"while letting enough heat and moisture escape during steady movement\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"The need is often modest, but it becomes plain when you wait at a light with damp fabric against your skin.\"}\n  ]\n}"
+}

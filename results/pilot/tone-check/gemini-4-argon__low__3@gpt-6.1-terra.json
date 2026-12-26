@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 3630,
+  "output_tokens": 615,
+  "reasoning_tokens": 83,
+  "cost_usd": 0.006705,
+  "finish_reason": "stop",
+  "seconds": 7.8,
+  "prompt_sha": "0fa4da8b684399d5",
+  "piece": "gemini-4-argon__low__3",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"When you reach a long red light on a windy corner, zip it up to your chin to hold onto your heat until the traffic clears.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"They do not replace a clip-on light or a headlamp, and they never replace looking over your shoulder before you step off the curb.\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You leave the house feeling cold, warm up after a mile, and then catch a sudden chill while waiting for the walk sign at a wide avenue.\"},{\"id\":\"C4\",\"score\":5,\"quote\":\"If a jacket has no stow pocket, you can tie the sleeves around your waist\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Above fifty degrees, unless the wind is strong, you will sweat inside it and feel clammy before the group even finishes the first mile.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"Evening runs through the neighborhood bring a specific set of temperature problems.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Tall buildings channel the air into narrow streets, turning a mild forecast into a cold headwind as soon as you turn the block.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"This stop-and-start rhythm makes dressing for a four-mile loop on city streets harder than dressing for an open road where your effort stays even.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"You will also need to know what the fabric cannot do when the weather turns wet.\"}]}"
+}

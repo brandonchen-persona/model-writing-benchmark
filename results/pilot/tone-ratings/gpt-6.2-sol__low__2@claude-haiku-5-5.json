@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3921,
+  "output_tokens": 1731,
+  "reasoning_tokens": 1004,
+  "cost_usd": 0.001258,
+  "finish_reason": "stop",
+  "seconds": 7.2,
+  "prompt_sha": "58b04d997e32d249",
+  "piece": "gpt-6.2-sol__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"A shell that blocks more wind may also let less moisture escape as you climb or pick up the pace.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"A windshell fits there, over the running shirt you would otherwise wear on a calmer day.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Carry it on routes with long exposed stretches or a slow walk home, even if you start in sheltered streets.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"Put it on before you reach the open bridge, while you still have shelter to work the zip.\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"Some shells shed a brief drizzle, but sustained rain can soak through the fabric or enter at the seams.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"On a mild evening with little wind, you may never need it.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"Try the shell over your usual running layer and swing your arms to check for pulling across the shoulders.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 1, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

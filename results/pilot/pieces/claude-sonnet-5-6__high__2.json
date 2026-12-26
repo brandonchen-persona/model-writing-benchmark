@@ -1,0 +1,20 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "high",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 1089,
+  "output_tokens": 2724,
+  "reasoning_tokens": 2134,
+  "cost_usd": 0.029418,
+  "finish_reason": "stop",
+  "seconds": 17.8,
+  "prompt_sha": "2ada3a4df5edc658",
+  "writer": "claude-sonnet-5-6",
+  "writer_level": "high",
+  "reader": "bike-commute",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The ride to work often begins in the cold, before the streets have given up the night. You dress for the chill at the door, and ten minutes later your back is damp beneath a heavy coat. Later, stopped at a crossing or coasting downhill with the coat hanging open, you feel that dampness turn cold. A thin windshell belongs in that uneasy space, worn over a jersey, a T-shirt or a light wool base layer. It slows the wind at your chest and arms while adding little bulk or warmth of its own. On colder mornings, a thin fleece beneath the shell can hold more of the heat your body works to make.\n\nA windshell is usually a single layer of tightly woven nylon or polyester, and it blocks most of the moving air. Some fabrics let sweat vapor escape fairly well, while others hold it close until your sleeves cling to your skin. A water-repellent finish may bead a faint drizzle for a while, but the finish wears with use and washing. In steady rain the cloth will soak or leak, and you will need a true rain jacket. It cannot keep you warm through a bitter dawn on its own, least of all while you wait at a long red light. Your hands, feet and ears will remain exposed, and they often suffer first.\n\nChoose a cut that stays close on the bike, since loose cloth will snap and drag in a headwind. Reach forward as if for the handlebars when you try it on, and check that it still covers your wrists and lower back. A front zipper you can work with one gloved hand matters, as do reflective details for the dark ride home. Carry it when morning and evening differ sharply, and leave it behind when the day is warm and still. Start with it zipped, then open it before a climb, while your skin is still dry. If it must come off entirely, stop somewhere safe rather than struggle with the sleeves beside passing traffic."
+}

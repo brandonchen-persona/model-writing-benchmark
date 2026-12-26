@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 338,
+  "output_tokens": 288,
+  "reasoning_tokens": null,
+  "cost_usd": 0.001334,
+  "finish_reason": "stop",
+  "seconds": 2.9,
+  "prompt_sha": "81febdb1edbebf86",
+  "text": "```json\n{\n  \"reader\": \"Members of a neighborhood running group who run a few miles on city streets after work on weekday evenings, often in the dark, stopping and starting at traffic lights\",\n  \"must\": [\n    \"Say when a windshell is worth wearing on a city run and when it is too warm for one\",\n    \"Cover wind between buildings and cooling down while waiting to cross a road\",\n    \"Explain what to do with it once warm, for a runner who carries no pack\",\n    \"Say that reflective details help but do not replace a light or care at crossings\",\n    \"Say plainly that it will not keep the reader dry in steady rain\",\n    \"Ensure nothing is false, invented or overstated\",\n    \"Ensure the reader understands it on the first reading\",\n    \"Give readers something worth their time\",\n    \"Make sure every part earns its place, with no padding\",\n    \"Suit words, examples, and assumed knowledge to these readers\",\n    \"Hold the requested tone naturally\",\n    \"Read as written for these readers, not from a formula\"\n  ],\n  \"avoid\": [\n    \"Naming brands\",\n    \"Assuming specialist knowledge\",\n    \"False, invented or overstated statements\",\n    \"Padding\",\n    \"Reading as written from a formula\"\n  ]\n}\n```"
+}

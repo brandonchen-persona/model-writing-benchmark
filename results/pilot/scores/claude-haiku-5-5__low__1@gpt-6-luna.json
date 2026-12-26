@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2115,
+  "output_tokens": 588,
+  "reasoning_tokens": 301,
+  "cost_usd": 0.000505,
+  "finish_reason": "stop",
+  "seconds": 6.1,
+  "prompt_sha": "c5ee8a8db4f5d303",
+  "piece": "claude-haiku-5-5__low__1",
+  "judge": "gpt-6-luna",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"A windshell, the thin nylon jacket that weighs about as much as a good opinion, sits between a singlet and a full winter shell and handles most of that middle ground.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"It cannot keep you dry in a real downpour\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"Your after-work run starts in daylight, dies at the first red light, and ends in the dark\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Carry it tied around your waist once the temperature climbs\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Its breathability is modest, so it works best when the temperature sits in the forties and fifties and you are moving steadily.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Choose one with a hem you can cinch, reflective panels that catch headlights, and a zip pocket big enough for a key and a card.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"wind chill that seems personal\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

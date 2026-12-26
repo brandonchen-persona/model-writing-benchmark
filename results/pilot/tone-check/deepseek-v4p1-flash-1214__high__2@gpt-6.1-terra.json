@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2596,
+  "output_tokens": 539,
+  "reasoning_tokens": 102,
+  "cost_usd": 0.005291,
+  "finish_reason": "stop",
+  "seconds": 7.1,
+  "prompt_sha": "b908c9e78db6b559",
+  "piece": "deepseek-v4p1-flash-1214__high__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A windshell fits between those two problems and the weather\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"Choose a windshell with a fitted cut that layers over a base layer and a thin midlayer without pulling.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Carry it on days when ridges are open and the forecast shows only brief showers.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Leave it at home in settled heat or when steady rain makes a waterproof shell necessary.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"wet fabric loses much of its wind resistance\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"It holds a pocket of still air close to your body\"},{\"id\":\"C8\",\"score\":5,\"quote\":\"On warm climbs, unzip the front and slow down before sweat soaks the fabric and your base layer.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":5},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"wet fabric loses much of its wind resistance\"},{\"id\":\"R18\",\"broken\":true,\"quote\":\"A windshell blocks most wind while you move, and that alone changes the temperature you feel.\"}]}"
+}

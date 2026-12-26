@@ -1,0 +1,13 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "low",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 99,
+  "output_tokens": 46,
+  "reasoning_tokens": null,
+  "cost_usd": 0.000247,
+  "finish_reason": "stop",
+  "seconds": 1.8,
+  "prompt_sha": "501cac839d5716f3",
+  "text": "```json\n{\n  \"reader\": \"not stated\",\n  \"must\": [\n    \"Write about windshell jackets for running in the city\"\n  ],\n  \"avoid\": []\n}\n```"
+}

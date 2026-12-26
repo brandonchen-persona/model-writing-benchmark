@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4010,
+  "output_tokens": 1825,
+  "reasoning_tokens": 1019,
+  "cost_usd": 0.001313,
+  "finish_reason": "stop",
+  "seconds": 7.6,
+  "prompt_sha": "fd0dd24d0546db8e",
+  "piece": "claude-opus-5-6__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Begin with air permeability, often listed in CFM, because it governs how the jacket feels on a hard climb.\"}, {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell belongs in this gap... It has almost no insulation of its own, so it will not keep you warm for long once you stop and your body cools.\"}, {\"id\": \"C3\", \"score\": 5, \"quote\": \"Put it on before you step out of the trees, and change to the rain jacket before the fabric is soaked.\"}, {\"id\": \"C4\", \"score\": 4, \"quote\": \"A tighter fabric with a low number suits bitter ridges and slow walking, while a looser one suits steep effort and heavy sweating.\"}, {\"id\": \"C5\", \"score\": 4, \"quote\": \"You climb for an hour in a damp shirt, and when you reach the ridge the wind takes the heat out of you within minutes.\"}, {\"id\": \"C6\", \"score\": 4, \"quote\": \"often weighs between 2 and 5 ounces\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"For that reason a windshell does not replace a rain jacket on any trip where lasting rain is possible.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A good windshell blocks most wind and still lets much of your sweat escape as vapor.\"}], \"tone\": {\"name\": \"thoughtful\", \"score\": 4}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

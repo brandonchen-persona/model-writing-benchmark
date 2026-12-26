@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2567,
+  "output_tokens": 890,
+  "reasoning_tokens": 381,
+  "cost_usd": 0.000702,
+  "finish_reason": "stop",
+  "seconds": 7.7,
+  "prompt_sha": "3f376b51b8a1b3a1",
+  "piece": "gemini-helium__low__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A thin windshell occupies the narrow margin between a bare jersey and a full storm jacket.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"The jacket holds almost no insulation of its own, so standing still in freezing air leaves you vulnerable.\"},{\"id\":\"C3\",\"score\":4,\"quote\":\"Leave the shell behind on sheltered forest loops where the air stays calm and warm.\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"Open the front during steep climbs to vent sweat before the fabric turns clammy against your arms.\"},{\"id\":\"C5\",\"score\":4,\"quote\":\"The jacket holds almost no insulation of its own, so standing still in freezing air leaves you vulnerable.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"Heavy waterproof shells trap moisture inside, leaving you soaked from hard effort long before any rain actually falls.\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"Open the front during steep climbs to vent sweat before the fabric turns clammy against your arms.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"Stopping to check a map or nurse a twisted ankle accelerates that chill until your hands stop working cleanly.\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"Packed down to the size of a fist, it stays out of mind until the exposed ground arrives.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Heavy waterproof shells trap moisture inside, leaving you soaked from hard effort long before any rain actually falls.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

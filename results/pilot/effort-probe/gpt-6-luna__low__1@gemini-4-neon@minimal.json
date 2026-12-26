@@ -1,0 +1,15 @@
+{
+  "model": "gemini-4-neon",
+  "level": "minimal",
+  "answered_as": "gemini-4-neon",
+  "input_tokens": 2123,
+  "output_tokens": 1428,
+  "reasoning_tokens": 928,
+  "cost_usd": 0.027789,
+  "finish_reason": "stop",
+  "seconds": 13.8,
+  "prompt_sha": "4ddd235c5b8d6750",
+  "piece": "gpt-6-luna__low__1",
+  "judge": "gemini-4-neon",
+  "text": "```json\n{\n  \"scores\": [\n    {\n      \"id\": \"C1\",\n      \"score\": 5,\n      \"quote\": \"A windshell is the lighter answer for breezy, mostly dry runs, or chilly descents after sweaty climbs.\"\n    },\n    {\n      \"id\": \"C2\",\n      \"score\": 5,\n      \"quote\": \"If grams matter, it\u2019s often the layer you\u2019ll wear rather than pack.\"\n    },\n    {\n      \"id\": \"C3\",\n      \"score\": 5,\n      \"quote\": \"Your waterproof jacket keeps rain out, but on a hard climb it can feel like wearing a greenhouse.\"\n    },\n    {\n      \"id\": \"C4\",\n      \"score\": 5,\n      \"quote\": \"Carry it when wind, exposed ridges, or a long descent make the comfort gain worth its few grams; leave it home on mild, sheltered runs.\"\n    },\n    {\n      \"id\": \"C6\",\n      \"score\": 5,\n      \"quote\": \"But it is not rain armor: sustained rain will soak through, and wind-blocking fabrics still trap some heat.\"\n    },\n    {\n      \"id\": \"C7\",\n      \"score\": 5,\n      \"quote\": \"Choose one that fits over your running kit, has a useful hood or collar, and packs small; ignore features you\u2019ll never use.\"\n    },\n    {\n      \"id\": \"C8\",\n      \"score\": 5,\n      \"quote\": \"That can mean less flapping, clammy misery, and mid-run jacket negotiations with your own sleeves.\"\n    }\n  ],\n  \"tone\": {\n    \"name\": \"funny\",\n    \"score\": 4\n  },\n  \"checks\": [\n    {\n      \"id\": \"P1\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P2\",\n      \"broken\": false,\n      \"quote\": \"\"\n    },\n    {\n      \"id\": \"P3\",\n      \"broken\": false,\n      \"quote\": \"\"\n    }\n  ]\n}\n```"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "medium",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 723,
+  "output_tokens": 386,
+  "reasoning_tokens": 12,
+  "cost_usd": 0.005306,
+  "finish_reason": "stop",
+  "seconds": 9.8,
+  "prompt_sha": "5ac976f61b3e9c13",
+  "writer": "gpt-6.2-sol",
+  "writer_level": "medium",
+  "reader": "trail-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The climb can leave your shirt wet by the time you reach a ridge, where the trees thin and the wind comes across without cover. On the descent, you may still be working hard as the chill settles across your chest. A windshell is a thin layer you pull over your running shirt to slow that heat loss. It earns its place on routes that move between sheltered woods and open ground, where the layer you started in may only suit half the run. It can also take the edge off while you stop to check a map. Put it on before a long stretch of exposure, while your fingers still work the zipper easily.\n\nA tightly woven fabric cuts the airflow through your shirt, which slows cooling even if the shirt is already damp. Fabrics vary in how much air they let through, so a shell that feels right on a descent may feel stifling on a sustained climb. Opening the zipper vents heat, though on a narrow trail slick with rain you may prefer to stop before adjusting it. A water-repellent finish can shed a brief sprinkle, but sustained rain can soak through. The shell adds little insulation when you stop moving. For cold rain on a remote route, carry a waterproof jacket and an insulating layer suited to the conditions.\n\nTry the shell over your usual running layers and reach forward to check that the cuffs stay at your wrists. If it has a hood, turn your head with it up and check that you can still see the trail beside you. Carry it where you can reach it without emptying your vest onto wet ground. You can leave it behind on a short, sheltered loop in mild, settled weather. On exposed routes, consider how slowly you might have to walk back if you turn an ankle. Zip up before the ridge, then vent or stow the shell as you drop back into shelter."
+}

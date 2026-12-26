@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 3642,
+  "output_tokens": 995,
+  "reasoning_tokens": 466,
+  "cost_usd": 0.000862,
+  "finish_reason": "stop",
+  "seconds": 6.2,
+  "prompt_sha": "cbe434578891985e",
+  "piece": "gemini-4-argon__low__3",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":4,\"quote\":\"A shell that breathes slightly better than a rain jacket will still feel damp inside if you push the pace up a long hill.\"},{\"id\":\"C2\",\"score\":4,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"when you have to stand on a corner\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"If you feel a real chill standing still on the sidewalk, put the shell on for the walk to the meeting spot and the first mile.\"},{\"id\":\"C6\",\"score\":2,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes, because the seams are not sealed and the thin cloth has no waterproof membrane.\"},{\"id\":\"C7\",\"score\":3,\"quote\":\"This stop-and-start rhythm makes dressing for a four-mile loop on city streets harder than dressing for an open road where your effort stays even.\"},{\"id\":\"C8\",\"score\":3,\"quote\":\"Evening runs through the neighborhood bring a specific set of temperature problems.\"}],\"tone\":{\"thoughtful\":3,\"funny\":1,\"somber\":1},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":true,\"quote\":\"This stop-and-start rhythm makes dressing for a four-mile loop on city streets harder than dressing for an open road where your effort stays even.\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":true,\"quote\":\"Many shells have small reflective strips on the cuffs, chest, and lower back\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":true,\"quote\":\"Steady rain will soak right through the shoulders and chest within fifteen minutes, because the seams are not sealed and the thin cloth has no waterproof membrane.\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

@@ -1,0 +1,13 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 141,
+  "output_tokens": 83,
+  "reasoning_tokens": 39,
+  "cost_usd": 0.000556,
+  "finish_reason": "stop",
+  "seconds": 2.8,
+  "prompt_sha": "42a224a603457239",
+  "text": "{\"reader\":\"Office staff, including first-time bike commuters and some who hope to ride through winter\",\"must\":[\"Write about layering with a windshell jacket for bike commuting\"],\"avoid\":[]}"
+}

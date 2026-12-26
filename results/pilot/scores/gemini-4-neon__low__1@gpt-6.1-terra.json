@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2036,
+  "output_tokens": 296,
+  "reasoning_tokens": 30,
+  "cost_usd": 0.003516,
+  "finish_reason": "stop",
+  "seconds": 47.9,
+  "prompt_sha": "4aeada0a582da5ce",
+  "piece": "gemini-4-neon__low__1",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"Pack it for exposed, windy routes, and leave it home if you are hiking through a humid, tree-choked monsoon.\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"a tiny windshell bridges that gap\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"You already pack a rain jacket that doubles as a personal sauna and a puffy that cooks you on climbs.\"},{\"id\":\"C4\",\"score\":3,\"quote\":\"Pack it for exposed, windy routes, and leave it home if you are hiking through a humid, tree-choked monsoon.\"},{\"id\":\"C6\",\"score\":3,\"quote\":\"It also provides zero static warmth\"},{\"id\":\"C7\",\"score\":5,\"quote\":\"Keep it stuffed in an outside pocket so you can throw it over a fleece before your fingers go numb.\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"it is a windshell, not a miracle\"}],\"tone\":{\"name\":\"funny\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"}]}"
+}

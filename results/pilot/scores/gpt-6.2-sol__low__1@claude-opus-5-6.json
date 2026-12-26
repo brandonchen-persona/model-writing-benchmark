@@ -1,0 +1,16 @@
+{
+  "model": "claude-opus-5-6",
+  "level": "low",
+  "answered_as": "claude-opus-5-6",
+  "input_tokens": 3093,
+  "output_tokens": 472,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.021812,
+  "finish_reason": "stop",
+  "seconds": 4.0,
+  "prompt_sha": "1b7e8dceb14d4c38",
+  "piece": "gpt-6.2-sol__low__1",
+  "judge": "claude-opus-5-6",
+  "variant": "",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 5, \"quote\": \"On day three, a breezy ridge can leave you too cold in a shirt and too sweaty in a rain jacket.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Bring it for long exposed stretches; leave it home if your rain shell already handles the occasional windy pass comfortably.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Your insulated layer is for camp, not for turning the next climb into a boil-in-bag dinner.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"leave it home if your rain shell already handles the occasional windy pass comfortably\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"usually vents better than a waterproof shell, though tightly woven models can still get clammy uphill\"}, {\"id\": \"C7\", \"score\": 5, \"quote\": \"Choose one that fits over your hiking shirt and has a zipper you can work with cold fingers.\"}, {\"id\": \"C8\", \"score\": 4, \"quote\": \"A windshell fills that gap: just enough protection to keep moving without dressing for a stop.\"}], \"tone\": {\"name\": \"funny\", \"score\": 3}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}]}"
+}

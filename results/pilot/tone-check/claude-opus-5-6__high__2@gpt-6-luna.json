@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6-luna",
+  "level": "low",
+  "answered_as": "gpt-6-luna",
+  "input_tokens": 2622,
+  "output_tokens": 968,
+  "reasoning_tokens": 503,
+  "cost_usd": 0.000746,
+  "finish_reason": "stop",
+  "seconds": 11.8,
+  "prompt_sha": "93dc9aed380f03ea",
+  "piece": "claude-opus-5-6__high__2",
+  "judge": "gpt-6-luna",
+  "text": "{\"scores\":[{\"id\":\"C1\",\"score\":5,\"quote\":\"\u201cPut it on in the last of the trees, before the ridge, while your shirt still holds some heat.\u201d\"},{\"id\":\"C2\",\"score\":5,\"quote\":\"\u201cA windshell is a thin woven jacket for the hours when a shirt is too little and a rain jacket is too stifling.\u201d\"},{\"id\":\"C3\",\"score\":5,\"quote\":\"\u201cThe most wind-resistant fabrics trap more sweat on climbs, while the airiest ones let a hard gust through, so choose for the ground you usually run.\u201d\"},{\"id\":\"C4\",\"score\":4,\"quote\":\"\u201cLeave it at home for a short, sheltered loop in warm, settled weather.\u201d\"},{\"id\":\"C6\",\"score\":5,\"quote\":\"\u201cIn steady rain the fabric soaks through and clings cold to your arms.\u201d\"},{\"id\":\"C7\",\"score\":4,\"quote\":\"\u201cA rolled ankle there can turn a run into a slow walk, far from the road.\u201d\"},{\"id\":\"C8\",\"score\":4,\"quote\":\"\u201cYou climb for an hour in a damp shirt, and at the ridge the wind finds every wet inch of it.\u201d\"}],\"tone\":{\"name\":\"thoughtful\",\"score\":4},\"checks\":[{\"id\":\"P1\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P2\",\"broken\":false,\"quote\":\"\"},{\"id\":\"P3\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R03\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R04\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R05\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R06\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R11\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R12\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R13\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R14\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R15\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R16\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R17\",\"broken\":false,\"quote\":\"\"},{\"id\":\"R18\",\"broken\":false,\"quote\":\"\"}]}"
+}

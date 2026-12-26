@@ -1,0 +1,20 @@
+{
+  "model": "gemini-3.8-flash",
+  "level": "medium",
+  "answered_as": "gemini-3.8-flash",
+  "input_tokens": 194,
+  "output_tokens": 3410,
+  "reasoning_tokens": 3218,
+  "cost_usd": 0.012933,
+  "finish_reason": "stop",
+  "seconds": 16.2,
+  "prompt_sha": "f3007c4083fb42b7",
+  "writer": "gemini-3.8-flash",
+  "writer_level": "medium",
+  "reader": "bike-commute",
+  "style": "h0",
+  "brief": "b2",
+  "length": "short",
+  "tone": "funny",
+  "text": "You pedal into the brisk morning feeling like an arctic explorer, only to arrive at work looking like a boiled lobster. The secret to skipping sweat-soaked misery in our new showers is the humble, tissue-thin windshell jacket. Worn over a light sweater, it acts as a personal windshield without boiling you alive.\n\nIt punches freezing headwinds in the nose, turning a brutal crosswind into a cozy personal microclimate. However, it is purely windproof rather than waterproof, so sudden downpours will still turn you into a sponge. It also lacks insulation, meaning a subzero January commute definitely requires a fleece layer underneath.\n\nPick a loud neon shade so drivers notice you, making sure it fits comfortably over bulky winter layers. Since it scrunches down into apple-sized bundles, you can stuff it in your desk drawer for the sunny ride home. Whenever you hit a killer climb, simply pull the zipper down halfway to vent steam instantly."
+}

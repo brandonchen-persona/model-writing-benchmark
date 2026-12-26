@@ -1,0 +1,20 @@
+{
+  "model": "gpt-6.2-sol",
+  "level": "low",
+  "answered_as": "gpt-6.2-sol",
+  "input_tokens": 725,
+  "output_tokens": 372,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.00517,
+  "finish_reason": "stop",
+  "seconds": 7.4,
+  "prompt_sha": "7eedbb302b5cd190",
+  "writer": "gpt-6.2-sol",
+  "writer_level": "low",
+  "reader": "urban-running",
+  "style": "h2",
+  "brief": "b1",
+  "length": "medium",
+  "tone": "somber",
+  "text": "The air can feel still outside your door, then press cold through your shirt as you turn onto an avenue. On a river path or an exposed bridge, that cold may stay with you long after your legs have warmed. A windshell fits there, over the running shirt you would otherwise wear on a calmer day. It is a thin outer layer you can take off once the route turns into sheltered streets. The same layer can help on the walk home after a hard session, when your pace drops and your shirt is damp. On a mild evening with little wind, you may never need it.\n\nA tightly woven shell limits the air passing through your clothes, slowing the heat you lose to the wind. The fabric adds little insulation of its own, so what you wear underneath still matters on a cold morning. Some shells shed a brief drizzle, but sustained rain can soak through the fabric or enter at the seams. A shell that blocks more wind may also let less moisture escape as you climb or pick up the pace. Opening the front zip can vent heat before your base layer grows clammy. If you stop at a crossing with sweat cooling on your back, closing it again can reduce the chill.\n\nTry the shell over your usual running layer and swing your arms to check for pulling across the shoulders. Look for a zip you can work with cold fingers and cuffs that sit close without pressing into your wrists. Carry it on routes with long exposed stretches or a slow walk home, even if you start in sheltered streets. Leave it behind for a short loop on a mild, still day if you can get indoors quickly. If you plan to stow it midrun, check that it fits in your belt or vest without crowding out your phone. Put it on before you reach the open bridge, while you still have shelter to work the zip."
+}

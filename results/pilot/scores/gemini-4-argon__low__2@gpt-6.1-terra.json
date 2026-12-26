@@ -1,0 +1,16 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2550,
+  "output_tokens": 705,
+  "reasoning_tokens": 72,
+  "cost_usd": 0.006075,
+  "finish_reason": "stop",
+  "seconds": 60.6,
+  "prompt_sha": "dbdcc7afdcd3cd82",
+  "piece": "gemini-4-argon__low__2",
+  "judge": "gpt-6.1-terra",
+  "variant": "",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 5, \"quote\": \"Pulling on a waterproof hardshell traps that moisture inside, leaving you clammy and shivering once the trail levels out.\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"A windshell bridges this gap for the hiker counting every ounce.\"},\n    {\"id\": \"C3\", \"score\": 5, \"quote\": \"Selecting the right piece requires looking at air permeability, which manufacturers measure in cubic feet per minute.\"},\n    {\"id\": \"C4\", \"score\": 3, \"quote\": \"You might leave the jacket at home for humid summer trips in deep forest\"},\n    {\"id\": \"C6\", \"score\": 3, \"quote\": \"Cold water will press right through the shoulders after ten minutes of steady downpour\"},\n    {\"id\": \"C7\", \"score\": 4, \"quote\": \"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge. You climb hard in the trees, soaked in your own sweat, and step out into a gray gale\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"Above treeline, or in the long shadows of autumn, it earns its meager weight every afternoon.\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 4},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"Cold water will press right through the shoulders after ten minutes of steady downpour\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"Cold wind strips heat from a damp shirt within seconds of reaching an exposed ridge. You climb hard in the trees, soaked in your own sweat, and step out into a gray gale that chills your skin to the bone.\"}\n  ]\n}"
+}

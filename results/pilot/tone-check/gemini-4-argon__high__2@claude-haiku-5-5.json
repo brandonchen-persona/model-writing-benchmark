@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 3944,
+  "output_tokens": 1929,
+  "reasoning_tokens": 1127,
+  "cost_usd": 0.001359,
+  "finish_reason": "stop",
+  "seconds": 9.2,
+  "prompt_sha": "00fe5ac58c489fe5",
+  "piece": "gemini-4-argon__high__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Put the layer on before you leave the shelter of the valley, while your body still holds enough warmth to trap.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"Carry it in your vest on dry days with cold gusts, since it packs down to the size of a clenched fist. Leave it behind when heavy rain threatens the high country\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"Choose a model with a fitted hood and fabric that offers slight resistance when you press it to your mouth and blow.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"A single chest snap over the zipper lets you vent the front without the loose fabric whipping against your throat.\"}, {\"id\": \"C5\", \"score\": 2, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 3, \"quote\": \"Its DWR finish will shed light mist or dry snow for ten to fifteen minutes before failing.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"The shell also provides no insulation of its own if an injury forces you to stop moving in the cold.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"A windshell occupies the narrow space between overheating in a rain jacket and shivering in a shirt.\"}], \"tone\": {\"name\": \"none\", \"score\": 2}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": true, \"quote\": \"only a taped waterproof shell will keep you safe then\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

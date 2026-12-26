@@ -1,0 +1,15 @@
+{
+  "model": "claude-haiku-5-5",
+  "level": "low",
+  "answered_as": "claude-haiku-5-5",
+  "input_tokens": 4019,
+  "output_tokens": 767,
+  "reasoning_tokens": 0,
+  "cost_usd": 0.000785,
+  "finish_reason": "stop",
+  "seconds": 2.7,
+  "prompt_sha": "c460bb311c020f46",
+  "piece": "gpt-6.1-terra__low__2",
+  "judge": "claude-haiku-5-5",
+  "text": "{\"scores\": [{\"id\": \"C1\", \"score\": 4, \"quote\": \"Most windshells use tightly woven synthetic fabric that reduces airflow without holding much warmth of its own.\"}, {\"id\": \"C2\", \"score\": 4, \"quote\": \"It suits runs where conditions change quickly but a heavier jacket would spend most of the day in your pack.\"}, {\"id\": \"C3\", \"score\": 4, \"quote\": \"On a long descent, it can slow the chill that follows when you stop working as hard.\"}, {\"id\": \"C4\", \"score\": 3, \"quote\": \"Choose a fit that allows free arm movement and leaves room for the layers you expect to wear underneath.\"}, {\"id\": \"C5\", \"score\": 0, \"quote\": \"\"}, {\"id\": \"C6\", \"score\": 5, \"quote\": \"In cold, wet conditions, a windshell alone may leave you dangerously exposed, particularly if injury forces you to stop.\"}, {\"id\": \"C7\", \"score\": 4, \"quote\": \"Put it on before you become deeply chilled, then loosen or remove it when exertion makes you sweat.\"}, {\"id\": \"C8\", \"score\": 3, \"quote\": \"It also has limits that matter when the forecast turns severe or help is far away.\"}], \"tone\": {\"thoughtful\": 4, \"funny\": 0, \"somber\": 1}, \"checks\": [{\"id\": \"P1\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R17\", \"broken\": false, \"quote\": \"\"}, {\"id\": \"R18\", \"broken\": false, \"quote\": \"\"}]}"
+}

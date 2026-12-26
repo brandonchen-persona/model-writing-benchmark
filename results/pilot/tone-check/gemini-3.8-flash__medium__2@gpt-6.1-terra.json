@@ -1,0 +1,15 @@
+{
+  "model": "gpt-6.1-terra",
+  "level": "low",
+  "answered_as": "gpt-6.1-terra",
+  "input_tokens": 2586,
+  "output_tokens": 648,
+  "reasoning_tokens": 66,
+  "cost_usd": 0.005826,
+  "finish_reason": "stop",
+  "seconds": 8.2,
+  "prompt_sha": "02f5488e77807c35",
+  "piece": "gemini-3.8-flash__medium__2",
+  "judge": "gpt-6.1-terra",
+  "text": "{\n  \"scores\": [\n    {\"id\": \"C1\", \"score\": 4, \"quote\": \"protect the fragile boundary of warmth your body creates\"},\n    {\"id\": \"C2\", \"score\": 5, \"quote\": \"When selecting a windshell... Leave the garment behind... Carry it across shoulder seasons\"},\n    {\"id\": \"C3\", \"score\": 4, \"quote\": \"adjust the front zipper to vent excess heat\"},\n    {\"id\": \"C4\", \"score\": 3, \"quote\": \"Leave the garment behind on warm lowland routes... Carry it across shoulder seasons or barren alpine plateaus\"},\n    {\"id\": \"C6\", \"score\": 2, \"quote\": \"blocks enough moving air to stop convective heat loss... sheds brief mist or twenty minutes of cold sleet without issue\"},\n    {\"id\": \"C7\", \"score\": 3, \"quote\": \"It cannot keep out steady rain... You will become soaked if the weather turns to downpours\"},\n    {\"id\": \"C8\", \"score\": 4, \"quote\": \"rest in an exterior pocket for quick deployment when the trees thin out\"}\n  ],\n  \"tone\": {\"name\": \"thoughtful\", \"score\": 3},\n  \"checks\": [\n    {\"id\": \"P1\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P2\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"P3\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R03\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R04\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R05\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R06\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R11\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R12\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R13\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R14\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R15\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R16\", \"broken\": false, \"quote\": \"\"},\n    {\"id\": \"R17\", \"broken\": true, \"quote\": \"blocks enough moving air to stop convective heat loss... sheds brief mist or twenty minutes of cold sleet without issue\"},\n    {\"id\": \"R18\", \"broken\": true, \"quote\": \"You will become soaked if the weather turns to downpours, requiring you to unpack a true waterproof layer.\"}\n  ]\n}"
+}

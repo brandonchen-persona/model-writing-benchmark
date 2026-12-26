@@ -1,0 +1,13 @@
+{
+  "model": "claude-sonnet-5-6",
+  "level": "low",
+  "answered_as": "claude-sonnet-5-6",
+  "input_tokens": 478,
+  "output_tokens": 389,
+  "reasoning_tokens": 29,
+  "cost_usd": 0.004846,
+  "finish_reason": "stop",
+  "seconds": 2.6,
+  "prompt_sha": "e5e1d7e0b12c9c81",
+  "text": "{\"reader\": \"Office staff reading the intranet, in a workplace that has just added bike racks and showers. Many are about to try cycling to work for the first time, some hope to keep going through winter, and the piece should suit someone who owns no cycling clothing.\", \"must\": [\"Be about layering with a windshell jacket for bike commuting\", \"Give a simple way to choose layers as the seasons change\", \"Explain when starting slightly cool helps avoid overheating, and when to dress warmly from the start\", \"Cover what to do about sweat, and how to arrive at work comfortable\", \"Say when a windshell is not enough by itself, such as in steady rain or deep cold\", \"Mention being seen\", \"Say that reflective details help but do not replace lights\", \"Suit someone who owns no cycling clothing\"], \"avoid\": [\"Naming any brands\", \"Anything false, invented or overstated\", \"Padding or parts that do not earn their place\", \"Wording that cannot be understood on the first reading\", \"Words, examples or assumed knowledge that do not suit these readers\", \"Reading as written from a formula rather than for these readers\"]}"
+}
