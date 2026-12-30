@@ -10,13 +10,13 @@ Every setup that ran on the finals prompts. Claude Sonnet 5.6 and Opus 5.6 at hi
 
 ## Official result
 
-As the protocol set it, from the finalists.
+As the protocol set it, from the finalists only. Claude Sonnet 5.6 and Opus 5.6 at high are not in this list, so gpt-6.3-astra low tops it only with those two left out.
 
 - Highest score: **gpt-6.3-astra low**.
 - As good as it: gpt-6.3-astra low, gpt-6.2-sol low, claude-sonnet-5-6 medium, gpt-6.1-terra low.
 - Cheapest that is as good: **gpt-6.1-terra low**, $0.0035 a piece.
 
-## Finals and extra
+## Leaderboard: all 10 setups
 
 | Setup | Overall | Quality | Rules passed | Gap to gpt-6.3-astra low (95%) | Cost a piece | Cost per usable piece |
 |---|---|---|---|---|---|---|

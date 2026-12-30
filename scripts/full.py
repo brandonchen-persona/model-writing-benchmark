@@ -578,6 +578,8 @@ def report(runner):
         winner = ranked[0]
         official = ["## Official result", "", "As the protocol set it, from the finalists.", "", *lines]
         if added:
+            official[2] = ("As the protocol set it, from the finalists only. Claude Sonnet 5.6 and Opus 5.6 at high are "
+                           f"not in this list, so {name_of(winner)} tops it only with those two left out.")
             groups |= by_setup(added)
             ran, ranked, lines = picks(groups)
             out += ["## Best overall", "",
@@ -585,7 +587,7 @@ def report(runner):
                     "first-round scores, but the selection rule left them out of the finals. They ran on the same prompts "
                     "afterwards, at the owner's request.", "", *lines, ""]
         out += official
-        out += ["", "## Finals" + (" and extra" if added else ""), "",
+        out += ["", f"## Leaderboard: all {len(ranked)} setups" if added else "## Finals", "",
                 f"| Setup | Overall | Quality | Rules passed | Gap to {name_of(winner)} (95%) | Cost a piece | Cost per usable piece |",
                 "|---|---|---|---|---|---|---|"]
         for c in ranked:
